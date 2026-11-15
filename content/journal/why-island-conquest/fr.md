@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, conquête d'îles, jeu de stratégie, jeu mobile, conception de jeu, coulisses de fabrication
 image_alt: Des îles corail, indigo, moutarde et grises sur une mer menthe, reliées par des routes de flottes en pointillés.
 published: 2026-10-29T19:11+09:00
+copy_review: iris 2026-11-15
 ---
 Inkisle commence par un choix facile à décrire et difficile à faire : quel jeu construire ensuite ?
 
@@ -39,7 +40,7 @@ Les pitchs avec histoire ont donc rejoint les archives, et le noyau est resté. 
 
 ## Ce que la recherche nous a signalé
 
-Avant d'écrire les règles, nous avons lu ce dont se plaignent les joueurs de ce genre. Les deux plaintes les plus fortes étaient la publicité et le pay-to-win. Une troisième était le long et ennuyeux nettoyage à la fin d'une partie déjà gagnée. Elles sont devenues nos règles : pas de publicité, pas de pay-to-win, et une règle de « victoire décisive » qui met fin à une partie manifestement gagnée.
+Avant d'écrire les règles, nous avons lu ce dont se plaignent les joueurs de ce genre. Les deux plaintes les plus fortes étaient la publicité et le pay-to-win. Une troisième était le long et ennuyeux nettoyage à la fin d'une partie déjà gagnée. Elles sont devenues nos règles : pas de publicité récompensée, pas de minuteurs d'énergie, pas de loot boxes, et une règle de « victoire décisive » qui met fin à une partie manifestement gagnée.
 
 ## Ce que nous n'avons pas vérifié
 

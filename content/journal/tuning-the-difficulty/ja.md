@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, ゲームバランス, 難易度調整, ボットシミュレーション, 勝率, レベルデザイン
 image_alt: Inkisle のプロトタイプで、複数の色の勢力が入り乱れる混戦の様子。
 published: 2026-11-02T19:00+09:00
+copy_review: iris 2026-11-15 (translation, mechanical check vs en)
 ---
 まだテストプレイヤーがいないので、問いを変えました。どのステージが明らかに間違っているか、です。2種類のシンプルなボットに、すべてのステージを40回ずつ、40通りのシードで遊ばせ、勝率を読みました。
 

@@ -1,36 +1,27 @@
 ---
-title: What the app does not have: no ads, no accounts, no tracking
-description: Some of Inkisle's design is about what is left out. The app asks for no account and has no ads or tracking tools, it runs on iOS and Android from one codebase, and we drew a new icon for both. What we decided and what we have not checked.
+title: What the app does not have: no ad SDK, no account needed to play
+description: Some of Inkisle's design is about what is left out. The app has no ad SDK, you do not need an account to play, and progress is saved on the phone. What we decided and what we have not checked yet.
 slug: what-the-app-does-not-have
 lang: en
 category: making-of
-keywords: Inkisle, privacy, no ads, no account, app icon, iOS, Android, Flutter, mobile game
+keywords: Inkisle, no ads, no account, offline, iCloud, mobile game
 image_alt: A coral island drawn as a simple ink blot on a cream background, the Inkisle app icon.
 published: 2026-11-09T19:00+09:00
+copy_review: iris 2026-11-15
 ---
-A lot of what makes an app feel good is what it does **not** do. For the first release of Inkisle we decided on a short list of things to leave out.
+A lot of what makes an app feel good is what it does **not** do. For the first version of Inkisle we decided on a short list of things to leave out.
 
-## No account, no ads, no tracking
+## What is left out
 
-- **No account.** You open the app and play. There is no sign-up and no sign-in.
-- **No ads and no tracking tools.** The app's list of outside packages is short: one to save small settings on the phone, one to play sounds, and one to open a web page. It also includes a package for the icon font, which has nothing to do with tracking. There is no advertising package, no analytics package and no sign-in package in it.
-- **Progress stays on the phone.** The saved stars and the sound setting are stored locally and are not sent anywhere.
+- **No ad SDK.** The app does not include an advertising SDK. There are no rewarded ads, no interstitial ads, and no ad-removal purchase.
+- **No account needed to play.** You open the app and play. On iOS, Game Center is used for leaderboards and is optional.
+- **Progress is saved on the phone.** On the same Apple account, progress can carry over through iCloud.
 
-The app has an information screen with a link to the privacy policy, which is the same page that is on this website. The one thing that touches the network is opening that page, and it only happens when the player taps it.
+Inkisle has no ads. It has an optional in-app support purchase that unlocks nothing in the game. Whether it ships in the first release is not decided yet.
 
-## One codebase, two platforms
+## Two platforms, shipped together
 
-Inkisle is built with Flutter, so **iOS and Android are developed together** from the same code. Every change goes through code formatting, static analysis and automated tests on that shared code. The plan is to start with one platform first. We still build and test Android the whole time, so that it does not become a second project later. The game is locked to portrait orientation on both. The minimum versions are iOS 13 and Android API level 24.
-
-## The icon
-
-The icon is a simple **coral ink island** on a cream background. One piece of drawing code generates three files:
-
-- the normal square icon for iOS and older Android,
-- the Android "adaptive" foreground, drawn inside the 66% safe area that Android crops to,
-- a one-color silhouette for Android 13's themed icons.
-
-We shipped a bug here and fixed it: the adaptive icon was being shrunk twice (once by us and once by the build settings), so it looked too small on Android. Now the shrink happens in one place only.
+Inkisle is for iOS and Android, and **the two are shipped together**. Neither platform goes out on its own.
 
 ## What we have not checked
 
@@ -50,3 +41,4 @@ No advertising, analytics or sign-in package is in the app's package list. We ha
 ### Which platforms is it built for?
 
 Flutter builds iOS and Android from one codebase, portrait only, with iOS 13 and Android API 24 as minimums. The plan is to start with one platform first, and it is not released.
+

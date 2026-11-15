@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, conquista de ilhas, jogo de estratégia, jogo para celular, design de jogos, bastidores
 image_alt: Ilhas em coral, índigo, mostarda e cinza sobre um mar verde-menta, com rotas pontilhadas de frotas entre elas.
 published: 2026-10-29T19:11+09:00
+copy_review: iris 2026-11-15
 ---
 O Inkisle começa com uma escolha fácil de descrever e difícil de fazer: qual jogo vamos construir agora?
 
@@ -39,7 +40,7 @@ Assim, os pitches com história foram para o arquivo, e o núcleo ficou. O mar v
 
 ## O que a pesquisa nos alertou
 
-Antes de escrever as regras, lemos o que os jogadores desse gênero reclamam. As duas reclamações mais fortes eram anúncios e pay-to-win. Uma terceira era a limpeza longa e chata no fim de uma partida já vencida. Isso virou regra para nós: sem anúncios, sem pay-to-win e uma regra de "vitória decisiva" que encerra uma partida que você claramente já ganhou.
+Antes de escrever as regras, lemos o que os jogadores desse gênero reclamam. As duas reclamações mais fortes eram anúncios e pay-to-win. Uma terceira era a limpeza longa e chata no fim de uma partida já vencida. Isso virou regra para nós: sem anúncios com recompensa, sem temporizadores de energia, sem caixas de recompensa e uma regra de "vitória decisiva" que encerra uma partida que você claramente já ganhou.
 
 ## O que não verificamos
 

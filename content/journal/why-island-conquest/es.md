@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, conquista de islas, juego de estrategia, juego para móvil, diseño de juegos, making of
 image_alt: Islas de color coral, índigo, mostaza y gris sobre un mar verde menta, con rutas de flotas punteadas entre ellas.
 published: 2026-10-29T19:11+09:00
+copy_review: iris 2026-11-15
 ---
 Inkisle empieza con una elección fácil de describir y difícil de tomar: ¿qué juego hacemos a continuación?
 
@@ -39,7 +40,7 @@ Así que las propuestas con historia pasaron al archivo y el núcleo se quedó. 
 
 ## De qué nos advirtió la investigación
 
-Antes de escribir las reglas leímos de qué se quejan los jugadores de este género. Las dos quejas más repetidas fueron la publicidad y el pay-to-win. Una tercera era la limpieza larga y aburrida al final de una partida ya ganada. Eso se convirtió en reglas para nosotros: sin anuncios, sin pay-to-win y una regla de «victoria decisiva» que termina una partida que ya has ganado con claridad.
+Antes de escribir las reglas leímos de qué se quejan los jugadores de este género. Las dos quejas más repetidas fueron la publicidad y el pay-to-win. Una tercera era la limpieza larga y aburrida al final de una partida ya ganada. Eso se convirtió en reglas para nosotros: sin anuncios con recompensa, sin temporizadores de energía, sin cajas de botín y una regla de «victoria decisiva» que termina una partida que ya has ganado con claridad.
 
 ## Lo que no hemos comprobado
 

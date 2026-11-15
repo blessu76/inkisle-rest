@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, kontrol sentuh, UX game mobile, multi-pilih, seret dan lepas, desain game, iterasi
 image_alt: Pertempuran ketika beberapa pulau mengirim armada ke satu pulau musuh.
 published: 2026-11-03T19:00+09:00
+copy_review: iris 2026-11-15 (translation, mechanical check vs en)
 ---
 Mengirim satu armada itu mudah: seret dari pulau Anda ke target. Bagian tersulit dari kontrol Inkisle adalah **mengirim dari beberapa pulau sekaligus**, karena level-level akhir dimenangkan dengan tiba bersama. Kami menulis ulang kontrol itu tiga kali dalam beberapa jam, dan ceritanya menunjukkan alasannya.
 

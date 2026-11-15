@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, penaklukan pulau, game strategi, game seluler, desain game, di balik pembuatan
 image_alt: Pulau-pulau berwarna koral, nila, kuning mustard, dan abu-abu di laut hijau mint, dengan rute armada bertitik-titik di antaranya.
 published: 2026-10-29T19:11+09:00
+copy_review: iris 2026-11-15
 ---
 Inkisle berawal dari pilihan yang mudah dijelaskan tetapi sulit diputuskan: game apa yang kami buat berikutnya?
 
@@ -39,7 +40,7 @@ Maka pitch-pitch bercerita masuk arsip, dan intinya tetap. Laut menjadi panggung
 
 ## Hal yang diperingatkan oleh riset
 
-Sebelum menulis aturan, kami membaca apa yang dikeluhkan pemain genre ini. Dua keluhan paling nyaring adalah iklan dan pay-to-win. Keluhan ketiga adalah pembersihan yang panjang dan membosankan di akhir pertandingan yang sudah dimenangkan. Semua itu menjadi aturan bagi kami: tanpa iklan, tanpa pay-to-win, dan aturan "kemenangan telak" yang mengakhiri pertandingan yang jelas sudah kamu menangkan.
+Sebelum menulis aturan, kami membaca apa yang dikeluhkan pemain genre ini. Dua keluhan paling nyaring adalah iklan dan pay-to-win. Keluhan ketiga adalah pembersihan yang panjang dan membosankan di akhir pertandingan yang sudah dimenangkan. Semua itu menjadi aturan bagi kami: tanpa iklan berhadiah, tanpa timer energi, tanpa kotak hadiah acak, dan aturan "kemenangan telak" yang mengakhiri pertandingan yang jelas sudah kamu menangkan.
 
 ## Apa yang belum kami periksa
 

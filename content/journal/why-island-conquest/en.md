@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, island conquest, strategy game, mobile game, game design, making of
 image_alt: Islands in coral, indigo, mustard and grey on a mint sea, with dotted fleet routes between them.
 published: 2026-10-29T19:11+09:00
+copy_review: iris 2026-11-15
 ---
 Inkisle starts with a choice that was easy to describe and hard to make: which game do we build next?
 
@@ -38,7 +39,7 @@ So the story pitches went to the archive, and the core stayed. The sea became th
 
 ## What the research warned us about
 
-Before writing the rules we read what players of this genre complain about. The two loudest complaints were advertising and pay-to-win. A third was the long, boring mop-up at the end of a won match. Those became rules for us: no ads, no pay-to-win, and a "decisive win" rule that ends a match you have clearly won.
+Before writing the rules we read what players of this genre complain about. The two loudest complaints were advertising and pay-to-win. A third was the long, boring mop-up at the end of a won match. Those became rules for us: no rewarded ads, no energy timers, no loot boxes, and a "decisive win" rule that ends a match you have clearly won.
 
 ## What we have not checked
 

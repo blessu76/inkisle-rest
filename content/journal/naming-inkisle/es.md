@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, nombre del juego, naming, tienda de aplicaciones, marca registrada, branding
 image_alt: Una isla color coral con una mancha de tinta que se extiende, la idea detrás del nombre Inkisle.
 published: 2026-10-30T19:05+09:00
+copy_review: iris 2026-11-15 (translation, mechanical check vs en)
 ---
 Un juego que se publicará en todo el mundo necesita pronto un nombre en inglés, porque el nombre decide el dominio, el icono, la ficha de la tienda y lo que la gente escribe en un buscador.
 

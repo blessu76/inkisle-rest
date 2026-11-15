@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 星評価, ゲームの進行, ゲームデザイン, モバイルゲーム, リプレイ性
 image_alt: 3つの星が並び、最初の2つはコーラル色で塗られ、3つ目は輪郭だけになっている。
 published: 2026-11-07T20:04+09:00
+copy_review: iris 2026-11-15 (translation, mechanical check vs en)
 ---
 Inkisle の16のステージは、それぞれ1〜3つの星をくれます。星は、無理強いせずに「もっとできるよ」と伝えるためのしくみです。そのルールと、説明するときに私たちがした間違いをお話しします。
 
