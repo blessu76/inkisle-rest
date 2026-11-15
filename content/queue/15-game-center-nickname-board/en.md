@@ -28,3 +28,13 @@ Inkisle asks for a nickname once, and the score board is Apple's **Game Center**
 
 - We have not yet confirmed the whole flow on a real iPhone. That includes sign-in, score upload, and whether the boards show up in App Store Connect the way the code expects.
 - The Android side of the score board is not done yet. Android needs the same release, so this is not a finished feature.
+
+## FAQ
+
+### Does the board show the Inkisle nickname?
+
+No. It shows the name the player has in Game Center, which Apple provides. The nickname stays on the device and in the player's iCloud settings.
+
+### Do I need an account to play?
+
+No. Game Center sign-in is only for the board, and it is on iOS only.
