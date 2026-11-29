@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, hải đồ, thiết kế bản đồ, tên vùng biển, kết xuất
 image_alt: Hai dấu mốc đảo nối với nhau bằng đường chấm ngắt quãng quanh những nét tượng trưng cho tiêu đề vùng biển.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 Trên hải đồ Inkisle, một tuyến đường nối các màn chơi. Khi màn hình hẹp, đường ra khỏi một vùng biển đôi khi đi ngay sau tên vùng biển đó. Chữ vốn đã được vẽ bên trên tuyến đường, nhưng các dấu chấm vẫn lộ ra giữa những chữ cái.

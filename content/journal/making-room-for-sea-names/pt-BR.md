@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, carta náutica, design de mapas, nomes dos mares, renderização
 image_alt: Dois marcadores de ilha ligados por uma rota pontilhada que faz uma pausa ao redor dos traços que representam o título de um mar.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 Na carta náutica de Inkisle, uma rota liga as fases. Quando a tela é mais estreita, o caminho que sai de um mar às vezes passa bem atrás do nome dele. O texto já era desenhado por cima da rota, mas os pontos ainda apareciam entre as letras.

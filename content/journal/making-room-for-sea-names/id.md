@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, peta laut, desain peta, nama laut, perenderan
 image_alt: Dua penanda pulau dihubungkan oleh rute bertitik yang terputus di sekitar garis-garis yang menggambarkan judul laut.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 Pada peta laut Inkisle, sebuah rute menghubungkan level-level permainan. Di tampilan yang lebih sempit, jalur keluar dari satu laut kadang melintas tepat di belakang namanya. Teks sudah digambar di atas rute, tetapi titik-titiknya masih terlihat di sela huruf.

@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, sea chart, map design, sea names, rendering
 image_alt: Two island markers joined by a dotted route that pauses around the drawn lines of a sea title.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 In the Inkisle sea chart, a route links the stages. On narrower layouts, the path out of a sea sometimes runs right behind its name. The words were already drawn above the route, but the dots still showed through the spaces between the letters.

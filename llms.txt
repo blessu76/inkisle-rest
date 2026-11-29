@@ -22,6 +22,7 @@ Inkisle is a single-player, offline island-conquest strategy game by ipe() (http
 
 ## Journal posts (English)
 
+- [Making room for sea names](https://inkisle.ipe.rest/journal/making-room-for-sea-names/) — 2026-11-29 — On narrow charts, a dotted route showed through some sea names. We made the route layer leave a gap that follows the size of the title.
 - [A button the screen reader can press](https://inkisle.ipe.rest/journal/a-button-the-screen-reader-can-press/) — 2026-11-28 — Inkisle’s close icon and lighthouse had spoken labels, but their accessibility actions were missing. We checked both the words and what happens when you activate the control.
 - [A quiet board under the same stars in stage 26-4](https://inkisle.ipe.rest/journal/a-quiet-board-under-the-same-stars/) — 2026-11-27 — Stage 26-4 gives you a brief pause in Act 26. On this board, the islands mirror one another and taking all the neutral islands is your only goal.
 - [The island that lets you see through fog](https://inkisle.ipe.rest/journal/the-island-that-sees-through-fog/) — 2026-11-26 — In Act 24, holding a flag island makes enemy fleets and strike warnings visible through the fog. We used ownership to make information part of the strategy.

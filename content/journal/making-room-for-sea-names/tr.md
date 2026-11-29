@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, deniz haritası, harita tasarımı, deniz adları, çizim
 image_alt: İki ada işaretini birbirine bağlayan noktalı rota, deniz başlığını temsil eden çizgilerin çevresinde kesiliyor.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 Inkisle’ın deniz haritasında bir rota, bölümleri birbirine bağlar. Ekran daraldığında bir denizden çıkan rota bazen denizin adının tam arkasından geçer. Yazı zaten rotanın üzerinde çiziliyordu ama noktalar harflerin arasından hâlâ görünüyordu.

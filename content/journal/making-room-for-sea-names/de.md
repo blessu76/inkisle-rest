@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Seekarte, Kartengestaltung, Gebietsnamen, Darstellung
 image_alt: Zwei Inselmarkierungen sind durch eine gepunktete Route verbunden, die um die angedeuteten Zeilen des Gebietstitels herum unterbrochen ist.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 Auf der Seekarte von Inkisle verbindet eine Route die Level. Bei geringer Bildschirmbreite verläuft die Strecke aus einem Seegebiet manchmal direkt hinter dessen Namen. Die Schrift lag bereits über der Route, doch zwischen den Buchstaben waren noch Punkte zu sehen.

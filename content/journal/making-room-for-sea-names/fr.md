@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, carte marine, conception de cartes, noms des mers, rendu
 image_alt: Deux repères d’îles reliés par un itinéraire en pointillés, interrompu autour des lignes qui figurent le titre d’une mer.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 Sur la carte marine d’Inkisle, un itinéraire relie les niveaux. Sur les écrans étroits, le tracé qui quitte une mer passe parfois juste derrière son nom. Les mots étaient déjà dessinés par-dessus le tracé, mais les points restaient visibles entre les lettres.

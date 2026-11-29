@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, carta náutica, diseño de mapas, nombres de mares, renderizado
 image_alt: Dos marcadores de islas unidos por una ruta punteada que se interrumpe alrededor de las líneas que representan el título de un mar.
 copy_review: iris 2026-11-29
+published: 2026-11-29T13:30+09:00
 ---
 
 En la carta náutica de Inkisle, una ruta conecta los niveles. Cuando hay poco ancho, el camino que sale de un mar a veces pasa justo por detrás de su nombre. Las palabras ya se dibujaban encima de la ruta, pero los puntos seguían asomando entre las letras.
