@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, audio de videojuegos, efectos sonoros, ambiente marino, archivos temporales
 image_alt: Una flecha une el contorno punteado de un archivo con un icono de archivo de línea continua que contiene una onda.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle reproduce los efectos sonoros y el ambiente marino desde archivos WAV temporales. Antes, el juego recordaba dónde había escrito un archivo y volvía a usar esa ruta. Si el archivo desaparecía con el juego en marcha, la ruta guardada seguía apuntando al mismo sitio, pero la siguiente reproducción podía fallar.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, audio de jeu, effets sonores, ambiance marine, fichiers temporaires
 image_alt: Une flèche relie le contour pointillé d’un fichier à une icône de fichier en trait plein qui contient une onde.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle lit les effets sonores et l’ambiance marine à partir de fichiers WAV temporaires. Le jeu mémorisait jusqu’ici l’emplacement où il avait écrit un fichier et réutilisait ce chemin. Si le fichier disparaissait pendant la partie, le chemin mémorisé pointait toujours au même endroit, mais la lecture suivante pouvait échouer.

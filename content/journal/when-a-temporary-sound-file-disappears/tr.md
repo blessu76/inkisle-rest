@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, oyun sesi, ses efektleri, deniz ambiyansı, geçici dosyalar
 image_alt: Bir ok, noktalı bir dosya taslağından içinde dalga biçimi olan düz çizgili bir dosya simgesine uzanıyor.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle ses efektlerini ve deniz ambiyansını geçici WAV dosyalarından çalıyor. Oyun önceden dosyayı nereye yazdığını hatırlıyor ve aynı yolu yeniden kullanıyordu. Oyun çalışırken dosya kaybolursa kaydedilen yol hâlâ aynı yeri gösteriyordu, ancak bir sonraki çalma işlemi başarısız olabiliyordu.

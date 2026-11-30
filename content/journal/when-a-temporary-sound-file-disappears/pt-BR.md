@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, áudio de jogo, efeitos sonoros, som ambiente do mar, arquivos temporários
 image_alt: Uma seta liga o contorno pontilhado de um arquivo a um ícone de arquivo em traço contínuo com uma onda dentro.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle reproduz efeitos sonoros e o som ambiente do mar a partir de arquivos WAV temporários. Antes, o jogo guardava o local onde tinha gravado o arquivo e reutilizava o caminho. Se o arquivo sumisse com o jogo em execução, o caminho salvo continuava apontando para o mesmo lugar, mas a próxima reprodução podia falhar.

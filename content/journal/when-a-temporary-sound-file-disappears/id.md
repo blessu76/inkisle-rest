@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, audio gim, efek suara, suara latar laut, berkas sementara
 image_alt: Sebuah panah mengarah dari gambar berkas bergaris putus-putus ke ikon berkas bergaris utuh yang berisi bentuk gelombang.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle memutar efek suara dan suara latar laut dari berkas WAV sementara. Sebelumnya, gim menyimpan lokasi berkas yang telah ditulis, lalu memakai kembali jalur yang sama. Jika berkas hilang saat gim berjalan, jalur itu masih menunjuk ke lokasi yang sama, tetapi pemutaran berikutnya bisa gagal.

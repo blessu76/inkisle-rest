@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, âm thanh trò chơi, hiệu ứng âm thanh, âm thanh nền của biển, tệp tạm
 image_alt: Một mũi tên dẫn từ hình tệp viền chấm đến biểu tượng tệp viền liền có dạng sóng bên trong.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle phát hiệu ứng và âm thanh nền của biển từ các tệp WAV tạm. Trước đây, trò chơi ghi nhớ nơi lưu tệp rồi dùng lại đường dẫn đó. Nếu tệp biến mất khi trò chơi đang chạy, đường dẫn đã lưu vẫn trỏ đến chỗ cũ, nhưng lần phát tiếp theo có thể thất bại.

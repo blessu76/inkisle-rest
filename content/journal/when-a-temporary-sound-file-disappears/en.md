@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, game audio, sound effects, sea ambience, temporary files
 image_alt: An arrow leads from a dotted file outline to a solid file icon with a wave inside.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle plays sound effects and sea ambience from temporary WAV files. The game used to remember where it had written a file and reuse that path. If the file disappeared while the game was running, the saved path still pointed to the same place, but the next playback could fail.

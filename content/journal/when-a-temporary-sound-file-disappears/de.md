@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Spielaudio, Soundeffekte, Meeresgeräusche, temporäre Dateien
 image_alt: Ein Pfeil führt vom gepunkteten Umriss einer Datei zu einem durchgezogenen Dateisymbol mit einer Wellenform.
 copy_review: iris 2026-11-29
+published: 2026-11-30T17:15+09:00
 ---
 
 Inkisle spielt Soundeffekte und Meeresgeräusche aus temporären WAV-Dateien ab. Das Spiel merkte sich bisher den Speicherort einer Datei und nutzte denselben Pfad erneut. Verschwand die Datei während des Spiels, zeigte der gespeicherte Pfad weiter an dieselbe Stelle. Die nächste Wiedergabe konnte aber scheitern.
