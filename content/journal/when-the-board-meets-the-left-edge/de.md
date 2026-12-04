@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Kampffeld, Randgeste, Touchsteuerung
 image_alt: Ein korallfarbener Pfeil führt vom linken Rand eines angedeuteten Smartphones zu einem gestrichelten Auswahlrahmen auf dem Meer.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 Wer in einem Gefecht in Inkisle den Finger vom linken Rand aus über den Bildschirm zieht, soll damit das Spielfeld bedienen. In den getesteten Smartphone-Ansichten gehört der Rand zur Spielfläche. Beginnt die Bewegung auf offener See, lässt sich ein Auswahlrahmen um Inseln ziehen. Wir entwickeln Inkisle für iOS.

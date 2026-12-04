@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, plateau de combat, geste de bord, commandes tactiles
 image_alt: Une flèche corail part du bord gauche d’un téléphone dessiné et pointe vers un cadre de sélection en pointillés sur la mer.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 Quand on fait glisser le doigt depuis le bord gauche d’un combat dans Inkisle, le plateau doit recevoir le mouvement. Dans les mises en page pour téléphone que nous avons testées, le bord fait partie de la zone de jeu. En partant du large, on peut tracer un cadre autour des îles à sélectionner. Nous développons Inkisle pour iOS.

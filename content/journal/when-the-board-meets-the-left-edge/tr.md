@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, savaş alanı, kenar hareketi, dokunmatik kontroller
 image_alt: Mercan renkli bir ok, telefon çiziminin sol kenarından denizdeki kesik çizgili seçim kutusuna uzanıyor.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 Inkisle’da savaş sırasında sol kenardan başlayan sürüklemeyi oyun alanının alması gerekiyor. Denediğimiz telefon yerleşimlerinde kenar da oynanabilir alanın bir parçası. Açık sudan sürüklemeye başlayınca adaları çevreleyen bir seçim kutusu çizebilirsiniz. Inkisle’ı iOS için geliştiriyoruz.

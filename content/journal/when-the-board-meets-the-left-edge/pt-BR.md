@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, tabuleiro de batalha, gesto na borda, controles por toque
 image_alt: Uma seta coral sai da borda esquerda do contorno de um celular e aponta para uma caixa de seleção pontilhada sobre o mar.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 Ao iniciar um arraste pela borda esquerda de uma batalha de Inkisle, o tabuleiro precisa receber o movimento. Nos layouts de celular que testamos, a borda faz parte da área de jogo. Se o gesto começar em mar aberto, dá para desenhar uma caixa de seleção em volta das ilhas. Estamos desenvolvendo Inkisle para iOS.

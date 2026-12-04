@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, bàn chơi, cử chỉ từ mép màn hình, điều khiển cảm ứng
 image_alt: Một mũi tên màu san hô đi từ mép trái khung điện thoại đến khung chọn nét đứt trên mặt biển.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 Khi bắt đầu kéo từ mép trái trong một trận Inkisle, bàn chơi cần nhận thao tác ấy. Trên các bố cục điện thoại đã thử, mép màn hình cũng thuộc vùng chơi. Kéo từ vùng biển trống có thể tạo một khung bao quanh các đảo cần chọn. Chúng tôi đang phát triển Inkisle cho iOS.

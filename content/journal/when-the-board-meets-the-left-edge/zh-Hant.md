@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 戰鬥盤面, 邊緣手勢, 觸控
 image_alt: 珊瑚色箭頭從手機外框左緣出發，指向海面上的虛線選取框。
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 在 Inkisle 的戰鬥畫面從左緣開始拖曳時，盤面需要接收這個動作。在測試使用的手機版面中，邊緣也屬於遊玩區域。從沒有島嶼的水面開始拖曳，就能畫出框選島嶼的選取框。Inkisle 正為 iOS 開發中。

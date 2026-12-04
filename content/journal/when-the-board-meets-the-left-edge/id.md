@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, papan pertempuran, gestur tepi, kendali sentuh
 image_alt: Panah berwarna koral berawal dari tepi kiri bingkai ponsel dan mengarah ke kotak seleksi bergaris putus-putus di laut.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 Saat kamu mulai menyeret dari tepi kiri dalam pertempuran Inkisle, papan perlu menerima gerakan itu. Dalam tata letak ponsel yang kami uji, tepi tersebut termasuk area bermain. Jika dimulai di laut lepas, gerakan seret dapat membuat kotak untuk memilih pulau. Kami sedang mengembangkan Inkisle untuk iOS.

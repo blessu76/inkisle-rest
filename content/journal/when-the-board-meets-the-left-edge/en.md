@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, battle board, edge gesture, touch input
 image_alt: A coral arrow starts at the left border of a phone outline and points into a dashed selection box on the sea.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 When you start a drag at the left edge of an Inkisle battle, the board needs to receive it. The edge is part of the playing surface on the phone layouts we tested. Start on open water and a drag can draw a box around islands. We’re developing Inkisle for iOS.

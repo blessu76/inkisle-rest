@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, tablero de batalla, gesto desde el borde, controles táctiles
 image_alt: Una flecha de color coral parte del borde izquierdo del contorno de un móvil y apunta a un recuadro de selección punteado sobre el mar.
 copy_review: iris 2026-11-30
+published: 2026-12-04T17:35+09:00
 ---
 
 Al iniciar un arrastre desde el borde izquierdo durante una batalla de Inkisle, el tablero debe recibir ese movimiento. En los diseños para móvil que probamos, el borde forma parte de la zona de juego. Si empiezas en mar abierto, puedes dibujar un recuadro para seleccionar islas. Estamos desarrollando Inkisle para iOS.
