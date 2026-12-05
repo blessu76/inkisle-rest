@@ -20,6 +20,6 @@ Inkisle sedang dikembangkan untuk iOS.
 
 25, 50, 75, atau 100 persen.
 
-### Mengapa pulau-pulau perlu dipikirkan bersama?
+### Apa yang terjadi pada pasukan yang tidak dikirim?
 
-Setiap pulau yang kamu kuasai menambah pasukan seiring waktu.
+Pasukan itu tetap di pulaumu dan menjaganya.

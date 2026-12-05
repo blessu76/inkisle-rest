@@ -20,6 +20,6 @@ Inkisle iOS için geliştiriliyor.
 
 Yüzde 25, 50, 75 veya 100.
 
-### Adaları birlikte düşünmek neden önemli?
+### Göndermediğim askerlere ne olur?
 
-Kontrol ettiğiniz her ada zamanla asker üretir.
+Adanızda kalır ve onu savunurlar.

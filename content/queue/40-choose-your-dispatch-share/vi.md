@@ -20,6 +20,6 @@ Inkisle đang được phát triển cho iOS.
 
 25, 50, 75 hoặc 100 phần trăm.
 
-### Vì sao nên tính các đảo cùng nhau?
+### Quân không được gửi đi sẽ ra sao?
 
-Mỗi đảo bạn kiểm soát đều tạo thêm quân theo thời gian.
+Số quân đó ở lại đảo của bạn và bảo vệ đảo.

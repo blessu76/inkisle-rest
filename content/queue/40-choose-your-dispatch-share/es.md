@@ -20,6 +20,6 @@ Inkisle está en desarrollo para iOS.
 
 Puedes enviar el 25, 50, 75 o 100 por ciento.
 
-### ¿Por qué conviene considerar las islas en conjunto?
+### ¿Qué pasa con las tropas que no envío?
 
-Cada isla que controlas aporta tropas con el tiempo.
+Se quedan en tu isla y la defienden.

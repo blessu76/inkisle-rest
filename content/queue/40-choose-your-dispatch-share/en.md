@@ -19,6 +19,6 @@ Inkisle is in development for iOS.
 
 You can send 25, 50, 75 or 100 percent.
 
-### Why consider the islands together?
+### What happens to the troops I do not send?
 
-Each island you own contributes troops over time.
+They stay on your island as its defense.

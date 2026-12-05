@@ -20,6 +20,6 @@ Inkisle wird für iOS entwickelt.
 
 25, 50, 75 oder 100 Prozent.
 
-### Warum solltest du deine Inseln gemeinsam betrachten?
+### Was passiert mit den Truppen, die du nicht sendest?
 
-Jede kontrollierte Insel erzeugt mit der Zeit Truppen.
+Sie bleiben auf deiner Insel und verteidigen sie.

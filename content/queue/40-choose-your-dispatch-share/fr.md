@@ -20,6 +20,6 @@ Inkisle est en cours de développement pour iOS.
 
 25, 50, 75 ou 100 %.
 
-### Pourquoi considérer vos îles ensemble ?
+### Que deviennent les troupes que je n’envoie pas ?
 
-Chaque île contrôlée produit des troupes avec le temps.
+Elles restent sur votre île et la défendent.

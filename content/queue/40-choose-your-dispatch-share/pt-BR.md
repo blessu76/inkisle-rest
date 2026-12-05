@@ -20,6 +20,6 @@ Inkisle está em desenvolvimento para iOS.
 
 Você pode enviar 25, 50, 75 ou 100 por cento.
 
-### Por que pensar nas ilhas em conjunto?
+### O que acontece com as tropas que não envio?
 
-Cada ilha que você controla contribui com tropas ao longo do tempo.
+Elas ficam na sua ilha e a defendem.
