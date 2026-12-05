@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, yerelleştirme, savaş ipuçları, oyun terimleri
 image_alt: İki kâğıtta, aynı katmanlı ada simgesinin üzerinde farklı yazı satırları var.
 copy_review: iris 2026-11-30
+published: 2026-12-05T15:39+09:00
 ---
 
 Inkisle’da bir kural yeniden karşınıza çıktığında ekrandaki sözler onu tanımanıza yardımcı olmalı. 26–30. perdeleri ve finali gözden geçirirken 120 metin girdisini 12 dilde karşılaştırdık. Inkisle’ı iOS için geliştiriyoruz.

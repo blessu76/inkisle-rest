@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, bản địa hóa, gợi ý chiến đấu, thuật ngữ trò chơi
 image_alt: Hai tờ giấy có những dòng chữ khác nhau phía trên cùng một biểu tượng đảo có lớp che.
 copy_review: iris 2026-11-30
+published: 2026-12-05T15:39+09:00
 ---
 
 Khi một quy tắc xuất hiện trở lại trong Inkisle, lời trên màn hình cần giúp bạn nhận ra quy tắc ấy. Trong đợt rà soát hồi 26–30 và phần kết, chúng tôi đối chiếu 120 mục văn bản bằng 12 ngôn ngữ. Chúng tôi đang phát triển Inkisle cho iOS.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, pelokalan, petunjuk pertempuran, istilah gim
 image_alt: Dua lembar kertas memuat baris teks yang berbeda di atas simbol pulau berlapis yang sama.
 copy_review: iris 2026-11-30
+published: 2026-12-05T15:39+09:00
 ---
 
 Saat sebuah aturan muncul lagi di Inkisle, kata-kata di layar seharusnya membantumu mengenalinya. Saat meninjau babak 26–30 dan bagian penutup, kami mencocokkan 120 entri teks dalam 12 bahasa. Kami sedang mengembangkan Inkisle untuk iOS.

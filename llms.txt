@@ -22,6 +22,7 @@ Inkisle is a single-player, offline island-conquest strategy game by ipe() (http
 
 ## Journal posts (English)
 
+- [The same rule across languages](https://inkisle.ipe.rest/journal/same-rule-across-languages/) — 2026-12-05 — In Inkisle’s later acts, we compared familiar game terms and battle hints across languages so players could recognize the rules they had learned.
 - [When the board meets the left edge](https://inkisle.ipe.rest/journal/when-the-board-meets-the-left-edge/) — 2026-12-04 — Inkisle’s battle board reaches the edge of the screen. We checked where a drag goes when a finger starts there.
 - [When a temporary sound file disappears](https://inkisle.ipe.rest/journal/when-a-temporary-sound-file-disappears/) — 2026-11-30 — Inkisle now checks its temporary sound files before playback and rebuilds a missing file when a sound needs it.
 - [Making room for sea names](https://inkisle.ipe.rest/journal/making-room-for-sea-names/) — 2026-11-29 — On narrow charts, a dotted route showed through some sea names. We made the route layer leave a gap that follows the size of the title.

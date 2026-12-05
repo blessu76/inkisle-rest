@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Lokalisierung, Gefechtshinweise, Spielbegriffe
 image_alt: Zwei Zettel zeigen unterschiedliche Textzeilen über demselben Symbol einer Insel mit Schutzschicht.
 copy_review: iris 2026-11-30
+published: 2026-12-05T15:39+09:00
 ---
 
 Wenn eine Regel in Inkisle wiederkehrt, sollen die Wörter auf dem Bildschirm dabei helfen, sie wiederzuerkennen. Bei der Prüfung der Akte 26–30 und des Endes verglichen wir 120 Texteinträge in 12 Sprachen. Wir entwickeln Inkisle für iOS.

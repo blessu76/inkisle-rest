@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, localization, battle hints, game terminology
 image_alt: Two slips of paper show different lines of text above the same layered island symbol.
 copy_review: iris 2026-11-30
+published: 2026-12-05T15:39+09:00
 ---
 
 When a rule returns in Inkisle, the words on screen should help you recognize it. In a cross-check of acts 26–30 and the ending, we reviewed 120 text entries across 12 languages. We’re developing Inkisle for iOS.

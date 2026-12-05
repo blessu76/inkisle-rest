@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 在地化, 戰鬥提示, 遊戲用語
 image_alt: 兩張紙上有不同的文字，下方畫著相同的帶層島嶼符號。
 copy_review: iris 2026-11-30
+published: 2026-12-05T15:39+09:00
 ---
 
 在 Inkisle 再次遇到學過的規則時，畫面上的文字應該能讓你認出它。我們交叉檢查第 26–30 幕和結尾時，對照了 12 種語言的 120 個文字項目。Inkisle 正為 iOS 開發中。

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, localização, dicas de batalha, termos do jogo
 image_alt: Dois papéis mostram linhas de texto diferentes acima do mesmo símbolo de uma ilha com camadas.
 copy_review: iris 2026-11-30
+published: 2026-12-05T15:39+09:00
 ---
 
 Quando uma regra volta a aparecer em Inkisle, o texto na tela deve ajudar você a reconhecê-la. Na revisão dos atos 26–30 e do desfecho, comparamos 120 entradas de texto em 12 idiomas. Estamos desenvolvendo Inkisle para iOS.
