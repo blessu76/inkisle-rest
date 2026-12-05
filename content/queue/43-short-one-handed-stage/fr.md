@@ -20,6 +20,6 @@ Inkisle est en cours de développement pour iOS.
 
 Non. Les niveaux ne nécessitent pas de réseau.
 
-### Pourquoi considérer vos îles ensemble ?
+### Combien de temps dure un niveau ?
 
-Chaque île contrôlée produit des troupes avec le temps.
+Environ 3 à 5 minutes, en portrait et à une main.

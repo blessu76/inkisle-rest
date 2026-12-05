@@ -20,6 +20,6 @@ Inkisle est en cours de développement pour iOS.
 
 Non. Elles possèdent un nombre fixe de troupes.
 
-### Pourquoi considérer vos îles ensemble ?
+### Comment décider d’attaquer une île neutre ?
 
-Chaque île contrôlée produit des troupes avec le temps.
+Comparez son nombre fixe de troupes à la flotte que vous pouvez envoyer.

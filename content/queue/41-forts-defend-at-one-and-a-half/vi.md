@@ -20,6 +20,6 @@ Inkisle đang được phát triển cho iOS.
 
 Bằng 1,5 lần số quân của pháo đài.
 
-### Vì sao nên tính các đảo cùng nhau?
+### Khi nào hạm đội đến nơi chiếm được đảo?
 
-Mỗi đảo bạn kiểm soát đều tạo thêm quân theo thời gian.
+Chỉ khi quân của hạm đội nhiều hơn sức phòng thủ của đảo.

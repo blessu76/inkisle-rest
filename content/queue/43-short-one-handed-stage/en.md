@@ -19,6 +19,6 @@ Inkisle is in development for iOS.
 
 No. Stages need no network.
 
-### Why consider the islands together?
+### How long does a stage take?
 
-Each island you own contributes troops over time.
+About 3 to 5 minutes, played upright with one hand.

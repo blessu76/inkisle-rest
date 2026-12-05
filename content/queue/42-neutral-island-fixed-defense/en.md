@@ -19,6 +19,6 @@ Inkisle is in development for iOS.
 
 They hold a fixed number of troops.
 
-### Why consider the islands together?
+### How do I decide whether to attack a neutral island?
 
-Each island you own contributes troops over time.
+Compare its fixed troop count with the fleet you can send.

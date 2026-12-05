@@ -20,6 +20,6 @@ Inkisle iOS için geliştiriliyor.
 
 Hayır. Sabit sayıda asker bulundururlar.
 
-### Adaları birlikte düşünmek neden önemli?
+### Tarafsız bir adaya saldırıp saldırmamaya nasıl karar veririm?
 
-Kontrol ettiğiniz her ada zamanla asker üretir.
+Sabit asker sayısını gönderebileceğiniz filoyla karşılaştırın.

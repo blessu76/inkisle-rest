@@ -20,6 +20,6 @@ Inkisle iOS için geliştiriliyor.
 
 Asker sayısının 1,5 katı.
 
-### Adaları birlikte düşünmek neden önemli?
+### Gelen filo bir adayı ne zaman ele geçirir?
 
-Kontrol ettiğiniz her ada zamanla asker üretir.
+Yalnızca askerleri adanın savunmasını aştığında.

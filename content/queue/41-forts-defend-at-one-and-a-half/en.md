@@ -19,6 +19,6 @@ Inkisle is in development for iOS.
 
 It defends at 1.5 times its troop number.
 
-### Why consider the islands together?
+### When does an arriving fleet capture an island?
 
-Each island you own contributes troops over time.
+Only when its troops outnumber the island’s defense.

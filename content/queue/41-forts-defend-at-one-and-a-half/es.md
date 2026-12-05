@@ -20,6 +20,6 @@ Inkisle está en desarrollo para iOS.
 
 Defiende con 1,5 veces su número de tropas.
 
-### ¿Por qué conviene considerar las islas en conjunto?
+### ¿Cuándo conquista una isla la flota que llega?
 
-Cada isla que controlas aporta tropas con el tiempo.
+Solo cuando sus tropas superan la defensa de la isla.

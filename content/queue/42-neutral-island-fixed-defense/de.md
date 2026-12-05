@@ -20,6 +20,6 @@ Inkisle wird für iOS entwickelt.
 
 Nein. Sie besitzen eine feste Truppenzahl.
 
-### Warum solltest du deine Inseln gemeinsam betrachten?
+### Wie entscheide ich, ob ich eine neutrale Insel angreife?
 
-Jede kontrollierte Insel erzeugt mit der Zeit Truppen.
+Vergleiche ihre feste Truppenzahl mit der Flotte, die du senden kannst.

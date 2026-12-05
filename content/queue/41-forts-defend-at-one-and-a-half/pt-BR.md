@@ -20,6 +20,6 @@ Inkisle está em desenvolvimento para iOS.
 
 Defende com 1,5 vez seu número de tropas.
 
-### Por que pensar nas ilhas em conjunto?
+### Quando a frota que chega conquista uma ilha?
 
-Cada ilha que você controla contribui com tropas ao longo do tempo.
+Só quando suas tropas superam a defesa da ilha.

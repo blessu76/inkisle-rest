@@ -20,6 +20,6 @@ Inkisle sedang dikembangkan untuk iOS.
 
 Sebesar 1,5 kali jumlah pasukannya.
 
-### Mengapa pulau-pulau perlu dipikirkan bersama?
+### Kapan armada yang tiba merebut pulau?
 
-Setiap pulau yang kamu kuasai menambah pasukan seiring waktu.
+Hanya jika pasukannya melebihi pertahanan pulau itu.

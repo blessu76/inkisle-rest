@@ -20,6 +20,6 @@ Inkisle está em desenvolvimento para iOS.
 
 Não. Elas têm um número fixo de tropas.
 
-### Por que pensar nas ilhas em conjunto?
+### Como decido se ataco uma ilha neutra?
 
-Cada ilha que você controla contribui com tropas ao longo do tempo.
+Compare o número fixo de tropas dela com a frota que você pode enviar.

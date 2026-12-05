@@ -20,6 +20,6 @@ Inkisle est en cours de développement pour iOS.
 
 1,5 fois son nombre de troupes.
 
-### Pourquoi considérer vos îles ensemble ?
+### Quand une flotte qui arrive capture-t-elle une île ?
 
-Chaque île contrôlée produit des troupes avec le temps.
+Seulement si ses troupes dépassent la défense de l’île.

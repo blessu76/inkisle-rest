@@ -20,6 +20,6 @@ Inkisle está en desarrollo para iOS.
 
 No. Las fases no requieren conexión de red.
 
-### ¿Por qué conviene considerar las islas en conjunto?
+### ¿Cuánto dura una fase?
 
-Cada isla que controlas aporta tropas con el tiempo.
+Unos 3 a 5 minutos, con la pantalla vertical y una sola mano.

@@ -20,6 +20,6 @@ Inkisle wird für iOS entwickelt.
 
 Das 1,5-Fache seiner Truppenzahl.
 
-### Warum solltest du deine Inseln gemeinsam betrachten?
+### Wann erobert eine ankommende Flotte eine Insel?
 
-Jede kontrollierte Insel erzeugt mit der Zeit Truppen.
+Nur wenn ihre Truppen die Verteidigung der Insel übertreffen.

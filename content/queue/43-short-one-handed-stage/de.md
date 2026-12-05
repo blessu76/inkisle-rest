@@ -20,6 +20,6 @@ Inkisle wird für iOS entwickelt.
 
 Nein. Die Runden brauchen kein Netzwerk.
 
-### Warum solltest du deine Inseln gemeinsam betrachten?
+### Wie lange dauert eine Runde?
 
-Jede kontrollierte Insel erzeugt mit der Zeit Truppen.
+Etwa 3 bis 5 Minuten, im Hochformat mit einer Hand.

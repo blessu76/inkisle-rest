@@ -20,6 +20,6 @@ Inkisle đang được phát triển cho iOS.
 
 Không. Màn chơi không cần mạng.
 
-### Vì sao nên tính các đảo cùng nhau?
+### Mỗi màn kéo dài bao lâu?
 
-Mỗi đảo bạn kiểm soát đều tạo thêm quân theo thời gian.
+Khoảng 3–5 phút, chơi trên màn hình dọc bằng một tay.

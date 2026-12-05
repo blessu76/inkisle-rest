@@ -20,6 +20,6 @@ Inkisle sedang dikembangkan untuk iOS.
 
 Tidak. Stage tidak memerlukan jaringan.
 
-### Mengapa pulau-pulau perlu dipikirkan bersama?
+### Berapa lama satu stage?
 
-Setiap pulau yang kamu kuasai menambah pasukan seiring waktu.
+Sekitar 3–5 menit, di layar tegak dengan satu tangan.

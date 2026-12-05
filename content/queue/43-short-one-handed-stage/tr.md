@@ -20,6 +20,6 @@ Inkisle iOS için geliştiriliyor.
 
 Hayır. Bölümler ağ bağlantısı gerektirmez.
 
-### Adaları birlikte düşünmek neden önemli?
+### Bir bölüm ne kadar sürer?
 
-Kontrol ettiğiniz her ada zamanla asker üretir.
+Yaklaşık 3–5 dakika; dikey ekranda tek elle oynanır.

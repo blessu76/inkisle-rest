@@ -20,6 +20,6 @@ Inkisle sedang dikembangkan untuk iOS.
 
 Tidak. Jumlah pasukannya tetap.
 
-### Mengapa pulau-pulau perlu dipikirkan bersama?
+### Bagaimana memutuskan apakah menyerang pulau netral?
 
-Setiap pulau yang kamu kuasai menambah pasukan seiring waktu.
+Bandingkan jumlah pasukannya yang tetap dengan armada yang bisa kamu kirim.

@@ -20,6 +20,6 @@ Inkisle đang được phát triển cho iOS.
 
 Không. Chúng có số quân cố định.
 
-### Vì sao nên tính các đảo cùng nhau?
+### Làm sao quyết định có tấn công đảo trung lập không?
 
-Mỗi đảo bạn kiểm soát đều tạo thêm quân theo thời gian.
+Hãy so số quân cố định của đảo với hạm đội bạn có thể điều đi.

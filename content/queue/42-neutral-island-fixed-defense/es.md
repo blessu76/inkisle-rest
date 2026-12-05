@@ -20,6 +20,6 @@ Inkisle está en desarrollo para iOS.
 
 No. Tienen una cantidad fija de tropas.
 
-### ¿Por qué conviene considerar las islas en conjunto?
+### ¿Cómo decido si atacar una isla neutral?
 
-Cada isla que controlas aporta tropas con el tiempo.
+Compara su cantidad fija de tropas con la flota que puedes enviar.
