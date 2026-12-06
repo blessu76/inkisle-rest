@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, papan pertempuran, pelabuhan, bidikan, jeda
 image_alt: Panel pelabuhan menutupi salah satu papan laut. Di papan lain, lingkar bidik berwarna koral mengelilingi sebuah pulau.
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 Kamu dapat membuka pelabuhan di tengah pertempuran Inkisle. Selama pelabuhan terbuka, pertempuran berhenti. Tutup pelabuhan dan pertempuran berlanjut. Kami sedang mengembangkan Inkisle untuk iOS.

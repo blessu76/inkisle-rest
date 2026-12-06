@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 戦闘盤面, 港, 照準, 一時停止
 image_alt: 一方の海の盤面には港のパネルが重なり、もう一方ではサンゴ色の照準リングが島を囲んでいます。
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 Inkisleでは戦闘中に港を開けます。港が開いているあいだ、戦闘は進みません。港を閉じると、戦闘が再開します。InkisleはiOS向けに開発中です。

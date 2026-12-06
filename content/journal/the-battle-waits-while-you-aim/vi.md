@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, bàn chơi, cảng, ngắm mục tiêu, tạm dừng
 image_alt: Bảng điều khiển ở cảng che một bàn chơi trên biển, còn ở bàn bên kia, một vòng ngắm màu san hô bao quanh một hòn đảo.
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 Bạn có thể mở cảng giữa một trận đấu trong Inkisle. Khi cảng mở, trận đấu tạm dừng. Đóng cảng để trận đấu tiếp tục. Chúng tôi đang phát triển Inkisle cho iOS.

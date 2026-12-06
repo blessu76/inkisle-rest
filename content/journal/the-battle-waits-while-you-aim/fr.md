@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, plateau de combat, port, visée, pause
 image_alt: Le panneau du port recouvre un plateau marin. Sur l’autre, un cercle de visée corail entoure une île.
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 Vous pouvez ouvrir le port en plein combat dans Inkisle. Tant qu’il reste ouvert, le combat s’arrête. Quand vous refermez le port, le combat reprend. Nous développons Inkisle pour iOS.

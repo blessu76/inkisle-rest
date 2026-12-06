@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 戰鬥盤面, 港口, 瞄準, 暫停
 image_alt: 一邊的海上盤面被港口面板覆蓋，另一邊有一個珊瑚色的瞄準環圈住島嶼。
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 在 Inkisle 中，你可以在戰鬥途中開啟港口。港口開啟期間，戰鬥會暫停。關閉港口後，戰鬥便會繼續。Inkisle 正為 iOS 開發中。

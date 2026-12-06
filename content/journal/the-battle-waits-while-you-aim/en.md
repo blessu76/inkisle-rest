@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, battle board, harbor, targeting, pause
 image_alt: A harbor panel covers one sea board, and a coral aiming ring surrounds an island on the other.
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 You can open the harbor in the middle of an Inkisle battle. While it’s open, the battle stops advancing. Close the harbor and the battle continues. We’re developing Inkisle for iOS.

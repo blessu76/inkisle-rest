@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Kampffeld, Hafen, Zielauswahl, Pause
 image_alt: Auf einem Spielfeld liegt das Hafenfenster über dem Meer. Auf dem anderen umgibt ein korallfarbener Zielring eine Insel.
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 Du kannst in Inkisle mitten im Gefecht den Hafen öffnen. Solange der Hafen offen ist, steht das Gefecht still. Wenn du den Hafen schließt, geht es weiter. Wir entwickeln Inkisle für iOS.

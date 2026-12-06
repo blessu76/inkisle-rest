@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, tablero de batalla, puerto, puntería, pausa
 image_alt: Un panel del puerto cubre un tablero marino y, en el otro, un anillo coral rodea una isla.
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 Puedes abrir el puerto en mitad de una batalla de Inkisle. Mientras está abierto, la batalla deja de avanzar. Cuando lo cierras, la batalla continúa. Estamos desarrollando Inkisle para iOS.

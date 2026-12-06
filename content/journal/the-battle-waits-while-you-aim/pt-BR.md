@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, tabuleiro de batalha, porto, mira, pausa
 image_alt: O painel do porto cobre um tabuleiro no mar e, no outro, um anel coral circunda uma ilha.
 copy_review: iris 2026-11-30
+published: 2026-12-06T12:07+09:00
 ---
 
 Você pode abrir o porto no meio de uma batalha em Inkisle. Enquanto ele está aberto, a batalha para de avançar. Quando você fecha o porto, a batalha continua. Estamos desenvolvendo Inkisle para iOS.
