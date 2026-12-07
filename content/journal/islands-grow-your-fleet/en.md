@@ -7,6 +7,7 @@ category: making-of
 keywords: islands, troops, production
 image_alt: A fleet setting out from an island on a sea chart
 copy_review: quill 2026-12-05
+published: 2026-12-07T17:25+09:00
 ---
 
 In Inkisle, every island you own produces troops over time. That gives you a reason to think about the islands you hold as a group: each one contributes to your growing fleet. Neutral islands work differently. They begin with a fixed number of troops, so you can weigh that defense before sending a fleet.

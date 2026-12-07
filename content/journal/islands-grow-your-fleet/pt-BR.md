@@ -8,6 +8,7 @@ category: making-of
 keywords: ilhas, tropas, produção
 image_alt: Uma frota partindo de uma ilha no mapa
 copy_review: quill 2026-12-05
+published: 2026-12-07T17:25+09:00
 ---
 
 Em Inkisle, cada ilha que você conquista produz tropas com o passar do tempo. Por isso, vale pensar no conjunto de ilhas que você controla: cada uma contribui para sua frota. Ilhas neutras são diferentes. Elas começam com um número fixo de tropas, então você pode avaliar a defesa antes de enviar uma frota.

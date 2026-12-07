@@ -8,6 +8,7 @@ category: making-of
 keywords: îles, troupes, production
 image_alt: Une flotte quitte une île sur la carte
 copy_review: quill 2026-12-05
+published: 2026-12-07T17:25+09:00
 ---
 
 Dans Inkisle, chaque île que vous contrôlez produit des troupes au fil du temps. Il est donc utile de considérer vos îles ensemble : chacune contribue à votre flotte. Les îles neutres sont différentes. Elles commencent avec un nombre fixe de troupes, ce qui permet d’évaluer leur défense avant d’envoyer une flotte.

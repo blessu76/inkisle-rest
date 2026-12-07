@@ -8,6 +8,7 @@ category: making-of
 keywords: đảo, quân, sản xuất
 image_alt: Hạm đội rời một hòn đảo trên bản đồ biển
 copy_review: quill 2026-12-05
+published: 2026-12-07T17:25+09:00
 ---
 
 Trong Inkisle, mỗi hòn đảo bạn chiếm sẽ tạo quân theo thời gian. Vì vậy, hãy nhìn các đảo mình sở hữu như một nhóm: mỗi đảo đều góp thêm cho hạm đội. Đảo trung lập thì khác, chúng bắt đầu với số quân cố định để bạn cân nhắc phòng thủ trước khi điều hạm đội tới.

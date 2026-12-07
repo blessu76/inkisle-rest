@@ -8,6 +8,7 @@ category: making-of
 keywords: pulau, pasukan, produksi
 image_alt: Armada berangkat dari sebuah pulau di peta
 copy_review: quill 2026-12-05
+published: 2026-12-07T17:25+09:00
 ---
 
 Di Inkisle, setiap pulau yang kamu kuasai menghasilkan pasukan seiring waktu. Karena itu, pulau-pulau yang kamu miliki bisa dipikirkan sebagai satu kesatuan: masing-masing menambah armadamu. Pulau netral berbeda. Jumlah pasukannya tetap sejak awal, jadi kamu bisa memperkirakan pertahanannya sebelum mengirim armada.

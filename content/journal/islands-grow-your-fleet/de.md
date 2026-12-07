@@ -8,6 +8,7 @@ category: making-of
 keywords: Inseln, Truppen, Produktion
 image_alt: Eine Flotte fährt von einer Insel auf der Karte los
 copy_review: quill 2026-12-05
+published: 2026-12-07T17:25+09:00
 ---
 
 In Inkisle erzeugt jede Insel, die du kontrollierst, mit der Zeit Truppen. Deshalb lohnt es sich, deine Inseln zusammen zu betrachten: Jede trägt zu deiner wachsenden Flotte bei. Neutrale Inseln funktionieren anders. Sie beginnen mit einer festen Truppenzahl, sodass du ihre Verteidigung vor dem Abschicken einer Flotte einschätzen kannst.
