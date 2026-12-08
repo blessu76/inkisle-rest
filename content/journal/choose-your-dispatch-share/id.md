@@ -8,6 +8,7 @@ category: making-of
 keywords: armada, pengiriman, strategi
 image_alt: Bilah dengan empat persentase pengiriman armada
 copy_review: quill 2026-12-05
+published: 2026-12-08T14:58+09:00
 ---
 
 Untuk mengirim armada, seret dari salah satu pulau milikmu ke pulau lain. Bilah di bagian bawah memungkinkanmu memilih 25, 50, 75, atau 100 persen pasukan. Pilih sesuai rencanamu: mengirim lebih banyak dapat memperkuat serangan, sedangkan pasukan yang tinggal menjaga pulau.

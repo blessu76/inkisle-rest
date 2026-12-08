@@ -22,6 +22,7 @@ Inkisle is a single-player, offline island-conquest strategy game by ipe() (http
 
 ## Journal posts (English)
 
+- [Choose how much of your island to send](https://inkisle.ipe.rest/journal/choose-your-dispatch-share/) — 2026-12-08 — The dispatch bar offers four fleet sizes: 25, 50, 75 or 100 percent.
 - [Every island adds to your fleet](https://inkisle.ipe.rest/journal/islands-grow-your-fleet/) — 2026-12-07 — Owned islands produce troops over time; neutral islands begin with a fixed number.
 - [The battle waits while you aim](https://inkisle.ipe.rest/journal/the-battle-waits-while-you-aim/) — 2026-12-06 — When you open the harbor or choose a target in Inkisle, the battle pauses. The aiming ring can still move.
 - [The same rule across languages](https://inkisle.ipe.rest/journal/same-rule-across-languages/) — 2026-12-05 — In Inkisle’s later acts, we compared familiar game terms and battle hints across languages so players could recognize the rules they had learned.

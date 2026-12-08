@@ -8,6 +8,7 @@ category: making-of
 keywords: flotte, envoi, stratégie
 image_alt: Une barre affichant quatre proportions d’envoi
 copy_review: quill 2026-12-05
+published: 2026-12-08T14:58+09:00
 ---
 
 Pour envoyer une flotte, faites glisser depuis l’une de vos îles vers une autre. La barre en bas permet de choisir 25, 50, 75 ou 100 % des troupes. Choisissez selon votre plan : en envoyer davantage peut renforcer l’attaque, tandis que les troupes gardées sur place défendent l’île.
