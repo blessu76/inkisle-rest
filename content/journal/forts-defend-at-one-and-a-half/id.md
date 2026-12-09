@@ -8,6 +8,7 @@ category: making-of
 keywords: benteng, pertahanan, perebutan
 image_alt: Armada mendekati pulau yang dijaga benteng
 copy_review: quill 2026-12-05
+published: 2026-12-09T15:31+09:00
 ---
 
 Armada merebut pulau hanya jika jumlah pasukan yang tiba lebih banyak daripada pasukan di pulau itu. Benteng mengubah nilai pertahanan: benteng bertahan dengan 1,5 kali jumlah pasukannya. Periksa pertahanan sebelum menentukan jumlah yang dikirim.

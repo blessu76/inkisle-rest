@@ -8,6 +8,7 @@ category: making-of
 keywords: Forts, Verteidigung, Eroberung
 image_alt: Eine Flotte nähert sich einer Insel mit Fort
 copy_review: quill 2026-12-05
+published: 2026-12-09T15:31+09:00
 ---
 
 Eine Flotte erobert eine Insel nur, wenn sie mit mehr Truppen ankommt, als dort stationiert sind. Ein Fort verändert den Verteidigungswert: Es verteidigt mit dem 1,5-Fachen seiner Truppenzahl. Prüfe die Verteidigung, bevor du deine Flottengröße festlegst.

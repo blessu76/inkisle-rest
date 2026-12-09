@@ -7,6 +7,7 @@ category: making-of
 keywords: forts, defense, capture
 image_alt: A fleet approaching an island defended by a fort
 copy_review: quill 2026-12-05
+published: 2026-12-09T15:31+09:00
 ---
 
 An arriving fleet captures an island only when it has more troops than the island holds. A fort changes how much defense that number represents: forts defend at 1.5 times their number. Check the defending force before choosing how many troops to send.
