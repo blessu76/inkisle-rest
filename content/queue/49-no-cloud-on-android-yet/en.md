@@ -9,7 +9,7 @@ image_alt: Two phone outlines, one linked to a cloud and one standing alone, bes
 copy_review: quill 2026-12-11
 ---
 
-Inkisle saves progress through one piece of shared code. On iOS that code hands the game a store backed by iCloud, so progress, the language and nickname choices and the free Ink balance follow the same Apple account to another device. On Android the same call returns a store that keeps everything on the phone. We’re developing Inkisle for iOS.
+Inkisle saves progress through one piece of shared code. On iOS that code hands the game a store backed by iCloud, so progress, the language and nickname choices and the free Ink balance follow the same Apple account to another device. On Android the same call returns a store that keeps everything on the phone. We’re developing Inkisle for both iOS and Android.
 
 The leaderboard follows the same pattern. iOS submits scores through Game Center. On Android the code asks for a score sink and gets one that does nothing, and the Play Games app id and board ids are still empty, so the leaderboard screen stays hidden rather than showing a button that cannot work.
 

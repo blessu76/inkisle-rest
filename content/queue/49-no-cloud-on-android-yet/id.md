@@ -10,7 +10,7 @@ image_alt: Dua garis luar ponsel, satu tersambung ke awan dan satu berdiri sendi
 copy_review: quill 2026-12-11
 ---
 
-Inkisle menyimpan kemajuan lewat satu bagian kode bersama. Di iOS, kode itu menyerahkan ke game penyimpanan yang ditopang iCloud, sehingga kemajuan, pilihan bahasa dan nama panggilan, serta saldo Ink gratis mengikuti akun Apple yang sama ke perangkat lain. Di Android, panggilan yang sama mengembalikan penyimpanan yang menahan semuanya di ponsel. Kami mengembangkan Inkisle untuk iOS.
+Inkisle menyimpan kemajuan lewat satu bagian kode bersama. Di iOS, kode itu menyerahkan ke game penyimpanan yang ditopang iCloud, sehingga kemajuan, pilihan bahasa dan nama panggilan, serta saldo Ink gratis mengikuti akun Apple yang sama ke perangkat lain. Di Android, panggilan yang sama mengembalikan penyimpanan yang menahan semuanya di ponsel. Kami mengembangkan Inkisle untuk iOS dan Android.
 
 Papan peringkat mengikuti pola yang sama. iOS mengirim skor lewat Game Center. Di Android, kode meminta penerima skor dan menerima satu yang tak melakukan apa pun, dan id aplikasi Play Games serta id papan masih kosong, jadi layar papan peringkat tetap tersembunyi alih-alih menampilkan tombol yang tak bisa bekerja.
 

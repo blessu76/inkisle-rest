@@ -10,7 +10,7 @@ image_alt: Hai đường viền điện thoại, một nối vào đám mây và
 copy_review: quill 2026-12-11
 ---
 
-Inkisle lưu tiến trình bằng một đoạn mã chung duy nhất. Trên iOS, đoạn mã ấy trao cho trò chơi một kho lưu dựa trên iCloud, nên tiến trình, lựa chọn ngôn ngữ và tên gọi, và số Ink miễn phí đi theo cùng một tài khoản Apple sang thiết bị khác. Trên Android, cùng lời gọi ấy trả về một kho lưu giữ mọi thứ trong điện thoại. Chúng tôi đang phát triển Inkisle cho iOS.
+Inkisle lưu tiến trình bằng một đoạn mã chung duy nhất. Trên iOS, đoạn mã ấy trao cho trò chơi một kho lưu dựa trên iCloud, nên tiến trình, lựa chọn ngôn ngữ và tên gọi, và số Ink miễn phí đi theo cùng một tài khoản Apple sang thiết bị khác. Trên Android, cùng lời gọi ấy trả về một kho lưu giữ mọi thứ trong điện thoại. Chúng tôi đang phát triển Inkisle cho cả iOS lẫn Android.
 
 Bảng xếp hạng cũng theo cùng khuôn mẫu. iOS gửi điểm qua Game Center. Trên Android, mã yêu cầu một nơi nhận điểm và nhận được một nơi không làm gì cả, còn id ứng dụng Play Games và id bảng vẫn trống, nên màn hình bảng xếp hạng vẫn ẩn thay vì hiện một nút không thể hoạt động.
 

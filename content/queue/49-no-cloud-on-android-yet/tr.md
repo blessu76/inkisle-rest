@@ -10,7 +10,7 @@ image_alt: Biri buluta bağlı, diğeri tek başına duran iki telefon ana hatt�
 copy_review: quill 2026-12-11
 ---
 
-Inkisle ilerlemeyi tek bir paylaşılan kod parçasıyla kaydeder. iOS'ta bu kod oyuna iCloud'a dayanan bir depo verir, böylece ilerleme, dil ve takma ad seçimi ve ücretsiz Ink bakiyesi aynı Apple hesabıyla başka bir cihaza taşınır. Android'de aynı çağrı her şeyi telefonda tutan bir depo döndürür. Inkisle'ı iOS için geliştiriyoruz.
+Inkisle ilerlemeyi tek bir paylaşılan kod parçasıyla kaydeder. iOS'ta bu kod oyuna iCloud'a dayanan bir depo verir, böylece ilerleme, dil ve takma ad seçimi ve ücretsiz Ink bakiyesi aynı Apple hesabıyla başka bir cihaza taşınır. Android'de aynı çağrı her şeyi telefonda tutan bir depo döndürür. Inkisle'ı hem iOS hem Android için geliştiriyoruz.
 
 Sıralama da aynı kalıbı izler. iOS skorları Game Center üzerinden gönderir. Android'de kod bir skor alıcısı ister ve hiçbir şey yapmayan bir tane alır; Play Games uygulama kimliği ile tablo kimlikleri hâlâ boştur, bu yüzden sıralama ekranı çalışamayacak bir düğme göstermek yerine gizli kalır.
 

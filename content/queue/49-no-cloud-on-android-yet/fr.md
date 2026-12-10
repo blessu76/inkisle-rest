@@ -10,7 +10,7 @@ image_alt: Deux contours de téléphone, l'un relié à un nuage et l'autre seul
 copy_review: quill 2026-12-11
 ---
 
-Inkisle enregistre la progression avec un seul morceau de code partagé. Sur iOS, ce code remet au jeu un stockage adossé à iCloud, si bien que la progression, le choix de langue et de pseudo et le solde d'Ink gratuit suivent le même compte Apple vers un autre appareil. Sur Android, le même appel renvoie un stockage qui garde tout sur le téléphone. Nous développons Inkisle pour iOS.
+Inkisle enregistre la progression avec un seul morceau de code partagé. Sur iOS, ce code remet au jeu un stockage adossé à iCloud, si bien que la progression, le choix de langue et de pseudo et le solde d'Ink gratuit suivent le même compte Apple vers un autre appareil. Sur Android, le même appel renvoie un stockage qui garde tout sur le téléphone. Nous développons Inkisle pour iOS et Android.
 
 Le classement suit le même schéma. iOS envoie les scores via Game Center. Sur Android, le code demande un récepteur de scores et en reçoit un qui ne fait rien, et l'identifiant d'appli Play Games et les identifiants de tableau sont encore vides, donc l'écran de classement reste masqué au lieu d'afficher un bouton inopérant.
 
