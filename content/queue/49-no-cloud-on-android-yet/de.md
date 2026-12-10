@@ -7,20 +7,20 @@ translation_of: en
 category: making-of
 keywords: Inkisle, Android, iCloud, Rangliste
 image_alt: Zwei Telefonumrisse, einer mit einer Cloud verbunden, einer allein stehend, daneben ein leerer Punkttafel-Rahmen.
-copy_review: quill 2026-12-08
+copy_review: quill 2026-12-11
 ---
 
-Inkisle speichert den Fortschritt mit einem einzigen gemeinsamen Codestück. Unter iOS übergibt dieses Codestück dem Spiel einen Speicher, der auf iCloud aufsetzt, sodass Fortschritt, Einstellungen und der Gratis-Ink-Stand demselben Apple-Konto auf ein anderes Gerät folgen. Unter Android liefert derselbe Aufruf einen Speicher, der alles auf dem Telefon behält. Wir entwickeln Inkisle für iOS.
+Inkisle speichert den Fortschritt mit einem einzigen gemeinsamen Codestück. Unter iOS übergibt dieses Codestück dem Spiel einen Speicher, der auf iCloud aufsetzt, sodass Fortschritt, die Sprach- und Namenswahl und der Gratis-Ink-Stand demselben Apple-Konto auf ein anderes Gerät folgen. Unter Android liefert derselbe Aufruf einen Speicher, der alles auf dem Telefon behält. Wir entwickeln Inkisle für iOS.
 
 Die Rangliste folgt demselben Muster. iOS sendet Punkte über Game Center. Unter Android fragt der Code nach einem Punkte-Ziel und bekommt eines, das nichts tut, und die Play-Games-App-ID und die Board-IDs sind noch leer, deshalb bleibt der Ranglistenbildschirm verborgen, statt eine Taste zu zeigen, die nicht funktionieren kann.
 
-Das ist ein bewusster Haltepunkt, kein Fehler, den man allein in der App behebt. Android kann dieselben Speicherschlüssel und dieselben Zusammenführungsregeln wiederverwenden, sobald das gemeinsame Kit einen Android-Weg hat — am wahrscheinlichsten Google Play Games Saved Games, mit dem Gerätespeicher als Rückfall, wenn niemand angemeldet ist oder das Telefon offline ist. Bis dahin bleibt der Android-Fortschritt auf dem Gerät.
+Das ist ein bewusster Haltepunkt, kein Fehler, den man allein in der App behebt. Android kann dieselben Speicherschlüssel und dieselben Zusammenführungsregeln wiederverwenden, sobald das gemeinsame Kit einen Android-Weg hat — eine Option, die wir prüfen, sind die Saved Games von Google Play Games, mit dem Gerätespeicher als Rückfall, wenn niemand angemeldet ist oder das Telefon offline ist. Das ist noch in Prüfung, nicht entschieden, und bis dahin bleibt der Android-Fortschritt auf dem Gerät.
 
 ## FAQ
 
-### Synchronisiert Android den Fortschritt in die Cloud?
+### Was wäre nötig, damit Android den Fortschritt zwischen Telefonen trägt?
 
-Nein. Unter Android hält der gemeinsame Code den Fortschritt nur auf dem Gerät.
+Das gemeinsame Kit bräuchte einen Android-Cloud-Weg, der dieselben Speicherschlüssel und Zusammenführungsregeln behält; bis dahin hält Android den Fortschritt nur auf dem Gerät.
 
 ### Warum fehlt die Rangliste unter Android?
 
