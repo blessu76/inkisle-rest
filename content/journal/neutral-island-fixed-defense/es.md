@@ -8,6 +8,7 @@ category: making-of
 keywords: islas neutrales, tropas, planificación
 image_alt: Una isla neutral con una cantidad fija de tropas
 copy_review: quill 2026-12-05
+published: 2026-12-10T17:04+09:00
 ---
 
 No todas las islas empiezan bajo el control de un jugador. Las neutrales tienen una cantidad fija de tropas. Así conoces su defensa inicial: compárala con la flota que puedes enviar y decide si será tu próximo objetivo.

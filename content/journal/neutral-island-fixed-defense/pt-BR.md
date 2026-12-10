@@ -8,6 +8,7 @@ category: making-of
 keywords: ilhas neutras, tropas, planejamento
 image_alt: Uma ilha neutra com número fixo de tropas
 copy_review: quill 2026-12-05
+published: 2026-12-10T17:04+09:00
 ---
 
 Nem toda ilha começa sob controle de um jogador. Ilhas neutras têm um número fixo de tropas. Assim, a defesa inicial é conhecida: compare-a com a frota que você pode enviar e decida se a ilha será seu próximo objetivo.

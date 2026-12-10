@@ -8,6 +8,7 @@ category: making-of
 keywords: neutrale Inseln, Truppen, Planung
 image_alt: Eine neutrale Insel mit fester Truppenzahl
 copy_review: quill 2026-12-05
+published: 2026-12-10T17:04+09:00
 ---
 
 Nicht jede Insel gehört zu Beginn einem Spieler. Neutrale Inseln besitzen eine feste Truppenzahl. Ihre Anfangsverteidigung ist damit bekannt: Vergleiche sie mit der Flotte, die du senden kannst, und entscheide, ob sie dein nächstes Ziel wird.

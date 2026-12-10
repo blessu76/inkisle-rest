@@ -8,6 +8,7 @@ category: making-of
 keywords: îles neutres, troupes, planification
 image_alt: Une île neutre avec un nombre fixe de troupes
 copy_review: quill 2026-12-05
+published: 2026-12-10T17:04+09:00
 ---
 
 Toutes les îles ne commencent pas sous le contrôle d’un joueur. Les îles neutres possèdent un nombre fixe de troupes. Leur défense initiale est donc connue : comparez-la à la flotte disponible avant d’en faire votre prochain objectif.

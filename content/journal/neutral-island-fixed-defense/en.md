@@ -7,6 +7,7 @@ category: making-of
 keywords: neutral islands, troops, planning
 image_alt: A neutral island with a fixed troop count
 copy_review: quill 2026-12-05
+published: 2026-12-10T17:04+09:00
 ---
 
 Not every island starts under a player’s control. Neutral islands hold a fixed number of troops. That makes their starting defense a known part of your decision: compare it with the fleet you can send, then decide whether the island fits your next move.

@@ -8,6 +8,7 @@ category: making-of
 keywords: đảo trung lập, quân, hoạch định
 image_alt: Đảo trung lập với số quân cố định
 copy_review: quill 2026-12-05
+published: 2026-12-10T17:04+09:00
 ---
 
 Không phải đảo nào cũng thuộc về người chơi từ đầu. Đảo trung lập có số quân cố định, nên bạn biết mức phòng thủ ban đầu. Hãy so sánh với hạm đội có thể điều đi rồi quyết định đảo này có nên là mục tiêu tiếp theo không.

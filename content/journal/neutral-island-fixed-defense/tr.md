@@ -8,6 +8,7 @@ category: making-of
 keywords: tarafsız adalar, asker, planlama
 image_alt: Sabit asker sayısına sahip tarafsız ada
 copy_review: quill 2026-12-05
+published: 2026-12-10T17:04+09:00
 ---
 
 Her ada başlangıçta bir oyuncunun kontrolünde değildir. Tarafsız adalarda sabit sayıda asker bulunur. Böylece başlangıç savunmasını bilirsiniz: gönderebileceğiniz filoyla karşılaştırın ve adanın sıradaki hedefiniz olup olmayacağına karar verin.
