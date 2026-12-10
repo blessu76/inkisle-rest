@@ -16,7 +16,7 @@ Itu berhasil di sebagian besar langit. Namun pada palet siang yang terang, warna
 
 Perbaikannya menghentikan tombol mengikuti palet sama sekali. Labelnya kini putih tetap 15 poin dan tebal dengan bayangan, lempengnya hitam 70 persen, dan ia menyimpan tepi putih tipis. Area sentuhnya minimal 88 kali 48 piksel logis, ia berada paling atas dalam tumpukan, dan tetap di dalam area aman di sudut bawah dengan sedikit jarak. Semua itu tidak berubah menurut waktu.
 
-Sebuah uji widget kini memeriksa tombol pada lima waktu dalam sehari — fajar, pagi, siang, senja, dan malam. Untuk masing-masing, uji itu memastikan labelnya terang di atas gelap, tepi dan ukurannya benar, tombolnya berada di lapisan teratas dan tetap di layar. Uji itu gagal pada kode palet siang yang lama dan kini lulus.
+Sebuah uji widget kini memeriksa tombol pada lima waktu dalam sehari — fajar, pagi, siang, senja, dan malam. Untuk masing-masing, uji itu memastikan labelnya terang di atas gelap, tepi dan ukurannya benar, tombolnya berada di lapisan teratas dan tetap di layar. Kami menambahkan uji itu bersama perbaikannya.
 
 ## Pertanyaan umum
 

@@ -16,7 +16,7 @@ Bu çoğu gökte işe yarıyordu. Ancak parlak gündüz paletinde başlık rengi
 
 Düzeltme, düğmenin palette hiç uymamasını sağlar. Etiketi artık gölgeli, 15 punto ve kalın sabit beyazdır; levhası yüzde 70 siyahtır ve ince beyaz bir kenar tutar. Dokunma alanı en az 88'e 48 mantıksal pikseldir, yığının en üstünde durur ve alt köşede küçük bir boşlukla güvenli alan içinde kalır. Bunların hiçbiri günün saatine göre değişmez.
 
-Bir widget testi artık düğmeyi günün beş vaktinde — şafak, sabah, gündüz, alacakaranlık ve gece — kontrol eder. Her biri için etiketin koyu üstünde açık olduğunu, kenar ve boyutun doğru olduğunu, düğmenin en üst katman olduğunu ve ekranda kaldığını doğrular. Test eski gündüz paleti kodunda başarısız oluyordu ve şimdi geçiyor.
+Bir widget testi artık düğmeyi günün beş vaktinde — şafak, sabah, gündüz, alacakaranlık ve gece — kontrol eder. Her biri için etiketin koyu üstünde açık olduğunu, kenar ve boyutun doğru olduğunu, düğmenin en üst katman olduğunu ve ekranda kaldığını doğrular. Testi düzeltmeyle birlikte ekledik.
 
 ## Sık sorulan sorular
 

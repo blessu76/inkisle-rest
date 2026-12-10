@@ -10,7 +10,7 @@ image_alt: Zwei Telefonumrisse, einer mit einer Cloud verbunden, einer allein st
 copy_review: quill 2026-12-11
 ---
 
-Inkisle speichert den Fortschritt mit einem einzigen gemeinsamen Codestück. Unter iOS übergibt dieses Codestück dem Spiel einen Speicher, der auf iCloud aufsetzt, sodass Fortschritt, die Sprach- und Namenswahl und der Gratis-Ink-Stand demselben Apple-Konto auf ein anderes Gerät folgen. Unter Android liefert derselbe Aufruf einen Speicher, der alles auf dem Telefon behält. Wir entwickeln Inkisle für iOS.
+Inkisle speichert den Fortschritt mit einem einzigen gemeinsamen Codestück. Unter iOS übergibt dieses Codestück dem Spiel einen Speicher, der auf iCloud aufsetzt, sodass Fortschritt, die Sprach- und Namenswahl und der Gratis-Ink-Stand demselben Apple-Konto auf ein anderes Gerät folgen. Unter Android liefert derselbe Aufruf einen Speicher, der alles auf dem Telefon behält. Wir entwickeln Inkisle für iOS und Android.
 
 Die Rangliste folgt demselben Muster. iOS sendet Punkte über Game Center. Unter Android fragt der Code nach einem Punkte-Ziel und bekommt eines, das nichts tut, und die Play-Games-App-ID und die Board-IDs sind noch leer, deshalb bleibt der Ranglistenbildschirm verborgen, statt eine Taste zu zeigen, die nicht funktionieren kann.
 

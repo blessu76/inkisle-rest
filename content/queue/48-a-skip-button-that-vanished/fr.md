@@ -16,7 +16,7 @@ Cela marchait sur la plupart des ciels. Mais sur la palette claire de jour, la c
 
 Le correctif empêche le bouton de suivre la palette du tout. Son libellé est désormais un blanc fixe à 15 points et graisse forte avec une ombre, sa plaque est du noir à 70 pour cent, et il garde une fine bordure blanche. La zone tapable fait au moins 88 sur 48 pixels logiques, il se place tout en haut de la pile, et il reste dans la zone sûre dans le coin inférieur avec une petite marge. Rien de cela ne change selon l'heure.
 
-Un test de widget vérifie maintenant le bouton sur cinq moments de la journée — aube, matin, jour, crépuscule et nuit. Pour chacun, il vérifie que le libellé est clair sur sombre, que la bordure et la taille sont bonnes, que le bouton est la couche supérieure et qu'il reste à l'écran. Le test échouait avec l'ancien code de palette de jour et passe maintenant.
+Un test de widget vérifie maintenant le bouton sur cinq moments de la journée — aube, matin, jour, crépuscule et nuit. Pour chacun, il vérifie que le libellé est clair sur sombre, que la bordure et la taille sont bonnes, que le bouton est la couche supérieure et qu'il reste à l'écran. Nous avons ajouté le test avec le correctif.
 
 ## FAQ
 

@@ -1,6 +1,6 @@
 ---
 title: Eine Überspringen-Taste, die verschwand
-description: Am hellen Taghimmel des Intros wurde Inkkisles Überspringen-Taste dunkel und verschwand hinter den Tempo-Linien. Wir gaben ihr feste helle Schrift auf dunklem Grund und einen Test über fünf Tageszeiten.
+description: Am hellen Taghimmel des Intros wurde Inkisles Überspringen-Taste dunkel und verschwand hinter den Tempo-Linien. Wir gaben ihr feste helle Schrift auf dunklem Grund und einen Test über fünf Tageszeiten.
 slug: a-skip-button-that-vanished
 lang: de
 translation_of: en
@@ -16,7 +16,7 @@ Auf den meisten Himmeln funktionierte das. Auf der hellen Tagespalette jedoch is
 
 Der Fix lässt die Taste der Palette gar nicht mehr folgen. Ihre Beschriftung ist jetzt fest weiß, 15 Punkt und fett, mit Schatten; ihre Fläche ist Schwarz mit 70 Prozent, und sie behält einen dünnen weißen Rand. Die Tippfläche ist mindestens 88 auf 48 logische Pixel, sie liegt ganz oben im Stapel und bleibt mit kleinem Abstand in der unteren Ecke innerhalb des sicheren Bereichs. Nichts davon ändert sich mit der Tageszeit.
 
-Ein Widget-Test prüft die Taste nun über fünf Tageszeiten — Morgendämmerung, Morgen, Tag, Abenddämmerung und Nacht. Für jede stellt er sicher, dass die Beschriftung hell auf dunkel ist, Rand und Größe stimmen, die Taste die oberste Ebene ist und auf dem Bildschirm bleibt. Der Test schlug mit dem alten Tagespaletten-Code fehl und besteht jetzt.
+Ein Widget-Test prüft die Taste nun über fünf Tageszeiten — Morgendämmerung, Morgen, Tag, Abenddämmerung und Nacht. Für jede stellt er sicher, dass die Beschriftung hell auf dunkel ist, Rand und Größe stimmen, die Taste die oberste Ebene ist und auf dem Bildschirm bleibt. Wir haben den Test zusammen mit dem Fix hinzugefügt.
 
 ## FAQ
 

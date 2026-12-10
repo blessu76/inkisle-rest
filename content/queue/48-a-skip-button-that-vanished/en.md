@@ -15,7 +15,7 @@ That worked on most skies. On the bright day palette, though, the title color is
 
 The fix stops the button from following the palette at all. Its label is now fixed white at 15 points and heavy weight with a shadow, its plate is black at 70 percent, and it keeps a thin white border. The tap target is at least 88 by 48 logical pixels, it sits at the very top of the stack, and it stays inside the safe area in the lower corner with a small margin. None of that changes with the time of day.
 
-A widget test now checks the button across five times of day — dawn, morning, day, dusk and night. For each it asserts the label is light on dark, the border and size are right, the button is the topmost layer and it stays on screen. The test failed on the old day-palette code and passes now.
+A widget test now checks the button across five times of day — dawn, morning, day, dusk and night. For each it asserts the label is light on dark, the border and size are right, the button is the topmost layer and it stays on screen. We added the test along with the fix.
 
 ## FAQ
 

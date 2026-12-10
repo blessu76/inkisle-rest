@@ -10,7 +10,7 @@ image_alt: Dos contornos de teléfono, uno conectado a una nube y otro solo, jun
 copy_review: quill 2026-12-11
 ---
 
-Inkisle guarda el progreso con una sola pieza de código compartido. En iOS esa pieza entrega al juego un almacén respaldado por iCloud, así que el progreso, la elección de idioma y apodo y el saldo de Ink gratuito siguen a la misma cuenta de Apple en otro dispositivo. En Android la misma llamada devuelve un almacén que lo guarda todo en el teléfono. Estamos desarrollando Inkisle para iOS.
+Inkisle guarda el progreso con una sola pieza de código compartido. En iOS esa pieza entrega al juego un almacén respaldado por iCloud, así que el progreso, la elección de idioma y apodo y el saldo de Ink gratuito siguen a la misma cuenta de Apple en otro dispositivo. En Android la misma llamada devuelve un almacén que lo guarda todo en el teléfono. Estamos desarrollando Inkisle para iOS y Android.
 
 La clasificación sigue el mismo patrón. iOS envía las puntuaciones por Game Center. En Android el código pide un destino de puntuaciones y recibe uno que no hace nada, y el id de la app de Play Games y los ids de tabla siguen vacíos, así que la pantalla de clasificación se oculta en lugar de mostrar un botón que no puede funcionar.
 

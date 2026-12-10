@@ -16,7 +16,7 @@ Cách đó hiệu quả trên hầu hết bầu trời. Nhưng trên bảng màu
 
 Bản sửa khiến nút không còn theo bảng màu nữa. Nhãn giờ là màu trắng cố định 15 điểm, đậm, có bóng; tấm nền là đen 70 phần trăm, và giữ một viền trắng mảnh. Vùng chạm tối thiểu 88 nhân 48 pixel logic, nằm trên cùng của chồng lớp, và ở trong vùng an toàn tại góc dưới với lề nhỏ. Không điều nào thay đổi theo thời điểm trong ngày.
 
-Một bài kiểm tra widget giờ kiểm nút ở năm thời điểm trong ngày — bình minh, buổi sáng, ban ngày, chạng vạng và ban đêm. Với mỗi thời điểm, nó xác nhận nhãn là chữ sáng trên nền tối, viền và kích thước đúng, nút ở lớp trên cùng và vẫn trong màn hình. Bài kiểm tra từng thất bại trên mã bảng màu ban ngày cũ và giờ đã đạt.
+Một bài kiểm tra widget giờ kiểm nút ở năm thời điểm trong ngày — bình minh, buổi sáng, ban ngày, chạng vạng và ban đêm. Với mỗi thời điểm, nó xác nhận nhãn là chữ sáng trên nền tối, viền và kích thước đúng, nút ở lớp trên cùng và vẫn trong màn hình. Chúng tôi thêm bài kiểm tra này cùng với bản sửa.
 
 ## Câu hỏi thường gặp
 

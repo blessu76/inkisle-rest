@@ -16,7 +16,7 @@ Isso funcionava na maioria dos céus. Mas na paleta clara de dia a cor de títul
 
 A correção impede o botão de seguir a paleta de todo. Seu rótulo agora é branco fixo a 15 pontos e peso forte com sombra, sua placa é preto a 70 por cento, e ele mantém uma borda branca fina. A área de toque é de pelo menos 88 por 48 pixels lógicos, ele fica no topo da pilha e permanece dentro da área segura no canto inferior com uma pequena margem. Nada disso muda com a hora do dia.
 
-Um teste de widget agora verifica o botão em cinco momentos do dia — amanhecer, manhã, dia, crepúsculo e noite. Para cada um ele afere que o rótulo é claro sobre escuro, que a borda e o tamanho estão certos, que o botão é a camada mais alta e que permanece na tela. O teste falhava com o antigo código da paleta de dia e agora passa.
+Um teste de widget agora verifica o botão em cinco momentos do dia — amanhecer, manhã, dia, crepúsculo e noite. Para cada um ele afere que o rótulo é claro sobre escuro, que a borda e o tamanho estão certos, que o botão é a camada mais alta e que permanece na tela. Adicionamos o teste junto com a correção.
 
 ## Perguntas frequentes
 

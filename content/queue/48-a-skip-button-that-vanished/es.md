@@ -16,7 +16,7 @@ Eso funcionaba en la mayoría de los cielos. Pero en la paleta clara de día el 
 
 El arreglo hace que el botón no siga la paleta en absoluto. Su etiqueta ahora es blanco fijo a 15 puntos y peso alto con sombra, su placa es negro al 70 por ciento, y conserva un borde blanco fino. El área pulsable es de al menos 88 por 48 píxeles lógicos, queda en lo más alto de la pila y se mantiene dentro del área segura en la esquina inferior con un pequeño margen. Nada de eso cambia con la hora del día.
 
-Ahora una prueba de widget revisa el botón en cinco momentos del día — amanecer, mañana, día, atardecer y noche. Para cada uno comprueba que la etiqueta es clara sobre oscuro, que el borde y el tamaño son correctos, que el botón es la capa superior y que permanece en pantalla. La prueba fallaba con el antiguo código de la paleta de día y ahora pasa.
+Ahora una prueba de widget revisa el botón en cinco momentos del día — amanecer, mañana, día, atardecer y noche. Para cada uno comprueba que la etiqueta es clara sobre oscuro, que el borde y el tamaño son correctos, que el botón es la capa superior y que permanece en pantalla. Añadimos la prueba junto con el arreglo.
 
 ## Preguntas frecuentes
 
