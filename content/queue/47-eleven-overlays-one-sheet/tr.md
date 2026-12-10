@@ -7,14 +7,14 @@ translation_of: en
 category: making-of
 keywords: Inkisle, paneller, mobil yerleşim, arayüz
 image_alt: Bir telefon ekranının yarısını biraz aşacak kadar yükselen kâğıt yaprak, arkadaki ada tahtasını geriye itiyor.
-copy_review: quill 2026-12-08
+copy_review: quill 2026-12-11
 ---
 
 Geliştirme boyunca Inkisle'da oyunun üzerine açılan on bir ayrı panel birikti: ayarlar, dil seçici, sürüm notları, mağaza, destekçi kartı, liman, bölüm kartı, deniz girişi, takma ad, atlama teklifi ve sonuç yaprağı. Her biri kendi başına yapıldığı için yükseklikleri, köşeleri ve kapatma düğmeleri zamanla ayrıştı. Hepsini tek bir ortak yaprağa yazdık ve ona tek bir kural verdik: ekranın yüzde 60'ından fazlasını asla kaplamaz. Inkisle'ı iOS için geliştiriyoruz.
 
 Ortak yaprak üstte küçük bir tutamaç, bir köşede kapatma düğmesi ve kendi iç kaydırmasını tutar, altına artık “kapat” düğmesi koymaz. Bir panelin gerçekten ihtiyaç duyduğu ana düğme — Denize açıl, Başla, takma adı doğrula — kaydırmanın altındaki sabit altlıkta durur, böylece gövde uzun olsa da hep erişilebilir kalır.
 
-İki ekran bilerek bu kuralın dışında kalır. Final tam ekran bir sayfadır, panel değildir; sonuç yaprağı ise yeniden ya da sonraki arasında seçim yapmaya zorlar, bu yüzden kapatma düğmesi tutmaz.
+İki ekran bilerek yalnızca kapatma düğmesi kuralının dışında kalır. Final tam ekran bir sayfadır, panel değildir. Sonuç yaprağı yaprak olarak kalır ve yüzde 60 sınırına uymayı sürdürür, ama yeniden ya da sonraki arasında seçim yapmaya zorladığı için kapatma düğmesi tutmaz.
 
 ## Sık sorulan sorular
 
