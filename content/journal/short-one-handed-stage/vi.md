@@ -8,6 +8,7 @@ category: making-of
 keywords: màn chơi, điện thoại, ngoại tuyến
 image_alt: Điện thoại dọc hiển thị màn chiến thuật chiếm đảo
 copy_review: quill 2026-12-05
+published: 2026-12-11T14:22+09:00
 ---
 
 Inkisle được phát triển để chơi trên điện thoại. Mỗi màn kéo dài khoảng 3–5 phút, dùng màn hình dọc và có thể chơi bằng một tay. Không cần kết nối mạng. Thời lượng ngắn giúp bạn tập trung vào từng thử thách chiếm đảo.

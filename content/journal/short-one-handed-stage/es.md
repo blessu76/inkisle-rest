@@ -8,6 +8,7 @@ category: making-of
 keywords: fases, móvil, sin conexión
 image_alt: Un teléfono vertical muestra una fase de estrategia insular
 copy_review: quill 2026-12-05
+published: 2026-12-11T14:22+09:00
 ---
 
 Inkisle está pensado para jugar en el móvil. Una fase dura unos 3 a 5 minutos, se juega con la pantalla vertical y puede manejarse con una mano. No hace falta conexión de red. El formato breve te permite concentrarte en un desafío de conquista cada vez.
