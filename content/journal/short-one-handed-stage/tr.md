@@ -8,6 +8,7 @@ category: making-of
 keywords: bölümler, telefon, çevrimdışı
 image_alt: Dikey telefonda ada stratejisi bölümü
 copy_review: quill 2026-12-05
+published: 2026-12-11T14:22+09:00
 ---
 
 Inkisle telefonlarda oynanmak üzere geliştiriliyor. Bir bölüm yaklaşık 3–5 dakika sürer, dikey ekran kullanır ve tek elle oynanabilir. Ağ bağlantısı gerekmez. Kısa format, her seferinde tek bir ada fetih mücadelesine odaklanmanızı sağlar.

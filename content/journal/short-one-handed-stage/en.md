@@ -7,6 +7,7 @@ category: making-of
 keywords: stages, mobile, offline
 image_alt: An upright phone showing an island strategy stage
 copy_review: quill 2026-12-05
+published: 2026-12-11T14:22+09:00
 ---
 
 Inkisle is designed for phone play. A stage takes about 3 to 5 minutes, uses an upright screen and can be played with one hand. No network is needed. The short format lets you focus on a single island-conquest challenge at a time.

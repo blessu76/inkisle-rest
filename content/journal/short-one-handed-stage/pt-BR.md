@@ -8,6 +8,7 @@ category: making-of
 keywords: fases, celular, offline
 image_alt: Um celular na vertical mostra uma fase de estratégia insular
 copy_review: quill 2026-12-05
+published: 2026-12-11T14:22+09:00
 ---
 
 Inkisle está sendo desenvolvido para celulares. Uma fase dura cerca de 3 a 5 minutos, usa a tela na vertical e pode ser jogada com uma mão. Não é necessária conexão de rede. O formato curto permite focar em um desafio de conquista de ilhas por vez.
