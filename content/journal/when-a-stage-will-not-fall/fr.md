@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, bloqué sur un niveau, étoiles, Ink, passer un niveau
 image_alt: Un drapeau couleur corail est planté sur un repère numéroté d’une carte marine, à côté d’un repère blanc encore à venir.
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Certains niveaux ne tombent pas du premier coup. Nous avons conçu Inkisle pour que rejouer ne puisse que vous aider. Voici ce que le jeu propose déjà quand vous perdez le même niveau encore et encore. Nous développons Inkisle pour iOS. Une partie de ce qui suit a été vérifiée dans des tests, mais pas encore sur un vrai appareil.

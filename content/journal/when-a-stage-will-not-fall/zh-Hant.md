@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 卡關, 星星, Ink, 跳過關卡
 image_alt: 海圖上一個有編號的標記插著珊瑚色旗子，前方還有一個白色標記。
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 有些關卡一次過不去。Inkisle 的設計，是讓重玩只會對玩家有利。這裡整理了在同一個關卡一再落敗時，遊戲已經準備好的東西。Inkisle 正為 iOS 開發中。以下部分內容只在測試中確認過，還沒有在實機上看過。

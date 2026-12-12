@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, preso numa fase, estrelas, Ink, pular uma fase
 image_alt: Uma bandeira cor de coral está fincada num marcador numerado de uma carta náutica, ao lado de um marcador branco ainda à frente.
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Algumas fases não caem na primeira tentativa. Fizemos Inkisle para que repetir uma fase só possa ajudar você. Este é o resumo do que o jogo já oferece quando você perde a mesma fase de novo e de novo. Estamos desenvolvendo Inkisle para iOS. Parte do que vem abaixo foi conferida em testes, mas ainda não num aparelho real.

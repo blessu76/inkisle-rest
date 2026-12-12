@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, terjebak di stage, bintang, Ink, lewati stage
 image_alt: Bendera berwarna koral berdiri di salah satu penanda bernomor pada peta laut, di samping penanda putih yang masih ada di depan.
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Ada stage yang tidak bisa dilewati pada percobaan pertama. Kami membuat Inkisle supaya mengulang hanya bisa membantumu. Inilah yang sudah disediakan game saat kamu kalah di stage yang sama berulang kali. Kami sedang mengembangkan Inkisle untuk iOS. Sebagian hal di bawah ini sudah dicek lewat pengujian, tetapi belum di perangkat sungguhan.

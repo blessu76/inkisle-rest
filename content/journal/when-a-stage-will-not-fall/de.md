@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, an einem Level hängen, Sterne, Ink, Level überspringen
 image_alt: Eine korallenrote Flagge steht auf einer nummerierten Markierung einer Seekarte, neben einer weißen Markierung, die noch vor einem liegt.
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Manche Level fallen nicht beim ersten Versuch. Wir haben Inkisle so gebaut, dass eine Wiederholung dir nur helfen kann. Hier steht, was das Spiel schon bietet, wenn du dasselbe Level immer wieder verlierst. Wir entwickeln Inkisle für iOS. Einiges davon ist in Tests geprüft, aber noch nicht auf einem echten Gerät.

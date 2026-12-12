@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, takılmak, yıldızlar, Ink, bölüm atlama
 image_alt: Deniz haritasındaki bir duraklama noktasında mercan rengi bir bayrak, önde bekleyen beyaz noktanın yanında
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Bazı bölümler ilk denemede geçilmez. Inkisle’ı tekrar oynamanın yalnızca işinize yarayacağı şekilde yaptık. Aynı bölümü defalarca kaybettiğinizde oyunun sizin için hazırladıkları şunlar. Inkisle’ı iOS için geliştiriyoruz. Aşağıdakilerin bir kısmı yalnızca testlerde kontrol edildi, gerçek cihazda henüz bakılmadı.
