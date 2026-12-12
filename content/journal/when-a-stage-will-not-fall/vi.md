@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, kẹt màn, ngôi sao, Ink, bỏ qua màn
 image_alt: Một lá cờ màu san hô cắm trên một điểm mốc của hải đồ, cạnh điểm mốc màu trắng đang chờ phía trước
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Có những màn không qua được ngay lần đầu. Chúng tôi làm Inkisle để việc chơi lại chỉ có thể giúp bạn. Đây là những gì trò chơi đã chuẩn bị khi bạn thua cùng một màn nhiều lần. Chúng tôi đang phát triển Inkisle cho iOS. Một số điều dưới đây mới được kiểm tra trong bài test, chưa xem trên thiết bị thật.

@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, stuck on a stage, stars, Ink, skip a stage
 image_alt: A coral flag stands on one numbered marker of a sea chart, beside a white marker still ahead.
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Some stages take more than one try. Inkisle is built so that a replay can only help you. Here is what the game already gives you when a stage keeps winning. We’re developing Inkisle for iOS. Some of what follows has been checked in tests but not yet on a real device.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, atascado en un nivel, estrellas, Ink, saltar un nivel
 image_alt: Una bandera de color coral se alza sobre un marcador numerado de una carta náutica, junto a un marcador blanco que aún queda por delante.
 copy_review: quill 2026-12-05
+published: 2026-12-12T16:40+09:00
 ---
 
 Algunos niveles no caen al primer intento. Hicimos Inkisle para que repetir un nivel solo pueda ayudarte. Esto es lo que el juego ya ofrece cuando pierdes el mismo nivel una y otra vez. Estamos desarrollando Inkisle para iOS. Parte de lo que sigue se ha comprobado en pruebas, pero aún no en un dispositivo real.
