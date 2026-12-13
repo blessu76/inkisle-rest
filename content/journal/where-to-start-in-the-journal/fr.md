@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, journal, journal de développement, guide
 image_alt: Une pile de notes en papier triée en six petits tas, chacun surmonté d’un symbole marin différent.
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 Pendant que nous créons Inkisle, nous publions un billet du journal chaque jour. Il y en a maintenant pas mal, alors voici une façon d’y entrer par thème. Nous développons Inkisle pour iOS, et il n’y a pas encore de date de sortie.

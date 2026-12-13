@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, journal, development log, guide
 image_alt: A stack of paper notes is sorted into six small piles, each topped with a different sea symbol.
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 We publish one journal post a day while Inkisle is made. With many posts behind us, here is a way in, grouped by theme. Inkisle is in development for iOS and has no release date yet.

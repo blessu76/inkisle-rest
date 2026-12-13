@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Journal, Entwicklungstagebuch, Wegweiser
 image_alt: Ein Stapel Papiernotizen ist in sechs kleine Häufchen sortiert, auf jedem liegt ein anderes Meeressymbol.
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 Während wir Inkisle bauen, veröffentlichen wir jeden Tag einen Journalbeitrag. Inzwischen sind es einige, deshalb hier ein Einstieg nach Thema. Wir entwickeln Inkisle für iOS, und es gibt noch kein Veröffentlichungsdatum.

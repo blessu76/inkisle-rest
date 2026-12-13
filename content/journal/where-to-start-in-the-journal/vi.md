@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, nhật ký, nhật ký phát triển, hướng dẫn
 image_alt: Một chồng ghi chú giấy được chia thành sáu chồng nhỏ, mỗi chồng có một biểu tượng biển khác nhau ở trên
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 Trong lúc làm Inkisle, chúng tôi đăng nhật ký mỗi ngày một bài. Giờ đã có khá nhiều bài, nên chúng tôi gom các điểm bắt đầu theo chủ đề ở đây. Chúng tôi đang phát triển Inkisle cho iOS và chưa có ngày phát hành.
