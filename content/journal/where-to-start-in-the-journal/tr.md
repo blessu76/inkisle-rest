@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, günlük, geliştirme günlüğü, rehber
 image_alt: Bir kâğıt not yığını altı küçük desteye ayrılmış, her destenin üstünde farklı bir deniz simgesi var
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 Inkisle’ı yaparken günlüğe her gün bir yazı ekliyoruz. Artık epey yazı birikti, bu yüzden konulara göre başlangıç noktalarını burada topladık. Inkisle’ı iOS için geliştiriyoruz ve henüz bir çıkış tarihi yok.

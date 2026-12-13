@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, jurnal, catatan pengembangan, panduan
 image_alt: Setumpuk catatan kertas dipilah menjadi enam tumpukan kecil, masing-masing dengan simbol laut yang berbeda di atasnya.
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 Selama membuat Inkisle, kami menerbitkan satu tulisan jurnal setiap hari. Jumlahnya sudah cukup banyak, jadi berikut cara masuk menurut tema. Kami sedang mengembangkan Inkisle untuk iOS, dan belum ada tanggal rilis.

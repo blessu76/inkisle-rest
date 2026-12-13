@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, diário, diário de desenvolvimento, guia
 image_alt: Uma pilha de anotações de papel separada em seis montinhos, cada um com um símbolo do mar diferente por cima.
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 Enquanto fazemos Inkisle, publicamos um post no diário todos os dias. Já são bastantes, então aqui vai um jeito de entrar por tema. Estamos desenvolvendo Inkisle para iOS, e ainda não há data de lançamento.

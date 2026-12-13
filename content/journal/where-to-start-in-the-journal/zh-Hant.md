@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 開發日誌, 製作紀錄, 導覽
 image_alt: 一疊紙條被分成六小疊，每一疊上面放著不同的海洋符號。
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 製作 Inkisle 的這段期間，我們每天發布一篇開發日誌。文章累積了不少，所以依主題整理出可以開始讀的地方。Inkisle 正為 iOS 開發中，目前還沒有發售日期。

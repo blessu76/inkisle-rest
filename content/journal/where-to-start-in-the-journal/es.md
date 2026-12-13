@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, diario, diario de desarrollo, guía
 image_alt: Un montón de notas de papel ordenado en seis pilas pequeñas, cada una con un símbolo marino distinto encima.
 copy_review: quill 2026-12-05
+published: 2026-12-13T12:43+09:00
 ---
 
 Mientras hacemos Inkisle, publicamos una entrada del diario cada día. Ya hay bastantes, así que aquí tienes una forma de entrar por tema. Estamos desarrollando Inkisle para iOS, y todavía no hay fecha de lanzamiento.
