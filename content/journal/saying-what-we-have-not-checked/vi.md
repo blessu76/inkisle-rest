@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, nhật ký phát triển, kiểm thử, thiết bị thật, minh bạch
 image_alt: Một danh sách kiểm tra trên giấy, vài ô đã được đánh dấu bằng mực, các ô còn lại vẫn trống
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 Phần lớn bài nhật ký ở đây kết thúc bằng mục những gì chúng tôi chưa kiểm tra. Chúng tôi cố ý làm vậy. Một bài test qua được trên máy tính không có nghĩa là game sẽ cho cảm giác đúng khi cầm trên tay. Chúng tôi đang phát triển Inkisle cho iOS, và game chưa phát hành.

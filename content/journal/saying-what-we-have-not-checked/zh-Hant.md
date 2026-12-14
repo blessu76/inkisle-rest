@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 開發日誌, 測試, 實機, 透明
 image_alt: 一張紙上的檢查清單，有些格子用墨水打了勾，其餘還空著。
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 這份開發日誌的文章，大多以「還沒確認的事」一節作結。這一節是刻意放的。在電腦上通過測試，和拿在手上覺得對勁，是兩回事。Inkisle 正為 iOS 開發中，尚未發售。

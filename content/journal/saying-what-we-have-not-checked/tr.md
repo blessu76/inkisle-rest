@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, geliştirme günlüğü, test, gerçek cihaz, şeffaflık
 image_alt: Kâğıt üzerinde bir kontrol listesi, bazı kutular mürekkeple işaretlenmiş, diğerleri hâlâ boş
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 Buradaki yazıların çoğu, henüz kontrol etmediklerimizle ilgili bir bölümle biter. Bunu bilerek yapıyoruz. Bilgisayarda geçen bir test, oyunun elde doğru hissettireceği anlamına gelmez. Inkisle’ı iOS için geliştiriyoruz ve oyun henüz çıkmadı.

@@ -22,6 +22,7 @@ Inkisle is a single-player, offline island-conquest strategy game by ipe() (http
 
 ## Journal posts (English)
 
+- [Saying what we have not checked](https://inkisle.ipe.rest/journal/saying-what-we-have-not-checked/) — 2026-12-14 — Most Inkisle journal posts end with a list of what we have not checked. Why we write it, and the gaps that come up most often: real devices, outside players, bots and translations.
 - [Where to start in the journal](https://inkisle.ipe.rest/journal/where-to-start-in-the-journal/) — 2026-12-13 — The Inkisle journal publishes one post a day while the game is made. A short guide to earlier posts by theme: rules, controls, difficulty, the sea chart, sound and saved data.
 - [When a stage will not fall](https://inkisle.ipe.rest/journal/when-a-stage-will-not-fall/) — 2026-12-12 — Losing the same Inkisle stage again and again? What the game already gives you: replays that cost nothing, stars that can wait, Ink after the opening seconds, and a skip after three losses.
 - [A stage fits a short, one-handed session](https://inkisle.ipe.rest/journal/short-one-handed-stage/) — 2026-12-11 — Stages take about 3 to 5 minutes and are played upright with one hand, without a network.

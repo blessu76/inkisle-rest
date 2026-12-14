@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, development log, testing, real device, transparency
 image_alt: A checklist on a sheet of paper has some boxes ticked in ink and others left empty.
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 Most posts in this journal end with a section called “What we have not checked.” It is there on purpose. A test that passes on a computer is not the same as a game that feels right in a hand. We’re developing Inkisle for iOS, and it is not released.

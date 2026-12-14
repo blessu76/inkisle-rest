@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Entwicklungstagebuch, Tests, echtes Gerät, Transparenz
 image_alt: Eine Checkliste auf einem Blatt Papier, auf der einige Kästchen mit Tinte abgehakt und andere leer sind.
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 Die meisten Beiträge in diesem Journal enden mit einem Abschnitt darüber, was wir nicht geprüft haben. Er steht absichtlich dort. Ein Test, der auf einem Computer besteht, ist nicht dasselbe wie ein Spiel, das sich in der Hand richtig anfühlt. Wir entwickeln Inkisle für iOS, und es ist noch nicht erschienen.
