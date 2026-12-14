@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, diario de desarrollo, pruebas, dispositivo real, transparencia
 image_alt: Una lista de verificación en una hoja de papel, con algunas casillas marcadas con tinta y otras vacías.
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 La mayoría de las entradas de este diario terminan con una sección sobre lo que no hemos comprobado. Está ahí a propósito. Que una prueba pase en un ordenador no es lo mismo que un juego que se siente bien en la mano. Estamos desarrollando Inkisle para iOS, y aún no se ha lanzado.

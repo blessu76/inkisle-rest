@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, journal de développement, tests, appareil réel, transparence
 image_alt: Une liste de contrôle sur une feuille de papier, avec certaines cases cochées à l’encre et d’autres restées vides.
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 La plupart des billets de ce journal se terminent par une section sur ce que nous n’avons pas vérifié. Elle est là exprès. Un test qui passe sur un ordinateur, ce n’est pas un jeu qui tombe bien sous les doigts. Nous développons Inkisle pour iOS, et il n’est pas encore sorti.

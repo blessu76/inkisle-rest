@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, catatan pengembangan, pengujian, perangkat sungguhan, transparansi
 image_alt: Daftar periksa di selembar kertas, sebagian kotaknya dicentang dengan tinta dan sisanya masih kosong.
 copy_review: quill 2026-12-05
+published: 2026-12-14T15:31+09:00
 ---
 
 Sebagian besar tulisan di jurnal ini diakhiri bagian tentang apa yang belum kami cek. Bagian itu sengaja ada. Tes yang lulus di komputer tidak sama dengan game yang terasa pas di tangan. Kami sedang mengembangkan Inkisle untuk iOS, dan game ini belum dirilis.
