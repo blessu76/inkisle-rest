@@ -11,7 +11,7 @@ copy_review: quill 2026-12-11
 
 Every store listing needs screenshots, and a screenshot is a promise about what the game looks like. On an earlier pass we took six tall iPad frames from a real Inkisle build. They were fine on their own, except that one of them quietly showed two languages at once: a red sea header in Korean sat above an English link to the release notes, because the app drew the header in the device language while that link was still hard-coded in English. Two languages in one still frame is exactly the kind of thing a careful reader notices.
 
-So for the season-one re-shoot we split the set in two. There is now a Korean set and an English set, six frames each, and each frame is captured with a single language on screen. That means running the same six scenes twice under a different device language, not editing text into a picture. The frames are real build captures at the store's size, portrait, with no alpha channel and no caption burned in — captions are added later, by the store, in each market's language.
+The frames come from the iOS build, which is the one we can run on a simulator today. So for the season-one re-shoot we split the set in two. There is now a Korean set and an English set, six frames each, and each frame is captured with a single language on screen. That means running the same six scenes twice under a different device language, not editing text into a picture. The frames are real build captures at the store's size, portrait, with no alpha channel and no caption burned in — captions are added later, by the store, in each market's language.
 
 ## Why the chart frame took the longest
 
