@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" aria-hidden="true">
+  <rect width="640" height="360" fill="#d7dfd1"/>
+  <path d="M34 78q171-24 286-6t286 6M34 296q171-24 286-6t286 6" fill="none" stroke="#f7edd9" stroke-width="2" stroke-dasharray="5 8"/>
+  <path d="M196 52h196c9 0 16 7 16 16v224c0 9-7 16-16 16H196c-9 0-16-7-16-16V68c0-9 7-16 16-16Z" fill="#f8eed8" stroke="#6c8585" stroke-width="3"/>
+  <path d="M208 74h176M208 92h120" fill="none" stroke="#829398" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#ae6259" stroke-width="8" stroke-linecap="round">
+    <path d="M232 176v36h44"/>
+    <path d="M276 212l70-70"/>
+  </g>
+  <circle cx="232" cy="176" r="7" fill="#ae6259"/>
+  <circle cx="346" cy="142" r="7" fill="#ae6259"/>
+  <g fill="#9fb0b0" stroke="#6c8585" stroke-width="2">
+    <path d="M425 214h44v44h-44Z" opacity=".5"/>
+    <path d="M478 214h44v44h-44Z" opacity=".4"/>
+    <path d="M425 266h44v44h-44Z" opacity=".35"/>
+  </g>
+  <path d="M112 130h56c9 0 16 7 16 16v92c0 9-7 16-16 16h-56c-9 0-16-7-16-16v-92c0-9 7-16 16-16Z" fill="#c4d4d0" stroke="#5c7882" stroke-width="2"/>
+  <path d="M108 170h64m-64 22h64m-64 22h44" fill="none" stroke="#7b8e90" stroke-width="5" stroke-linecap="round"/>
+</svg>
