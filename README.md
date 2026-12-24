@@ -3,6 +3,11 @@
 Home page and production journal of **Inkisle** (F-019), an island-conquest strategy game by ipe() — *in development, not released*.
 Static site on GitHub Pages (`CNAME` = inkisle.ipe.rest). Python 3.8+ standard library only; no build dependencies.
 
+English lives at the root (`/`, `/about/`, `/journal/`, `/journal/<slug>/`); every other language is under `/<lang>/…`
+with the same slugs. `hreflang` links all language versions and `x-default` = English.
+
+## Layout
+
 | Path | Role |
 |---|---|
 | `content/i18n/<lang>.json` | UI strings + home copy, 12 languages (`en` root, `ko` original, 10 AI translations) |
@@ -20,6 +25,11 @@ Static site on GitHub Pages (`CNAME` = inkisle.ipe.rest). Python 3.8+ standard l
 | `docs/TRANSLATION.md` | translation pipeline |
 | `ops/` | daily 19:00 KST publish: script + launchd plist (installed by the maintainer, not by the repo) |
 
+Generated and never hand-edited: `index.html`, `<lang>/` (incl. `about/`, `privacy/`, `journal/`, `releases/`),
+`journal/`, `about/`, `privacy/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `*/feed.xml`.
+Everything else (`content/`, `scripts/`, `tests/`, `docs/`, `ops/`, `assets/`, `vendor/`) is a source.
+The deploy workflow builds from the sources and ships only the generated tree (see `.github/workflows/deploy.yml`).
+
 ## Everyday commands
 
 ```
@@ -30,6 +40,17 @@ python3 scripts/publish_post.py           # publish the head of the queue now (t
 python3 scripts/check_sitemap.py --live   # after deploy: every URL is HTTP 200
 python3 scripts/indexnow.py <URL> ...     # after deploy: tell Bing/Naver/Yandex
 ```
+
+### Local preview
+
+The site is plain static files; the generated tree is already in the repo root, so any static server works:
+
+```
+python3 -m http.server 8000    # then open http://localhost:8000/
+```
+
+Browse `/`, `/ko/`, `/journal/`, a post and `/about/` at 375 / 320 / 768 / 1280 px before shipping UI changes
+(`tests/ui_check.js`, Playwright, enforces no horizontal overflow and no console errors).
 
 ### ipe_web_kit (private) — local setup
 
@@ -43,8 +64,15 @@ python3 scripts/kit_lock.py check                                  # installed =
 CI (`.github/actions/ipe-web-kit`) checks the kit out at the locked commit with a read-only deploy key (secret `IPE_WEB_KIT_DEPLOY_KEY`) and runs the same `sync`.
 The 19:00 launchd clone needs the kit installed too, because `scripts/check.sh` is its green gate.
 
-URLs: English at the root (`/`, `/about/`, `/privacy/`, `/journal/`, `/journal/<slug>/`), every other language under `/<lang>/…` with the same slugs;
-`hreflang` links all language versions and `x-default` = English.
+## Deploy (GitHub Pages)
+
+`.github/workflows/deploy.yml` runs on every push to `main` (and on `workflow_dispatch`):
+
+1. **check** — checkout → install the private kit via `.github/actions/ipe-web-kit` (deploy key) → `bash scripts/check.sh` (green gate).
+2. **assemble** — `rsync` the repo root minus build-only paths (`content/`, `scripts/`, `tests/`, `docs/`, `ops/`, `vendor/`, `*.md`, `community.json`, `.github/`) into the Pages artifact. The private kit source is never committed and never shipped.
+3. **deploy** — `actions/deploy-pages` (with one retry). Live at https://inkisle.ipe.rest (English root) and `/<lang>/…`.
+
+A failed green gate blocks the deploy — the site only ever reflects a state where `scripts/check.sh` printed `GREEN`.
 
 ## Rules this site follows (company policy: REACH_PROCESS, ADR 0085)
 
@@ -54,3 +82,5 @@ URLs: English at the root (`/`, `/about/`, `/privacy/`, `/journal/`, `/journal/<
 - No secrets, local paths or internal tool names in public text (the build refuses them).
 - After changing `assets/inkisle.css` or `inkisle.js`, bump `ASSET_V` in `scripts/build_site.py` (cache busting `?v=`) and rebuild.
 - Before deploying UI changes: check 375 / 320 / 768 / 1280 px for horizontal overflow (see `tests/ui_check.js`).
+
+See `AGENTS.md` for the agent-facing structure, build/check commands and the 12-language rules.

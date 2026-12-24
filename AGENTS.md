@@ -1,0 +1,129 @@
+# AGENTS.md — inkisle-rest (canonical guide for Codex, Claude and other agents)
+
+This is the **public** repository for **inkisle.ipe.rest**, the home page and production journal of **Inkisle** (F-019),
+an island-conquest strategy game by ipe(). It is a **static site** built from Markdown + JSON sources by a
+**Python 3.8+ standard-library-only** generator and deployed to **GitHub Pages**. The game itself is *in development and not released*.
+
+`CLAUDE.md` starts with `@AGENTS.md`, so everything here applies to Claude too. Put only Claude-specific extras in `CLAUDE.md`.
+
+## Golden rules
+
+1. **Only edit sources.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `releases/`, `404.html`,
+   `sitemap.xml`, `robots.txt`, `llms.txt` and `*/feed.xml` are **generated**. Never hand-edit them; run the build instead.
+2. **Run the green gate before every commit:** `bash scripts/check.sh` → must print `GREEN`. Fix, do not skip.
+3. **Keep the site honest.** Inkisle is *not released*; never promise a store link, date or price. Mark anything unverified
+   **[unverified]** in the target language.
+4. **No secrets, local paths or internal tool names** in any source text. `scripts/build_site.py` holds a `FORBIDDEN`
+   list — local home paths, internal tool names and key/credential markers — that the build refuses; read it there rather
+   than copying those strings around. Public text never carries API keys, tokens or environment-file values.
+5. **The private kit is read-only here.** `vendor/ipe_web_kit/` (installed from `vendor/ipe_web_kit.lock`, gitignored) is the
+   company web kit (F-024). Do not edit it and do not commit its source — this repo is public. Kit changes happen elsewhere.
+
+## Layout
+
+| Path | Role |
+|---|---|
+| `content/i18n/<lang>.json` | UI strings + home copy. **Identical keys in all 12 languages** (the build lists missing/extra keys). |
+| `content/pages/<lang>/{about,privacy}.md` | about / privacy policy. Placeholders `{{OPERATOR}}` `{{EMAIL}}` `{{EFFECTIVE}}`. |
+| `content/journal/<slug>/<lang>.md` | **published** posts (front matter + Markdown). |
+| `content/queue/NN-<slug>/<lang>.md` | queued posts, no `published:` yet. `NN-` orders the queue. |
+| `scripts/build_site.py` | **generator** (`--check`, `--require-all`, `--root DIR`). |
+| `scripts/publish_post.py` | queue → journal, stamps `published:`, then build + sitemap check. |
+| `scripts/check_sitemap.py` | sitemap ↔ files ↔ posts ↔ hreflang (`--live` after deploy). |
+| `scripts/indexnow.py` | IndexNow ping (thin shim over the kit). |
+| `scripts/kit_lock.py` | `check` / `sync --kit <clone>` [+ `--update --tag vX.Y.Z`]. |
+| `scripts/check.sh` | **green gate** (kit, sources, queue markers, unit tests, build freshness, sitemap). |
+| `scripts/make_art.py`, `scripts/render_png.js` | vector art + PNGs (OG image, icons). |
+| `tests/` | `unittest` suite (`test_*.py`) + `ui_check.js` (Playwright, manual). |
+| `docs/TRANSLATION.md` | the translation pipeline. |
+| `ops/` | daily publish automation (launchd; **not** installed by the repo). See `ops/README.md`. |
+| `assets/` | `inkisle.css`, `inkisle.js`, `ipe-lang.js`, `ipe-community.*`, logo/hero/icon/OG art, `posts/` covers. |
+| `community.json` | comments/likes config for the kit's `community` module (`enabled: false` = feature off). |
+| `vendor/ipe_web_kit.lock` | kit pin (tag + commit + manifest hash). The kit source is **not** committed. |
+
+Sources vs generated — the split the deploy enforces: `content/`, `scripts/`, `tests/`, `docs/`, `ops/`, `vendor/`,
+`*.md`, `community.json`, `.github/` are **build-only** and never shipped; everything else is the published tree.
+
+## Build & check
+
+```sh
+python3 scripts/build_site.py             # regenerate the site into the repo root
+python3 scripts/build_site.py --check     # validate sources only, write nothing
+python3 scripts/build_site.py --require-all   # also fail if any of the 12 languages is missing/incomplete
+bash scripts/check.sh                     # GREEN gate — run before every commit
+bash scripts/check.sh --all-langs         # green gate + --require-all
+python3 -m unittest discover -s tests -q  # unit tests only
+python3 scripts/check_sitemap.py          # offline sitemap/hreflang consistency
+python3 scripts/check_sitemap.py --live   # + every URL answers HTTP 200 (after deploy)
+```
+
+`check.sh` steps: (0) kit matches the lock → (1) `build_site.py --check` → (1b) no bracketed **[unverified]** marker in
+`content/queue/` in any of the 12 languages → (2) unit tests → (3) rebuild into a temp copy and diff (the committed
+generated tree must be up to date) → (4) sitemap check. It prints `GREEN` on success. Run it after **every** source change
+(especially after editing Markdown or bumping `ASSET_V`).
+
+Local preview: the generated tree is in the repo root, so `python3 -m http.server 8000` and open `/`, `/ko/`, `/journal/`.
+Before shipping UI changes, check 375 / 320 / 768 / 1280 px for horizontal overflow and console errors (`tests/ui_check.js`).
+
+### ipe_web_kit (private) — setup
+
+If `scripts/kit_lock.py check` fails, install the locked tag from a local clone:
+
+```sh
+python3 scripts/kit_lock.py sync --kit ~/Developer/ipe_web_kit
+python3 scripts/kit_lock.py check
+```
+
+CI does the same via `.github/actions/ipe-web-kit` with the `IPE_WEB_KIT_DEPLOY_KEY` secret. Bump the lock only with
+`sync --update --tag vX.Y.Z`, then run `check.sh` and commit the lock.
+
+## The 12 languages
+
+`en ko ja zh-Hant es pt-BR fr de id th vi tr` — this exact list and order come from the kit (`ipe_web_kit/languages.py`,
+`SUPPORTED`); the site never hard-codes it. `en` = root (`/`), every other language under `/<lang>/…` with the same slugs.
+`hreflang` lists all versions + `x-default` = English. `en` and `ko` are **human originals** (`MAIN_LANGS`); the other ten are
+**AI translations of the English original** — their front matter must carry `translation_of: en` (or `ko`) and the site shows
+an "AI translated" notice linking to the original. Ended languages (`zh` legacy, `ru`, plus `ar`, `hi`) may still sit on disk;
+they are **skipped silently and never built** (see `retired()` / `kl.ENDED`). Full rules: `docs/TRANSLATION.md`.
+
+## Post front matter
+
+Required in **every** language file: `title`, `description`, `slug`, `lang`, `category`, `published`
+(queue files must **not** have `published:` — `publish_post.py` stamps it). Also used: `keywords`, `image_alt`,
+`translation_of` (non-`en`/`ko` files), optional `copy_review` (reviewer tag, informational).
+`slug` must match the folder name and `SLUG_RE` (`^[a-z0-9]+(?:-[a-z0-9]+)*$`); `lang` must match the file name.
+`published` is ISO `YYYY-MM-DDTHH:MM+09:00` (KST), must be identical across a post's languages and **never in the future**.
+Both `en` and `ko` originals must exist for a post (journal and queue).
+
+## The journal queue and daily publish
+
+- One post a day while the app is unreleased. New posts go in `content/queue/NN-<slug>/` with **all 12 languages**
+  (`NN` sets the order). `docs/TRANSLATION.md` covers the translation flow.
+- `python3 scripts/publish_post.py --dry-run` shows what the next publish would do; `python3 scripts/publish_post.py`
+  moves the head of the queue to `content/journal/`, stamps the real KST time, rebuilds and checks the sitemap
+  (it never commits/pushes/deploys — that is the caller's job). Missing translations only **warn**; add them later and rebuild.
+- In production the daily run is automated by `ops/` (launchd, a random afternoon slot 12:00–17:59 KST, never the same hour as
+  the day before; was a fixed 19:00 until 2026-11-13). It runs in a **dedicated publish clone on `main`**, uses `check.sh` as its
+  gate, and is atomic (rolls back on failure). It is installed by the maintainer, **not** by the repo — see `ops/README.md`.
+
+## Pitfalls
+
+- Editing generated files by hand — the build overwrites them and `check.sh` step 3 fails. Edit sources, then rebuild.
+- Forgetting to rebuild (and re-commit the generated tree) after a Markdown/content change — `check.sh` step 3 catches it.
+- Changing `assets/inkisle.css` or `inkisle.js` **without** bumping `ASSET_V` in `scripts/build_site.py` (`?v=` cache busting).
+- Adding/removing an i18n key in one language only — `content/i18n/<lang>.json` must share `en.json`'s keys exactly.
+- Promising a release date/price/store link, or leaving an unmarked unchecked claim — see the honesty rules above.
+- Adding a bracketed `[unverified]` marker to a **queue** file — `check.sh` step 1b rejects it in all 12 languages
+  (published journal posts may still carry it).
+- Reusing a slug that already has a `content/journal/` folder — the queue rejects it (`slug already used`).
+- A `published:` line in a queue file, or a differing `published:` across a post's languages.
+- Committing the private kit (`vendor/ipe_web_kit/` is gitignored; only the lock is committed).
+- Writing local paths, secrets or internal tool names into any source — the build refuses them (see `FORBIDDEN`).
+
+## Commit trailers
+
+Commits in room work carry the room trailer, e.g.:
+
+```
+git commit -m "<summary>" --trailer "Room: 2026-10-29-fc7f <room>" --trailer "Room-Task: <one line>"
+```
