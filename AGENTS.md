@@ -44,7 +44,7 @@ an island-conquest strategy game by ipe(). It is a **static site** built from Ma
 Sources vs generated — the split the deploy enforces: `content/`, `scripts/`, `tests/`, `docs/`, `ops/`, `vendor/`,
 `*.md`, `community.json`, `.github/` are **build-only** and never shipped; everything else is the published tree.
 
-## Build & check
+## Commands — build & check
 
 ```sh
 python3 scripts/build_site.py             # regenerate the site into the repo root
@@ -129,6 +129,37 @@ Both `en` and `ko` originals must exist for a post (journal and queue).
 - A `published:` line in a queue file, or a differing `published:` across a post's languages.
 - Committing the private kit (`vendor/ipe_web_kit/` is gitignored; only the lock is committed).
 - Writing local paths, secrets or internal tool names into any source — the build refuses them (see `FORBIDDEN`).
+
+## Don't
+
+Collected from the golden rules and pitfalls above — the things an agent must **never** do here:
+
+- **Don't hand-edit generated files.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `releases/`, `404.html`,
+  `sitemap.xml`, `robots.txt`, `llms.txt` and `*/feed.xml` are built — edit sources and rebuild.
+- **Don't edit or commit the private kit.** `vendor/ipe_web_kit/` is read-only in this public repo and gitignored; never
+  commit its source, only `vendor/ipe_web_kit.lock`. Kit changes happen elsewhere.
+- **Don't commit secrets, local paths or internal tool names.** `scripts/build_site.py`'s `FORBIDDEN` list refuses them —
+  never write API keys, tokens or `.env` values into any source.
+- **Don't force-push or rewrite published history.** Publishing pushes to `main` and deploys; never `--force`.
+- **Don't publish by hand outside the flow.** New posts go through `content/queue/NN-<slug>/` → `scripts/publish_post.py`
+  (queue → journal, real KST stamp); don't skip the queue, hand-write a `published:` time, or bypass `check.sh`/the daily
+  `ops/` run.
+- **Don't promise a release.** Inkisle is *not released* — no store link, date or price, and no unmarked unchecked claim.
+- **Don't change an i18n key in one language only.** Every `content/i18n/<lang>.json` must carry exactly the `KEYS` set
+  from `scripts/build_site.py`.
+- **Don't slip on the small gates.** No `[unverified]` marker in a `content/queue/` file; no `published:` in a queue file;
+  no slug already used by a `content/journal/` folder; no edit to `assets/inkisle.css`/`inkisle.js` without bumping
+  `ASSET_V` (`?v=`); don't commit the private kit.
+
+## Definition of done
+
+- `bash scripts/check.sh` prints `GREEN` (run after every source change; fix, don't skip). If a change touched UI, also
+  check 375 / 320 / 768 / 1280 px for horizontal overflow and console errors.
+- `git diff --stat` shows **no deleted files** and no unintended/generated drift (the committed generated tree matches a
+  fresh build — `check.sh` step 3).
+- Docs are updated to match the change (README / this file / `docs/TRANSLATION.md`) when behaviour, commands or rules move.
+- For a journal change: the post is in `content/journal/` (12 languages, no `published:` left in `content/queue/`), the
+  sitemap check passes, and any UI change has been rebuilt and cache-busted.
 
 ## Commit trailers
 
