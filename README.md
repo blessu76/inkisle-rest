@@ -23,7 +23,7 @@ with the same slugs. `hreflang` links all language versions and `x-default` = En
 | `scripts/make_art.py`, `render_png.js` | vector art (logo, hero, covers) and the PNGs (OG image, icons) |
 | `scripts/check.sh` | **green gate** — run before every commit |
 | `docs/TRANSLATION.md` | translation pipeline |
-| `ops/` | daily 19:00 KST publish: script + launchd plist (installed by the maintainer, not by the repo) |
+| `ops/` | daily publish automation: random afternoon slot (12:00–17:59 KST, `ops/slot_gate.py`): script + launchd plist (installed by the maintainer, not by the repo) |
 
 Generated and never hand-edited: `index.html`, `<lang>/` (incl. `about/`, `privacy/`, `journal/`, `releases/`),
 `journal/`, `about/`, `privacy/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `*/feed.xml`.
@@ -62,7 +62,7 @@ python3 scripts/kit_lock.py check                                  # installed =
 ```
 
 CI (`.github/actions/ipe-web-kit`) checks the kit out at the locked commit with a read-only deploy key (secret `IPE_WEB_KIT_DEPLOY_KEY`) and runs the same `sync`.
-The 19:00 launchd clone needs the kit installed too, because `scripts/check.sh` is its green gate.
+The launchd publish clone needs the kit installed too, because `scripts/check.sh` is its green gate.
 
 ## Deploy (GitHub Pages)
 

@@ -23,7 +23,7 @@ an island-conquest strategy game by ipe(). It is a **static site** built from Ma
 
 | Path | Role |
 |---|---|
-| `content/i18n/<lang>.json` | UI strings + home copy. **Identical keys in all 12 languages** (the build lists missing/extra keys). |
+| `content/i18n/<lang>.json` | UI strings + home copy. **Identical keys in all 12 languages** — the exact key set is `KEYS` in `scripts/build_site.py` (not `en.json`); the build lists missing/extra keys per language. |
 | `content/pages/<lang>/{about,privacy}.md` | about / privacy policy. Placeholders `{{OPERATOR}}` `{{EMAIL}}` `{{EFFECTIVE}}`. |
 | `content/journal/<slug>/<lang>.md` | **published** posts (front matter + Markdown). |
 | `content/queue/NN-<slug>/<lang>.md` | queued posts, no `published:` yet. `NN-` orders the queue. |
@@ -64,6 +64,16 @@ generated tree must be up to date) → (4) sitemap check. It prints `GREEN` on s
 
 Local preview: the generated tree is in the repo root, so `python3 -m http.server 8000` and open `/`, `/ko/`, `/journal/`.
 Before shipping UI changes, check 375 / 320 / 768 / 1280 px for horizontal overflow and console errors (`tests/ui_check.js`).
+
+## Deploy
+
+`.github/workflows/deploy.yml` runs on every push to `main` (and `workflow_dispatch`): **check** — install the private kit
+via `.github/actions/ipe-web-kit`, then `bash scripts/check.sh` (a failed gate blocks the deploy) → **assemble** — `rsync`
+the repo root minus build-only paths into the Pages artifact → **deploy** — `actions/deploy-pages` (one retry). Live at
+`CNAME` = `inkisle.ipe.rest` (`/` English, `/<lang>/…`). Cache busting: bump `ASSET_V` in `scripts/build_site.py` when
+`assets/inkisle.css`/`inkisle.js` change (`?v=`). After deploy: `python3 scripts/check_sitemap.py --live` and
+`python3 scripts/indexnow.py <URL> ...`. Before deploying UI changes, confirm `check.sh` is GREEN and 375 / 320 px have no
+horizontal overflow.
 
 ### ipe_web_kit (private) — setup
 
@@ -111,7 +121,7 @@ Both `en` and `ko` originals must exist for a post (journal and queue).
 - Editing generated files by hand — the build overwrites them and `check.sh` step 3 fails. Edit sources, then rebuild.
 - Forgetting to rebuild (and re-commit the generated tree) after a Markdown/content change — `check.sh` step 3 catches it.
 - Changing `assets/inkisle.css` or `inkisle.js` **without** bumping `ASSET_V` in `scripts/build_site.py` (`?v=` cache busting).
-- Adding/removing an i18n key in one language only — `content/i18n/<lang>.json` must share `en.json`'s keys exactly.
+- Adding/removing an i18n key in one language only — every `content/i18n/<lang>.json` must carry exactly the `KEYS` set from `scripts/build_site.py`.
 - Promising a release date/price/store link, or leaving an unmarked unchecked claim — see the honesty rules above.
 - Adding a bracketed `[unverified]` marker to a **queue** file — `check.sh` step 1b rejects it in all 12 languages
   (published journal posts may still carry it).
