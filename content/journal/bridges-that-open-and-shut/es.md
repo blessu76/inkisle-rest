@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, puente, carta náutica, diseño de niveles, temporadas
 image_alt: Un puente de puntos trazado entre dos islas, roto por el centro donde se abre un hueco.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 La primera temporada de Inkisle tiene treinta actos. Los cuatro últimos —del 27 al 30— giran todos en torno a los puentes, y cada uno tuerce la misma idea en una dirección distinta. Inkisle está en desarrollo para iOS.

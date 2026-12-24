@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, ponte, carta náutica, design de fases, temporadas
 image_alt: Uma ponte pontilhada traçada entre duas ilhas, partida ao meio onde se abre uma fresta.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 A primeira temporada de Inkisle tem trinta atos. Os quatro últimos — do 27 ao 30 — giram todos em torno de pontes, e cada um torce a mesma ideia numa direção diferente. Inkisle está em desenvolvimento para iOS.

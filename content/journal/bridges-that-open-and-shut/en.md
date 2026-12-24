@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, bridge, sea chart, level design, seasons
 image_alt: A dotted bridge drawn between two islands, broken in the middle where a gap opens.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 Season one of Inkisle has thirty acts. The last four — acts 27 to 30 — are all about bridges, and each one bends the same idea a different way. We’re developing Inkisle for iOS.

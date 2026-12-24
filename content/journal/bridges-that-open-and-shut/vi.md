@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, cầu, hải đồ, thiết kế màn, mùa
 image_alt: Một cây cầu chấm chấm nối hai hòn đảo, đứt ở giữa nơi một khe hở mở ra.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 Mùa một của Inkisle có ba mươi hồi. Bốn hồi cuối — hồi 27 đến 30 — đều xoay quanh cây cầu, và mỗi hồi bẻ ý tưởng ấy theo một hướng khác. Inkisle đang được phát triển cho iOS.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, köprü, deniz haritası, bölüm tasarımı, sezonlar
 image_alt: İki ada arasında çizilmiş noktalı bir köprü, ortada bir boşluk açılarak kopmuş.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 Inkisle'ın birinci sezonu otuz bölümden oluşur. Son dört bölüm — 27'den 30'a — hep köprülerle ilgilidir ve her biri aynı fikri başka bir yöne büker. Inkisle iOS için geliştirilmektedir.

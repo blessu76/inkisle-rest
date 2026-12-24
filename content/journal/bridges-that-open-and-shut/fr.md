@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, pont, carte marine, level design, saisons
 image_alt: Un pont en pointillés tracé entre deux îles, brisé au milieu là où s’ouvre un vide.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 La saison un d’Inkisle compte trente actes. Les quatre derniers — du 27 au 30 — tournent tous autour des ponts, et chacun tord la même idée dans une direction différente. Inkisle est en développement pour iOS.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 橋, 海図, レベルデザイン, シーズン
 image_alt: 2つの島の間に引かれた点線の橋が、中央で切れて隙間が開いている様子。
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 Inkisleのシーズン1は30の幕でできています。最後の4つ、27幕から30幕はどれも橋をめぐる幕で、それぞれが同じ考えを違う方向へねじります。InkisleはiOS向けに開発中です。

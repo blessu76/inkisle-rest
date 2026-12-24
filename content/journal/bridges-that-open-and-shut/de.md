@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Brücke, Seekarte, Leveldesign, Staffeln
 image_alt: Eine gepunktete Brücke zwischen zwei Inseln, in der Mitte gebrochen, wo sich eine Lücke öffnet.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 Die erste Inkisle-Staffel hat dreißig Akte. Die letzten vier — Akt 27 bis 30 — drehen sich alle um Brücken, und jeder verdreht denselben Gedanken in eine andere Richtung. Inkisle wird für iOS entwickelt.

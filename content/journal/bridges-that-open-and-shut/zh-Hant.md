@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 橋樑, 海圖, 關卡設計, 賽季
 image_alt: 兩座島之間畫出一條點線橋樑，中央斷開出現一道缺口。
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 Inkisle 第一季共有三十幕。最後四幕，也就是第 27 到第 30 幕，全都圍繞著橋樑，每一幕把同一個想法轉往不同方向。Inkisle 正在為 iOS 開發中。

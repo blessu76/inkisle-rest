@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, jembatan, peta laut, desain level, musim
 image_alt: Jembatan bertitik yang ditarik antara dua pulau, terputus di tengah tempat celah terbuka.
 copy_review: iris 2026-12-20
+published: 2026-12-24T13:23+09:00
 ---
 
 Musim pertama Inkisle punya tiga puluh babak. Empat babak terakhir — babak 27 sampai 30 — semuanya soal jembatan, dan masing-masing memelintir gagasan yang sama ke arah berbeda. Inkisle sedang dikembangkan untuk iOS.
