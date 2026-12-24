@@ -8,7 +8,7 @@
 | Source (English original) | Target | Notes |
 |---|---|---|
 | `content/i18n/en.json` | `content/i18n/<lang>.json` | same keys, translated values. Keep `Inkisle`, `InkIsle`, `ipe()` untouched |
-| `content/pages/en/about.md`, `privacy.md` | `content/pages/<lang>/about.md`, `privacy.md` | add `translation_of: en` to the front matter; keep `{{EMAIL}}` `{{OPERATOR}}` `{{EFFECTIVE}}` placeholders; internal links get the language prefix: `/journal/` → `/<lang>/journal/`, `/privacy/` → `/<lang>/privacy/` |
+| `content/pages/en/about.md`, `privacy.md`, `terms.md` | `content/pages/<lang>/about.md`, `privacy.md`, `terms.md` | add `translation_of: en` to the front matter; keep `{{EMAIL}}` `{{OPERATOR}}` `{{EFFECTIVE}}` `{{TERMS_EFFECTIVE}}` placeholders; internal links get the language prefix: `/journal/` → `/<lang>/journal/`, `/privacy/` → `/<lang>/privacy/` |
 | `content/journal/<slug>/en.md` or `content/queue/NN-<slug>/en.md` | same folder, `<lang>.md` | front matter: `lang: <lang>`, add `translation_of: en`; translate `title`, `description`, `keywords`, `image_alt`; keep `slug`, `category` and (if present) `published` exactly as in the original |
 
 ## Rules for the translator

@@ -109,7 +109,7 @@ class Output(unittest.TestCase):
         return (self.root / rel).read_text(encoding="utf-8")
 
     def test_files_exist(self):
-        for rel in ("index.html", "ko/index.html", "about/index.html", "ko/about/index.html", "privacy/index.html", "journal/index.html",
+        for rel in ("index.html", "ko/index.html", "about/index.html", "ko/about/index.html", "privacy/index.html", "terms/index.html", "ko/terms/index.html", "journal/index.html",
                     "ko/journal/index.html", "journal/alpha-post/index.html", "ko/journal/beta-post/index.html", "journal/feed.xml",
                     "ko/journal/feed.xml", "sitemap.xml", "robots.txt", "llms.txt", "404.html"):
             self.assertTrue((self.root / rel).is_file(), rel)
@@ -146,6 +146,19 @@ class Output(unittest.TestCase):
         self.assertGreaterEqual(h.count('href="https://ipe.rest/"'), 2)
         self.assertLess(h.index("ipe-link"), h.index("<main"))
         self.assertGreater(h.rindex('href="https://ipe.rest/"'), h.index("</main>"))
+
+    def test_terms_page_linked_like_privacy(self):
+        for rel, lang in (("index.html", "en"), ("ko/journal/index.html", "ko")):
+            foot = self.read(rel).split("</main>")[1]
+            self.assertIn('<a href="%s">%s</a>' % (bs.path_page(lang, "privacy"), bs.esc(self.ctx.t(lang, "nav_privacy"))), foot)
+            self.assertIn('<a href="%s">%s</a>' % (bs.path_page(lang, "terms"), bs.esc(self.ctx.t(lang, "nav_terms"))), foot)
+        h = self.read("terms/index.html")
+        self.assertIn(bs.TERMS_EFFECTIVE, h)
+        self.assertNotIn("{{", h)
+        sm = self.read("sitemap.xml")
+        self.assertIn("<loc>https://inkisle.ipe.rest/terms/</loc><lastmod>%s</lastmod>" % bs.TERMS_UPDATED, sm)
+        self.assertIn('hreflang="ko" href="https://inkisle.ipe.rest/ko/terms/"', sm)
+        self.assertIn("https://inkisle.ipe.rest/terms/", self.read("llms.txt"))
 
     def test_status_is_honest(self):
         h = self.read("index.html").lower()
@@ -229,7 +242,7 @@ class RealRepo(unittest.TestCase):
 
     def test_pages_keep_placeholders_and_links(self):
         for lang in bs.LANGS:
-            for slug in ("about", "privacy"):
+            for slug in bs.PAGE_SLUGS:
                 f = REPO / "content/pages" / lang / (slug + ".md")
                 if not f.exists():
                     continue
@@ -238,7 +251,25 @@ class RealRepo(unittest.TestCase):
                 if slug == "privacy":
                     self.assertIn("{{EFFECTIVE}}", t, f)
                     self.assertIn("{{OPERATOR}}", t, f)
+                if slug == "terms":
+                    self.assertIn("{{TERMS_EFFECTIVE}}", t, f)
+                    self.assertNotIn("{{EFFECTIVE}}", t, f)  # terms keep their own date
+                    self.assertIn("{{OPERATOR}}", t, f)
                 self.assertNotIn("@gmail", t, f)  # the address is a placeholder, never hard-coded in a translation
+
+    def test_terms_exist_and_name_only_inkisle(self):
+        # all 14 language folders (the 12 built + the ended zh / ru kept on disk) carry the terms; no other game's name
+        other = re.compile(r"sunmeld|claimball|썬멜드|선멜드|클레임볼", re.I)
+        for d in sorted((REPO / "content/pages").iterdir()):
+            f = d / "terms.md"
+            self.assertTrue(f.is_file(), f)
+            t = f.read_text(encoding="utf-8")
+            self.assertIn("Inkisle", t, f)
+            self.assertIsNone(other.search(t), f)
+        for lang in bs.LANGS:
+            h = (REPO / bs.path_page(lang, "terms").lstrip("/") / "index.html").read_text(encoding="utf-8")
+            self.assertIsNone(other.search(h), lang)
+            self.assertNotIn("{{", h, lang)
 
     def test_asset_references_exist(self):
         for f in list((REPO / "content").rglob("*.md")):
