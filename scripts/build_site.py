@@ -39,6 +39,9 @@ PAGES_UPDATED = "2026-11-12"  # sitemap lastmod of about / privacy — bump by h
 OPERATOR = "Davy Kim (ipe Studio)"
 EMAIL = "ipe.haven@gmail.com"
 EFFECTIVE = "2026-11-01"
+# Terms of use: Inkisle has no own terms page — the footer links the shared ipe.rest terms (only ko and en exist there).
+TERMS_URLS = {"ko": "https://ipe.rest/ko/legal/terms/"}
+TERMS_URL_DEFAULT = "https://ipe.rest/en/legal/terms/"
 ORG_ID = "https://ipe.rest/#organization"
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": "ipe()", "url": "https://ipe.rest/"}
 PER_PAGE = 10
@@ -75,7 +78,7 @@ OG_LOCALE = {"en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hant": "zh_TW", "e
 LANGS = {tag: (kl.NAMES[tag], OG_LOCALE[tag], "ltr") for tag in kl.SUPPORTED}
 MAIN_LANGS = ("en", "ko")
 KEYS = (
-    "nav_home nav_journal nav_about nav_privacy skip theme_dark theme_light lang_label status_badge read_more all_posts "
+    "nav_home nav_journal nav_about nav_privacy nav_terms skip theme_dark theme_light lang_label status_badge read_more all_posts "
     "empty published_on ai_note ai_orig rss prev next page crumb_home other_langs footer_line back_journal post_no "
     "journal_title journal_desc home_title home_desc hero_h1 hero_lead hero_note "
     "card1_h card1_p card2_h card2_p card3_h card3_p latest_h follow_h follow_p facts_h fact1 fact2 fact3 fact4 fact5 "
@@ -106,6 +109,11 @@ def lp(lang):
 
 def path_home(lang):
     return lp(lang) + "/"
+
+
+def terms_url(lang):
+    """Shared ipe.rest terms of use for a site language (ko → Korean, every other language → English)."""
+    return TERMS_URLS.get(lang, TERMS_URL_DEFAULT)
 
 
 def path_page(lang, slug):
@@ -542,11 +550,12 @@ def render(ctx, lang, *, path, title, desc, body, graph, alt, og_type="website",
               '</div></div></header>') % (esc(path_home(lang)), nav_html, picker,
                                          esc(t("theme_dark")), esc(t("theme_dark")), esc(t("theme_light")))
     footer = ('<footer class="site-footer"><div class="wrap"><p class="foot-tag">%s <a href="https://ipe.rest/">ipe.rest</a></p>'
-              '<p class="foot-links"><a href="%s">%s</a> · <a href="%s">%s</a> · <a href="%s">%s</a>%s</p>'
+              '<p class="foot-links"><a href="%s">%s</a> · <a href="%s">%s</a> · <a href="%s">%s</a> · <a href="%s">%s</a>%s</p>'
               '<p class="foot-small">© 2026 ipe() · %s</p></div></footer>') % (
         esc(t("footer_line")), esc(path_journal(lang)), esc(t("nav_journal")),
         esc(path_page(lang, "about")), esc(t("nav_about")),
         esc(path_page(lang, "privacy")), esc(t("nav_privacy")),
+        esc(terms_url(lang)), esc(t("nav_terms")),
         (' · <a href="%s">%s</a>' % (esc(path_feed(lang)), esc(t("rss")))) if lang in ("en", "ko") else "", esc(t("status_badge")))
     return ('<!doctype html>\n<!-- %s -->\n<html lang="%s" dir="%s" data-ads="off"><head>%s</head><body>'
             '<a class="skip" href="#main">%s</a>%s<main id="main" class="wrap">%s</main>%s'

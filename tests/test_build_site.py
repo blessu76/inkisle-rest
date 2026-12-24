@@ -114,6 +114,26 @@ class Output(unittest.TestCase):
                     "ko/journal/feed.xml", "sitemap.xml", "robots.txt", "llms.txt", "404.html"):
             self.assertTrue((self.root / rel).is_file(), rel)
 
+    def test_footer_links_shared_terms_not_own_page(self):
+        ko = "https://ipe.rest/ko/legal/terms/"
+        en = "https://ipe.rest/en/legal/terms/"
+        self.assertEqual(bs.terms_url("ko"), ko)
+        for lang in bs.LANGS:
+            if lang != "ko":
+                self.assertEqual(bs.terms_url(lang), en, lang)
+        for rel, want, label in (("index.html", en, "Terms of Use"), ("journal/alpha-post/index.html", en, "Terms of Use"),
+                                 ("ko/index.html", ko, "이용약관"), ("ko/journal/index.html", ko, "이용약관")):
+            foot = self.read(rel).split('<footer class="site-footer">', 1)[1]
+            self.assertIn('<a href="%s">%s</a>' % (want, label), foot, rel)
+            self.assertIn('/privacy/">', foot, rel)
+        # no own terms page, sitemap entry or link to one
+        self.assertFalse((self.root / "terms").exists())
+        self.assertFalse((self.root / "ko/terms").exists())
+        for rel in ("sitemap.xml", "llms.txt", "index.html", "ko/index.html", "404.html"):
+            self.assertNotIn("inkisle.ipe.rest/terms/", self.read(rel), rel)
+            self.assertNotIn('href="/terms/', self.read(rel), rel)
+            self.assertNotIn('href="/ko/terms/', self.read(rel), rel)
+
     def test_head_seo(self):
         h = self.read("journal/alpha-post/index.html")
         self.assertIn('<link rel="canonical" href="https://inkisle.ipe.rest/journal/alpha-post/">', h)
@@ -239,6 +259,19 @@ class RealRepo(unittest.TestCase):
                     self.assertIn("{{EFFECTIVE}}", t, f)
                     self.assertIn("{{OPERATOR}}", t, f)
                 self.assertNotIn("@gmail", t, f)  # the address is a placeholder, never hard-coded in a translation
+
+    def test_no_own_terms_page_only_shared_link(self):
+        self.assertEqual(sorted(REPO.glob("content/pages/*/terms.md")), [])
+        self.assertFalse((REPO / "terms").exists())
+        for lang in bs.LANGS:
+            pre = "" if lang == "en" else lang + "/"
+            self.assertFalse((REPO / pre / "terms").exists(), lang)
+            foot = (REPO / pre / "index.html").read_text(encoding="utf-8").split('<footer class="site-footer">', 1)[1]
+            self.assertIn('<a href="%s">' % bs.terms_url(lang), foot, lang)
+        for f in list((REPO / "content").rglob("*.md")):
+            self.assertIsNone(re.search(r"\]\((?:/[a-zA-Z-]+)?/terms/|inkisle\.ipe\.rest(?:/[a-zA-Z-]+)?/terms/", f.read_text(encoding="utf-8")), f)
+        sm = (REPO / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertNotIn("/terms/", sm)
 
     def test_asset_references_exist(self):
         for f in list((REPO / "content").rglob("*.md")):
