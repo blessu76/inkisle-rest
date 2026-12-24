@@ -37,7 +37,7 @@ def make_site(langs=("en", "ko"), posts=(("alpha-post", "2026-11-01T19:00+09:00"
         (root / "content" / "i18n").mkdir(parents=True, exist_ok=True)
         shutil.copy(REPO / "content" / "i18n" / ("en.json" if l not in ("ko",) else "ko.json"), root / "content" / "i18n" / (l + ".json"))
         (root / "content" / "pages" / l).mkdir(parents=True, exist_ok=True)
-        for slug in bs.PAGE_SLUGS:
+        for slug in ("about", "privacy"):
             src = REPO / "content" / "pages" / ("ko" if l == "ko" else "en") / (slug + ".md")
             text = src.read_text(encoding="utf-8")
             if l not in bs.MAIN_LANGS:

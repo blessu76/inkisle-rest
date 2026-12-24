@@ -10,7 +10,7 @@ with the same slugs. `hreflang` links all language versions and `x-default` = En
 
 This repository is the **home page and production journal** of **Inkisle** (F-019), an island-conquest strategy game by
 ipe(). It is a **public, static site** served from GitHub Pages at `inkisle.ipe.rest`: a landing page that introduces the
-game, an `about` page, privacy policy and terms of use per language, and a **journal** with one post a day in **12 languages**
+game, an `about` page and privacy policy per language, and a **journal** with one post a day in **12 languages**
 (`en ko ja zh-Hant es pt-BR fr de id th vi tr`).
 
 What it is **not**:
@@ -20,7 +20,7 @@ What it is **not**:
   **[unverified]** in the target language.
 - **Not the app/backend.** There is no server, database or API — only pre-generated HTML/CSS/JS artefacts. The private
   company web kit (F-024, `vendor/ipe_web_kit/`) is a build-time dependency and is never shipped or committed here.
-- **Not a hand-edited site.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `terms/`, `releases/` and the sitemap/feed
+- **Not a hand-edited site.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `releases/` and the sitemap/feed
   files are **generated** from `content/` + `scripts/`; edits belong in the sources only (see Layout below).
 
 ## Layout
@@ -28,7 +28,7 @@ What it is **not**:
 | Path | Role |
 |---|---|
 | `content/i18n/<lang>.json` | UI strings + home copy, 12 languages (`en` root, `ko` original, 10 AI translations) |
-| `content/pages/<lang>/{about,privacy,terms}.md` | about / privacy policy / terms of use |
+| `content/pages/<lang>/{about,privacy}.md` | about / privacy policy |
 | `content/journal/<slug>/<lang>.md` | **published** posts. Front matter incl. `published: YYYY-MM-DDTHH:MM+09:00` |
 | `content/queue/NN-<slug>/<lang>.md` | queued posts (no `published:` yet). `NN-` orders the queue |
 | `scripts/build_site.py` | generator → `index.html`, `<lang>/…`, `journal/…`, `sitemap.xml`, `robots.txt`, `llms.txt`, `*/feed.xml`, `404.html` (generated, never hand-edit) |
@@ -42,8 +42,8 @@ What it is **not**:
 | `docs/TRANSLATION.md` | translation pipeline |
 | `ops/` | Daily publishing. The maintainer installs the launchd job. The gate draws one slot per day from 12:00 to 17:29 KST and allows runs from that slot until the 18:00 cutoff. |
 
-Generated and never hand-edited: `index.html`, `<lang>/` (incl. `about/`, `privacy/`, `terms/`, `journal/`, `releases/`),
-`journal/`, `about/`, `privacy/`, `terms/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `*/feed.xml`.
+Generated and never hand-edited: `index.html`, `<lang>/` (incl. `about/`, `privacy/`, `journal/`, `releases/`),
+`journal/`, `about/`, `privacy/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `*/feed.xml`.
 Everything else (`content/`, `scripts/`, `tests/`, `docs/`, `ops/`, `assets/`, `vendor/`) is a source.
 The deploy workflow builds from the sources and ships only the generated tree (see `.github/workflows/deploy.yml`).
 
@@ -98,7 +98,7 @@ no runtime, no framework and no bundler; the generator is `scripts/build_site.py
 - **Sources** — `content/` (Markdown pages, per-language UI strings, journal posts), `scripts/`, `tests/`, `docs/`,
   `ops/`, `assets/` (CSS/JS/art), `community.json`, `vendor/ipe_web_kit.lock`, `.github/`.
 - **Generator** — `python3 scripts/build_site.py` renders `content/` + templates + the kit into `index.html`, `<lang>/…`,
-  `journal/…`, `about/`, `privacy/`, `terms/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt` and `*/feed.xml`.
+  `journal/…`, `about/`, `privacy/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt` and `*/feed.xml`.
   Edit the sources and rebuild. Use `--check` to validate without writing. The `--root DIR` option reads sources from
   DIR and replaces generated files there. For an isolated build, use a complete working copy. The `--require-all`
   option requires all 12 languages for site content and published posts. Check queued translations separately.

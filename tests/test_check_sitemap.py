@@ -7,7 +7,7 @@ from helpers import NOW, bs, build, make_site
 
 import check_sitemap as cs  # noqa: E402
 
-LATER = dt.datetime(2026, 12, 24, 21, 0, tzinfo=bs.KST)  # the static pages' lastmod (PAGES_UPDATED, TERMS_UPDATED) is in the past for this
+LATER = dt.datetime(2026, 11, 12, 21, 0, tzinfo=bs.KST)  # the static pages' lastmod (PAGES_UPDATED) is in the past for this
 
 
 class Sitemap(unittest.TestCase):

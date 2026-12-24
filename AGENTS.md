@@ -8,7 +8,7 @@ and the **pinned private web kit**, then deployed to **GitHub Pages**. The game 
 
 ## Golden rules
 
-1. **Only edit sources.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `terms/`, `releases/`, `404.html`,
+1. **Only edit sources.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `releases/`, `404.html`,
    `sitemap.xml`, `robots.txt`, `llms.txt` and `*/feed.xml` are **generated**. Never hand-edit them; run the build instead.
 2. **Run the green gate before every commit:** `bash scripts/check.sh` → must print `GREEN`. Fix, do not skip.
 3. **Keep the site honest.** Inkisle is *not released*; never promise a store link, date or price. Mark anything unverified
@@ -24,7 +24,7 @@ and the **pinned private web kit**, then deployed to **GitHub Pages**. The game 
 | Path | Role |
 |---|---|
 | `content/i18n/<lang>.json` | UI strings + home copy. **Identical keys in all 12 languages** — the exact key set is `KEYS` in `scripts/build_site.py` (not `en.json`); the build lists missing/extra keys per language. |
-| `content/pages/<lang>/{about,privacy,terms}.md` | about / privacy policy / terms of use (every built language needs all three, `PAGE_SLUGS`). Placeholders `{{OPERATOR}}` `{{EMAIL}}` `{{EFFECTIVE}}`; terms use `{{TERMS_EFFECTIVE}}` (own date, `TERMS_EFFECTIVE` / `TERMS_UPDATED` in `scripts/build_site.py`). |
+| `content/pages/<lang>/{about,privacy}.md` | about / privacy policy. Placeholders `{{OPERATOR}}` `{{EMAIL}}` `{{EFFECTIVE}}`. |
 | `content/journal/<slug>/<lang>.md` | **published** posts (front matter + Markdown). |
 | `content/queue/NN-<slug>/<lang>.md` | queued posts, no `published:` yet. `NN-` orders the queue. |
 | `scripts/build_site.py` | **generator** (`--check`, `--require-all`, `--root DIR`). |
@@ -137,7 +137,7 @@ Both `en` and `ko` originals must exist for a post (journal and queue).
 
 Collected from the golden rules and pitfalls above — the things an agent must **never** do here:
 
-- **Don't hand-edit generated files.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `terms/`, `releases/`, `404.html`,
+- **Don't hand-edit generated files.** `index.html`, `<lang>/`, `journal/`, `about/`, `privacy/`, `releases/`, `404.html`,
   `sitemap.xml`, `robots.txt`, `llms.txt` and `*/feed.xml` are built — edit sources and rebuild.
 - **Don't edit or commit the private kit.** `vendor/ipe_web_kit/` is read-only in this public repo and gitignored; never
   commit its source, only `vendor/ipe_web_kit.lock`. Kit changes happen elsewhere.

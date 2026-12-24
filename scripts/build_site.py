@@ -3,14 +3,13 @@
 
 Sources
   content/i18n/<lang>.json              UI strings + home copy (same keys in every language, see KEYS)
-  content/pages/<lang>/about.md         about / privacy / terms (front matter title+description, Markdown body,
-  content/pages/<lang>/privacy.md       placeholders {{OPERATOR}} {{EMAIL}} {{EFFECTIVE}} {{TERMS_EFFECTIVE}})
-  content/pages/<lang>/terms.md
+  content/pages/<lang>/about.md         about / privacy (front matter title+description, Markdown body,
+  content/pages/<lang>/privacy.md       placeholders {{OPERATOR}} {{EMAIL}} {{EFFECTIVE}})
   content/journal/<slug>/<lang>.md      PUBLISHED posts (front matter + Markdown). Queue lives in content/queue/ and is never built.
 
 Output (generated — never edit by hand)
   en lives at the root, every other language under /<lang>/:
-  /  /about/  /privacy/  /terms/  /journal/  /journal/page/N/  /journal/<slug>/  /journal/feed.xml
+  /  /about/  /privacy/  /journal/  /journal/page/N/  /journal/<slug>/  /journal/feed.xml
   /<lang>/ ...same...    (ko also has /ko/journal/feed.xml)
   sitemap.xml  robots.txt  llms.txt  404.html
 
@@ -40,9 +39,9 @@ PAGES_UPDATED = "2026-11-12"  # sitemap lastmod of about / privacy — bump by h
 OPERATOR = "Davy Kim (ipe Studio)"
 EMAIL = "ipe.haven@gmail.com"
 EFFECTIVE = "2026-11-01"
-TERMS_EFFECTIVE = "2026-12-24"  # terms of use keep their own date (privacy changes do not move it)
-TERMS_UPDATED = "2026-12-24"  # sitemap lastmod of terms — bump by hand when their text changes
-PAGE_SLUGS = ("about", "privacy", "terms")  # every language needs all three
+# Terms of use: Inkisle has no own terms page — the footer links the shared ipe.rest terms (only ko and en exist there).
+TERMS_URLS = {"ko": "https://ipe.rest/ko/legal/terms/"}
+TERMS_URL_DEFAULT = "https://ipe.rest/en/legal/terms/"
 ORG_ID = "https://ipe.rest/#organization"
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": "ipe()", "url": "https://ipe.rest/"}
 PER_PAGE = 10
@@ -110,6 +109,11 @@ def lp(lang):
 
 def path_home(lang):
     return lp(lang) + "/"
+
+
+def terms_url(lang):
+    """Shared ipe.rest terms of use for a site language (ko → Korean, every other language → English)."""
+    return TERMS_URLS.get(lang, TERMS_URL_DEFAULT)
 
 
 def path_page(lang, slug):
@@ -296,7 +300,7 @@ def load_i18n(root):
 def load_pages(root):
     pages, errs = {}, []
     for lang in LANGS:
-        for slug in PAGE_SLUGS:
+        for slug in ("about", "privacy"):
             f = Path(root) / "content" / "pages" / lang / (slug + ".md")
             if not f.is_file():
                 continue
@@ -485,8 +489,7 @@ class Ctx:
         return self.i18n[lang][key]
 
     def sub(self, lang, text):
-        return (text.replace("{{OPERATOR}}", OPERATOR).replace("{{EMAIL}}", EMAIL)
-                .replace("{{TERMS_EFFECTIVE}}", TERMS_EFFECTIVE).replace("{{EFFECTIVE}}", EFFECTIVE)
+        return (text.replace("{{OPERATOR}}", OPERATOR).replace("{{EMAIL}}", EMAIL).replace("{{EFFECTIVE}}", EFFECTIVE)
                 .replace("{{SITE}}", SITE))
 
     def numbers(self):
@@ -552,7 +555,7 @@ def render(ctx, lang, *, path, title, desc, body, graph, alt, og_type="website",
         esc(t("footer_line")), esc(path_journal(lang)), esc(t("nav_journal")),
         esc(path_page(lang, "about")), esc(t("nav_about")),
         esc(path_page(lang, "privacy")), esc(t("nav_privacy")),
-        esc(path_page(lang, "terms")), esc(t("nav_terms")),
+        esc(terms_url(lang)), esc(t("nav_terms")),
         (' · <a href="%s">%s</a>' % (esc(path_feed(lang)), esc(t("rss")))) if lang in ("en", "ko") else "", esc(t("status_badge")))
     return ('<!doctype html>\n<!-- %s -->\n<html lang="%s" dir="%s" data-ads="off"><head>%s</head><body>'
             '<a class="skip" href="#main">%s</a>%s<main id="main" class="wrap">%s</main>%s'
@@ -796,12 +799,8 @@ def build_releases_stub(ctx, lang):
 
 
 # ---------------------------------------------------------------- site files
-def page_lastmod(slug):
-    return TERMS_UPDATED if slug == "terms" else PAGES_UPDATED
-
-
 def lastmod_site(ctx):
-    return max([p["published"].strftime("%Y-%m-%d") for p in ctx.posts] + [PAGES_UPDATED, TERMS_UPDATED])
+    return max([p["published"].strftime("%Y-%m-%d") for p in ctx.posts] + [PAGES_UPDATED])
 
 
 def sitemap_entries(ctx):
@@ -809,15 +808,15 @@ def sitemap_entries(ctx):
     ents = []
     lm = lastmod_site(ctx)
     ents.append((path_home("en"), lm, {l: path_home(l) for l in ctx.langs}))
-    for slug in PAGE_SLUGS:
-        ents.append((path_page("en", slug), page_lastmod(slug), {l: path_page(l, slug) for l in ctx.langs if (l, slug) in ctx.pages}))
+    for slug in ("about", "privacy"):
+        ents.append((path_page("en", slug), PAGES_UPDATED, {l: path_page(l, slug) for l in ctx.langs if (l, slug) in ctx.pages}))
     for l in ctx.langs:
         if l == "en":
             continue
         ents.append((path_home(l), lm, {x: path_home(x) for x in ctx.langs}))
-        for slug in PAGE_SLUGS:
+        for slug in ("about", "privacy"):
             if (l, slug) in ctx.pages:
-                ents.append((path_page(l, slug), page_lastmod(slug), {x: path_page(x, slug) for x in ctx.langs if (x, slug) in ctx.pages}))
+                ents.append((path_page(l, slug), PAGES_UPDATED, {x: path_page(x, slug) for x in ctx.langs if (x, slug) in ctx.pages}))
     for l in ctx.langs:
         n = len(posts_in(ctx, l))
         if not n and l != "en":
@@ -865,7 +864,6 @@ def build_llms(ctx):
     rows += ["", "## Pages", "", "- [Home](%s/): %s" % (SITE, en["hero_lead"]),
              "- [About](%s%s): what Inkisle is and who makes it" % (SITE, path_page("en", "about")),
              "- [Privacy Policy](%s%s)" % (SITE, path_page("en", "privacy")),
-             "- [Terms of Use](%s%s)" % (SITE, path_page("en", "terms")),
              "- [Journal](%s%s): the production journal" % (SITE, path_journal("en")),
              "- [RSS](%s%s)" % (SITE, path_feed("en")), "", "## Journal posts (English)", ""]
     for p in posts_in(ctx, "en"):
@@ -904,12 +902,12 @@ def make_ctx(root, now=None, require_all=False):
     pages, e2 = load_pages(root)
     posts, e3 = load_posts(root, now)
     errs += e2 + e3 + queue_errors(root)
-    langs = [l for l in LANGS if l in i18n and all((l, s) in pages for s in PAGE_SLUGS)]
+    langs = [l for l in LANGS if l in i18n and (l, "about") in pages and (l, "privacy") in pages]
     if "en" not in langs or "ko" not in langs:
-        errs.append("en and ko must both be complete (i18n + about + privacy + terms)")
+        errs.append("en and ko must both be complete (i18n + about + privacy)")
     for l in LANGS:
         if l not in langs and require_all:
-            errs.append("language %s is incomplete (needs i18n/%s.json, pages/%s/about.md, pages/%s/privacy.md, pages/%s/terms.md)" % (l, l, l, l, l))
+            errs.append("language %s is incomplete (needs i18n/%s.json, pages/%s/about.md, pages/%s/privacy.md)" % (l, l, l, l))
     for p in posts:
         if require_all:
             for l in LANGS:
@@ -930,7 +928,7 @@ def build_all(ctx):
 
     for l in ctx.langs:
         put(*build_home(ctx, l))
-        for slug in PAGE_SLUGS:
+        for slug in ("about", "privacy"):
             put(*build_page(ctx, l, slug))
         put(path_page(l, "releases"), build_releases_stub(ctx, l))
         for pg in range(1, pages_count(len(posts_in(ctx, l))) + 1):
@@ -950,7 +948,7 @@ def build_all(ctx):
 
 def clean(root):
     root = Path(root)
-    for name in ["journal", "about", "privacy", "terms", "releases"] + [l for l in LANGS if l != "en"]:
+    for name in ["journal", "about", "privacy", "releases"] + [l for l in LANGS if l != "en"]:
         d = root / name
         if d.is_dir():
             shutil.rmtree(d)

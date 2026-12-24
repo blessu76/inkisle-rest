@@ -17,7 +17,7 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 });
 function pagesToCheck() {
-  const out = ['/', '/about/', '/privacy/', '/terms/', '/journal/'];
+  const out = ['/', '/about/', '/privacy/', '/journal/'];
   const langs = fs.readdirSync(ROOT).filter(d => /^[a-z]{2}$/.test(d) && fs.existsSync(path.join(ROOT, d, 'index.html')));
   const J = path.join(ROOT, 'content', 'journal');
   const slugs = fs.existsSync(J) ? fs.readdirSync(J).filter(d => fs.statSync(path.join(J, d)).isDirectory()) : [];
