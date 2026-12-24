@@ -1,7 +1,7 @@
 # inkisle.ipe.rest
 
 Home page and production journal of **Inkisle** (F-019), an island-conquest strategy game by ipe() — *in development, not released*.
-Static site on GitHub Pages (`CNAME` = inkisle.ipe.rest). Python 3.8+ standard library only; no build dependencies.
+Static site on GitHub Pages (`CNAME` = inkisle.ipe.rest). Building requires Python 3.8+ and the pinned private web kit.
 
 English lives at the root (`/`, `/about/`, `/journal/`, `/journal/<slug>/`); every other language is under `/<lang>/…`
 with the same slugs. `hreflang` links all language versions and `x-default` = English.
@@ -37,10 +37,10 @@ What it is **not**:
 | `scripts/indexnow.py` | IndexNow ping (key file `<32 hex>.txt` at the root) — 3-line shim over the web kit |
 | `vendor/ipe_web_kit.lock` | pin of the **private** company web kit (F-024): tag, commit, manifest hash. The kit source is not committed (this repo is public): `vendor/ipe_web_kit/` is gitignored and installed by `scripts/kit_lock.py sync` / CI. Build-time only, not deployed |
 | `scripts/kit_lock.py` | `check` (installed kit == lock) · `sync --kit <clone>` (install the locked tag) · `sync --kit <clone> --update --tag vX.Y.Z` (move the lock) |
-| `scripts/make_art.py`, `render_png.js` | vector art (logo, hero, covers) and the PNGs (OG image, icons) |
+| `scripts/make_art.py`, `scripts/render_png.js` | vector art (logo, hero, covers) and the PNGs (OG image, icons) |
 | `scripts/check.sh` | **green gate** — run before every commit |
 | `docs/TRANSLATION.md` | translation pipeline |
-| `ops/` | daily publish automation: random afternoon slot (12:00–17:59 KST, `ops/slot_gate.py`): script + launchd plist (installed by the maintainer, not by the repo) |
+| `ops/` | Daily publishing. The maintainer installs the launchd job. The gate draws one slot per day from 12:00 to 17:29 KST and allows runs from that slot until the 18:00 cutoff. |
 
 Generated and never hand-edited: `index.html`, `<lang>/` (incl. `about/`, `privacy/`, `journal/`, `releases/`),
 `journal/`, `about/`, `privacy/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`, `*/feed.xml`.
@@ -49,8 +49,8 @@ The deploy workflow builds from the sources and ships only the generated tree (s
 
 ## Quick start — everyday commands
 
-There is nothing to install: the generator is **Python 3.8+ standard library only**, and the generated tree is already
-committed in the repo root. Clone, then run the green gate before anything else:
+To build or run checks, install the pinned private web kit first. Follow the local setup instructions below.
+Then run the following commands from the repository root. The green gate also requires Bash and rsync.
 
 ```
 python3 scripts/build_site.py             # rebuild generated files (after any source change)
@@ -80,11 +80,11 @@ Browse `/`, `/ko/`, `/journal/`, a post and `/about/` at 375 / 320 / 768 / 1280 
 
 ### ipe_web_kit (private) — local setup
 
-The kit source is not in this repo (it is public); only `vendor/ipe_web_kit.lock` is. Install the locked tag once per clone (and after a lock change):
+The kit source is not in this repo (it is public); only `vendor/ipe_web_kit.lock` is. Install the locked tag once per clone (and after a lock change). `$KIT_CLONE` is an example variable for the local kit clone path:
 
 ```sh
-python3 scripts/kit_lock.py sync --kit ~/Developer/ipe_web_kit   # into vendor/ipe_web_kit/ (gitignored)
-python3 scripts/kit_lock.py check                                  # installed == lock; scripts/check.sh runs this first
+python3 scripts/kit_lock.py sync --kit "$KIT_CLONE"   # into vendor/ipe_web_kit/ (gitignored)
+python3 scripts/kit_lock.py check                     # installed == lock; scripts/check.sh runs this first
 ```
 
 CI (`.github/actions/ipe-web-kit`) checks the kit out at the locked commit with a read-only deploy key (secret `IPE_WEB_KIT_DEPLOY_KEY`) and runs the same `sync`.
@@ -99,10 +99,12 @@ no runtime, no framework and no bundler; the generator is `scripts/build_site.py
   `ops/`, `assets/` (CSS/JS/art), `community.json`, `vendor/ipe_web_kit.lock`, `.github/`.
 - **Generator** — `python3 scripts/build_site.py` renders `content/` + templates + the kit into `index.html`, `<lang>/…`,
   `journal/…`, `about/`, `privacy/`, `releases/`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt` and `*/feed.xml`.
-  Those outputs are **generated**: never hand-edit them — edit the sources and rebuild (`--check` validates without writing,
-  `--root DIR` builds into another folder, `--require-all` also fails when any of the 12 languages is incomplete).
-- **The private kit (F-024)** — `vendor/ipe_web_kit/` (gitignored, installed from `vendor/ipe_web_kit.lock` by
-  `scripts/kit_lock.py sync`) provides the shared web-kit modules the build imports (language list, i18n, community, GA4).
+  Edit the sources and rebuild. Use `--check` to validate without writing. The `--root DIR` option reads sources from
+  DIR and replaces generated files there. For an isolated build, use a complete working copy. The `--require-all`
+  option requires all 12 languages for site content and published posts. Check queued translations separately.
+- **The private kit (F-024)** — `vendor/ipe_web_kit/` is gitignored and installed from the version pinned in
+  `vendor/ipe_web_kit.lock` using `scripts/kit_lock.py sync`. The kit provides languages, language switching, community
+  and theme helpers. The site defines its GA4 snippet in `scripts/build_site.py`.
   It is **pinned**: `scripts/kit_lock.py check` verifies the installed kit matches the lock (tag + commit + manifest hash)
   and is the first step of `check.sh`. It is a build-time dependency, read-only in this repo, and never shipped.
 - **i18n** — the language list comes from the kit (`SUPPORTED`: `en ko ja zh-Hant es pt-BR fr de id th vi tr`), never
@@ -111,16 +113,17 @@ no runtime, no framework and no bundler; the generator is `scripts/build_site.py
   key in one language only is caught by the build.
 - **Journal queue and the daily publish** — new posts go in `content/queue/NN-<slug>/` (no `published:` yet); the head of
   the queue is moved to `content/journal/` and stamped with the real KST time by `scripts/publish_post.py`. In production
-  the one-post-a-day cadence is automated under `ops/`: a launchd job (`ops/rest.ipe.inkisle-publish.plist.template`)
-  every 15 minutes draws a **random afternoon slot (12:00–17:59 KST, `ops/slot_gate.py`)** and runs `ops/publish_daily.sh`
-  in a dedicated publish clone on `main`. The repo does not install it — the maintainer does.
+  the maintainer installs a launchd job (`ops/rest.ipe.inkisle-publish.plist.template`) that checks the gate every
+  15 minutes from 12:00 through 18:45 KST. Each day, `ops/slot_gate.py` draws one slot from 12:00 to 17:29 KST,
+  excluding the previous slot's hour. At eligible checks from that slot until just before 18:00 KST, the gate runs
+  `ops/publish_daily.sh` in a dedicated publish clone on `main`.
 - **Build & deploy** — `.github/workflows/deploy.yml` runs on every push to `main` (and `workflow_dispatch`): install the
   private kit via `.github/actions/ipe-web-kit`, run `bash scripts/check.sh` as the gate, `rsync` the generated tree into
   the Pages artifact, then `actions/deploy-pages`.
 
 ## Tests & quality
 
-`./check.sh` (spelled `bash scripts/check.sh`) is the **green gate** — it runs the whole quality chain and prints `GREEN`
+`bash scripts/check.sh` is the **green gate** — it runs the whole quality chain and prints `GREEN`
 on success, failing on the first problem:
 
 - **0/4** — `python3 scripts/kit_lock.py check`: the installed kit matches `vendor/ipe_web_kit.lock`.

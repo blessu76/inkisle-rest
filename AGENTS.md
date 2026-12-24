@@ -1,8 +1,8 @@
 # AGENTS.md — inkisle-rest (canonical guide for Codex, Claude and other agents)
 
 This is the **public** repository for **inkisle.ipe.rest**, the home page and production journal of **Inkisle** (F-019),
-an island-conquest strategy game by ipe(). It is a **static site** built from Markdown + JSON sources by a
-**Python 3.8+ standard-library-only** generator and deployed to **GitHub Pages**. The game itself is *in development and not released*.
+an island-conquest strategy game by ipe(). The static site is built from Markdown and JSON with **Python 3.8+**
+and the **pinned private web kit**, then deployed to **GitHub Pages**. The game is *in development and not released*.
 
 `CLAUDE.md` starts with `@AGENTS.md`, so everything here applies to Claude too. Put only Claude-specific extras in `CLAUDE.md`.
 
@@ -77,15 +77,15 @@ horizontal overflow.
 
 ### ipe_web_kit (private) — setup
 
-If `scripts/kit_lock.py check` fails, install the locked tag from a local clone:
+If `scripts/kit_lock.py check` fails, install the locked tag from a local clone (`$KIT_CLONE` is an example variable for the local kit clone path):
 
 ```sh
-python3 scripts/kit_lock.py sync --kit ~/Developer/ipe_web_kit
+python3 scripts/kit_lock.py sync --kit "$KIT_CLONE"
 python3 scripts/kit_lock.py check
 ```
 
 CI does the same via `.github/actions/ipe-web-kit` with the `IPE_WEB_KIT_DEPLOY_KEY` secret. Bump the lock only with
-`sync --update --tag vX.Y.Z`, then run `check.sh` and commit the lock.
+`python3 scripts/kit_lock.py sync --kit "$KIT_CLONE" --update --tag vX.Y.Z`, then run `check.sh` and commit the lock.
 
 ## The 12 languages
 
@@ -112,9 +112,12 @@ Both `en` and `ko` originals must exist for a post (journal and queue).
 - `python3 scripts/publish_post.py --dry-run` shows what the next publish would do; `python3 scripts/publish_post.py`
   moves the head of the queue to `content/journal/`, stamps the real KST time, rebuilds and checks the sitemap
   (it never commits/pushes/deploys — that is the caller's job). Missing translations only **warn**; add them later and rebuild.
-- In production the daily run is automated by `ops/` (launchd, a random afternoon slot 12:00–17:59 KST, never the same hour as
-  the day before; was a fixed 19:00 until 2026-11-13). It runs in a **dedicated publish clone on `main`**, uses `check.sh` as its
-  gate, and is atomic (rolls back on failure). It is installed by the maintainer, **not** by the repo — see `ops/README.md`.
+- The maintainer installs a launchd job that checks the gate every 15 minutes from 12:00 through 18:45 KST.
+  The gate draws one daily slot from 12:00 to 17:29 KST, excluding the previous slot's hour. Publishing can start
+  at the first eligible check at or after the slot and retry before 18:00 KST. The job uses a dedicated publish clone
+  on `main` and runs `bash scripts/check.sh` as its
+  gate. If a step fails during publication before the commit is created, the script attempts to restore the working tree.
+  If the push fails, it keeps the local commit and retries the push first on the next run. See `ops/README.md`.
 
 ## Pitfalls
 
@@ -158,13 +161,15 @@ Collected from the golden rules and pitfalls above — the things an agent must 
 - `git diff --stat` shows **no deleted files** and no unintended/generated drift (the committed generated tree matches a
   fresh build — `check.sh` step 3).
 - Docs are updated to match the change (README / this file / `docs/TRANSLATION.md`) when behaviour, commands or rules move.
-- For a journal change: the post is in `content/journal/` (12 languages, no `published:` left in `content/queue/`), the
-  sitemap check passes, and any UI change has been rebuilt and cache-busted.
+- For a new draft, keep all 12 language files in `content/queue/NN-<slug>/` without a `published:` field.
+  Verify all 12 files before handoff. The publisher requires English and Korean and warns about missing translations.
+- After publication, verify the stamped files in `content/journal/<slug>/` and confirm that the sitemap check passes.
+  Rebuild after UI changes and bump `ASSET_V` when the site CSS or JavaScript changes.
 
 ## Commit trailers
 
-Commits in room work carry the room trailer, e.g.:
+If your workflow requires commit trailers, substitute the appropriate values for the placeholders below.
 
 ```
-git commit -m "<summary>" --trailer "Room: 2026-10-29-fc7f <room>" --trailer "Room-Task: <one line>"
+git commit -m "<summary>" --trailer "Room: <room-id> <room>" --trailer "Room-Task: <one line>"
 ```
