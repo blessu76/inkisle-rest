@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, carta náutica, ruta, orden de dibujo, contraste
 image_alt: Una línea de ruta punteada que sube desde una isla hacia el título de un mar y se detiene justo antes de las letras.
 copy_review: iris 2026-12-20
+published: 2026-12-25T16:11+09:00
 ---
 
 La carta náutica de Inkisle es un largo camino de fases agrupadas en mares. Cada mar tiene un título en su parte superior. Una línea de ruta sale de la isla más alta de un mar y sube recta, y en un teléfono estrecho esa línea pasaba justo por el nombre del mar. El nombre aún se leía —las letras se dibujaban encima—, pero la línea punteada que se veía por los huecos entre las letras parecía un error, y lo era. Inkisle está en desarrollo para iOS.

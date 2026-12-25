@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, carte marine, route, ordre de dessin, contraste
 image_alt: Une ligne de route en pointillés montant d’une île vers le titre d’une mer et s’arrêtant juste avant les lettres.
 copy_review: iris 2026-12-20
+published: 2026-12-25T16:11+09:00
 ---
 
 La carte marine d’Inkisle est une longue route de niveaux regroupés en mers. Chaque mer porte un titre en haut. Une ligne de route part de l’île la plus haute d’une mer et monte tout droit, et sur un téléphone étroit, cette ligne passait droit à travers le nom de la mer. On pouvait encore lire le nom — les lettres étaient dessinées par-dessus —, mais la ligne en pointillés qui apparaissait dans les interstices entre les lettres ressemblait à une erreur, et c’en était une. Inkisle est en développement pour iOS.

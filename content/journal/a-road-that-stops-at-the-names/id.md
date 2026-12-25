@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, peta laut, rute, urutan gambar, kontras
 image_alt: Garis rute bertitik yang menanjak dari sebuah pulau menuju judul laut dan berhenti tepat sebelum hurufnya.
 copy_review: iris 2026-12-20
+published: 2026-12-25T16:11+09:00
 ---
 
 Peta laut Inkisle adalah jalan panjang berisi level yang dikelompokkan menjadi laut-laut. Tiap laut punya judul di atasnya. Sebuah garis rute berangkat dari pulau paling atas di suatu laut dan menanjak lurus, dan di ponsel sempit garis itu melewati nama laut begitu saja. Namanya masih terbaca — hurufnya digambar di atas — tetapi garis bertitik yang mengintip di celah antar huruf tampak seperti kesalahan, dan memang begitu. Inkisle sedang dikembangkan untuk iOS.

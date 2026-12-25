@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, sea chart, route, drawing order, contrast
 image_alt: A dotted route line from an island rising toward a sea title and stopping just short of the letters.
 copy_review: iris 2026-12-20
+published: 2026-12-25T16:11+09:00
 ---
 
 Inkisle's chart is one long road of stages grouped into seas. Each sea has a title at its top. A route line leaves the top island of a sea and runs straight up, and on a narrow phone that line passed right through the sea's name. You could still read the name — the letters were drawn on top — but the dotted line showing through the gaps between them looked like a mistake, and it was one. We’re developing Inkisle for iOS.

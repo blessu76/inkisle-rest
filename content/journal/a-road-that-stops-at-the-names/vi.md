@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, hải đồ, hành trình, thứ tự vẽ, tương phản
 image_alt: Một đường hành trình chấm chấm đi từ hòn đảo lên tới tiêu đề vùng biển và dừng ngay trước các chữ.
 copy_review: iris 2026-12-20
+published: 2026-12-25T16:11+09:00
 ---
 
 Hải đồ của Inkisle là một con đường dài gồm các màn gom thành từng vùng biển. Mỗi vùng biển có một tiêu đề ở trên cùng. Một đường hành trình rời hòn đảo trên cùng của một vùng biển và chạy thẳng lên, và trên chiếc điện thoại hẹp, đường ấy chạy xuyên ngay qua tên vùng biển. Cái tên vẫn đọc được — các chữ được vẽ đè lên — nhưng đường chấm chấm lộ ra qua khe giữa các chữ trông như một lỗi, và đúng là một lỗi. Inkisle đang được phát triển cho iOS.

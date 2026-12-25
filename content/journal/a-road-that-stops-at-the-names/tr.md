@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, deniz haritası, rota, çizim sırası, karşıtlık
 image_alt: Bir adadan deniz başlığına doğru yükselen, tam harflerin önünde duran noktalı bir rota çizgisi.
 copy_review: iris 2026-12-20
+published: 2026-12-25T16:11+09:00
 ---
 
 Inkisle'ın deniz haritası, denizlere göre gruplanmış aşamalardan oluşan uzun bir yoldur. Her denizin tepesinde bir başlık vardır. Bir rota çizgisi bir denizin en üst adasından çıkıp düz yukarı gider ve dar bir telefonda bu çizgi doğrudan denizin adının içinden geçiyordu. Ad hâlâ okunabiliyordu — harfler üstte çiziliyordu — ama harflerin arasındaki boşluklardan görünen noktalı çizgi bir hata gibi görünüyordu ve öyleydi. Inkisle iOS için geliştirilmektedir.

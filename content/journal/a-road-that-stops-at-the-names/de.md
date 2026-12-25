@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Seekarte, Route, Zeichenreihenfolge, Kontrast
 image_alt: Eine gepunktete Routenlinie, die von einer Insel zum Titel einer See aufsteigt und kurz vor den Buchstaben endet.
 copy_review: iris 2026-12-20
+published: 2026-12-25T16:11+09:00
 ---
 
 Inkisles Seekarte ist ein langer Weg aus Stufen, die in Seen gruppiert sind. Jede See hat oben einen Titel. Eine Routenlinie verlässt die oberste Insel einer See und läuft gerade nach oben, und auf einem schmalen Telefon lief diese Linie mitten durch den Namen der See. Der Name war noch lesbar — die Buchstaben wurden darüber gezeichnet —, aber die gepunktete Linie, die durch die Lücken zwischen den Buchstaben schien, sah nach einem Fehler aus, und das war sie auch. Inkisle wird für iOS entwickelt.

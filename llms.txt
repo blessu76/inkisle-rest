@@ -22,6 +22,7 @@ Inkisle is a single-player, offline island-conquest strategy game by ipe() (http
 
 ## Journal posts (English)
 
+- [A road that stops at the sea's name](https://inkisle.ipe.rest/journal/a-road-that-stops-at-the-names/) — 2026-12-25 — On Inkisle's chart, the road out of a sea ran straight up through the sea's own title. We made the route line step politely behind the name, and added a pixel test that guards it.
 - [Bridges that open and shut: four acts, four rules](https://inkisle.ipe.rest/journal/bridges-that-open-and-shut/) — 2026-12-24 — The last four acts of season one in Inkisle each use a bridge in a different way: one that never closes, one that cuts on a cycle, one buried under fog and currents, and one where you hold half the board with an ally.
 - [Saying what we have not checked](https://inkisle.ipe.rest/journal/saying-what-we-have-not-checked/) — 2026-12-14 — Most Inkisle journal posts end with a list of what we have not checked. Why we write it, and the gaps that come up most often: real devices, outside players, bots and translations.
 - [Where to start in the journal](https://inkisle.ipe.rest/journal/where-to-start-in-the-journal/) — 2026-12-13 — The Inkisle journal publishes one post a day while the game is made. A short guide to earlier posts by theme: rules, controls, difficulty, the sea chart, sound and saved data.
