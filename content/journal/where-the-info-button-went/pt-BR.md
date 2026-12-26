@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, ajustes, painel de informações, interface, sobre
 image_alt: Uma tela de celular cuja metade inferior é uma folha de ajustes com linhas, com um pequeno botão de fechar no canto.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 A tela principal do Inkisle costumava ter duas portinhas para informações: um botão de informações ao lado do contador de estrelas no cabeçalho, e um link para as notas de versão embaixo do logotipo. Ambos se foram, e a informação mudou para onde os ajustes já ficavam. Inkisle está em desenvolvimento para iOS.

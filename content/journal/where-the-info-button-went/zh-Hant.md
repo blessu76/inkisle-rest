@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 設定, 資訊面板, 介面, 關於
 image_alt: 手機畫面下半部是一個列著多列項目的設定面板，角落有一個小小的關閉按鈕。
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 Inkisle 的主畫面原本有兩扇通往資訊的小門：標題列星星計數旁的一個資訊按鈕，以及標誌下方的一個版本說明連結。兩者都已移除，資訊搬到了設定本來就在的地方。Inkisle 正在為 iOS 開發中。

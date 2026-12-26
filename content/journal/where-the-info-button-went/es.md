@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, ajustes, panel de información, interfaz, acerca de
 image_alt: Una pantalla de teléfono cuya mitad inferior es una hoja de ajustes con filas, con un pequeño botón de cerrar en la esquina.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 La pantalla principal de Inkisle solía tener dos pequeñas puertas hacia la información: un botón de información junto al contador de estrellas de la cabecera, y un enlace a las notas de versión bajo el logotipo. Ambos se han ido, y la información se mudó a donde ya vivían los ajustes. Inkisle está en desarrollo para iOS.

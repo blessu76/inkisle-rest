@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, cài đặt, bảng thông tin, giao diện, giới thiệu
 image_alt: Màn hình điện thoại với nửa dưới là bảng cài đặt liệt kê các dòng, cùng một nút đóng nhỏ ở góc.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 Màn hình chính của Inkisle từng có hai cánh cửa nhỏ dẫn tới thông tin: một nút thông tin cạnh bộ đếm sao trên đầu, và một liên kết ghi chú phát hành dưới biểu trưng. Cả hai nay đã biến mất, và thông tin chuyển tới nơi cài đặt vốn đã ở. Inkisle đang được phát triển cho iOS.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, réglages, panneau d’informations, interface, à propos
 image_alt: Un écran de téléphone dont la moitié inférieure est une feuille de réglages listant des lignes, avec un petit bouton de fermeture dans un coin.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 L’écran principal d’Inkisle comportait deux petites portes vers l’information : un bouton d’informations près du compteur d’étoiles dans l’en-tête, et un lien vers les notes de version sous le logo. Les deux ont disparu, et l’information a migré là où se trouvaient déjà les réglages. Inkisle est en développement pour iOS.

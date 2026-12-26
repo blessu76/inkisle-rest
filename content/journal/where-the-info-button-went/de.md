@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Einstellungen, Infotafel, Oberfläche, Über
 image_alt: Ein Telefonbildschirm, dessen untere Hälfte ein Einstellungsblatt mit Zeilen ist, mit einer kleinen Schließen-Taste in der Ecke.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 Der Hauptbildschirm von Inkisle hatte früher zwei kleine Türen zu Informationen: eine Info-Taste neben dem Sternezähler in der Kopfzeile und einen Link zu den Versionshinweisen unter dem Logo. Beide sind weg, und die Informationen zogen dorthin, wo die Einstellungen ohnehin saßen. Inkisle wird für iOS entwickelt.

@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, settings, information panel, interface, about
 image_alt: A phone screen whose lower half is a settings sheet listing rows, with a small close button in the corner.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 The main screen of Inkisle used to carry two small doors into information: an info button beside the star counter in the header, and a release notes link under the logo. Both are gone, and the information moved to where settings already lives. We’re developing Inkisle for iOS.

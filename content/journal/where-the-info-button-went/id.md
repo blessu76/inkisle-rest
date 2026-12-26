@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, pengaturan, panel info, antarmuka, tentang
 image_alt: Layar ponsel yang separuh bawahnya adalah lembar pengaturan berisi baris, dengan tombol tutup kecil di sudutnya.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 Layar utama Inkisle dulu punya dua pintu kecil menuju informasi: tombol info di samping penghitung bintang di kepala, dan tautan catatan rilis di bawah logo. Keduanya kini hilang, dan informasinya pindah ke tempat pengaturan sudah berada. Inkisle sedang dikembangkan untuk iOS.

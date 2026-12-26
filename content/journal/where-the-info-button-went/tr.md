@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, ayarlar, bilgi paneli, arayüz, hakkında
 image_alt: Alt yarısı satırlar listeleyen bir ayarlar sayfası olan bir telefon ekranı, köşede küçük bir kapatma düğmesi.
 copy_review: iris 2026-12-20
+published: 2026-12-26T12:44+09:00
 ---
 
 Inkisle'ın ana ekranında bilgiye açılan iki küçük kapı vardı: başlıktaki yıldız sayacının yanındaki bir bilgi düğmesi ve logonun altındaki bir sürüm notları bağlantısı. İkisi de gitti ve bilgi, ayarların zaten durduğu yere taşındı. Inkisle iOS için geliştirilmektedir.
