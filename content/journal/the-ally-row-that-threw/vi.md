@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, liên minh, lỗi, máy, kiểm thử
 image_alt: Hai hình hòn đảo thân thiện nối bằng một đường ngắn, cùng một dấu nhắc nhỏ phía trên.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 Hồi 30 là nơi Inkisle giới thiệu liên minh: khi hai phe thân thiết, các đảo của họ tính là một phe, và một màn có thể thắng bằng cách giữ nửa bàn cờ. Đưa các hồi mới lên tuyến chính nghĩa là luồn liên minh qua những phần đã có của trò chơi, và một trong những phần đó vỡ. Inkisle đang được phát triển cho iOS.

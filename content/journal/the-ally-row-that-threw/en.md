@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, alliance, bug, engine, testing
 image_alt: Two friendly island shapes linked by a short solid line, with a small tooltip caret above them.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 Act 30 is where Inkisle introduces alliances: when two sides are friendly, their islands count as one side, and a stage can be won by holding half the board. Bringing the new acts onto the main line meant wiring alliances through the parts of the game that already existed, and one of those parts broke. We’re developing Inkisle for iOS.

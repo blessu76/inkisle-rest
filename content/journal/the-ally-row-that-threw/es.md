@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, alianza, error, motor, pruebas
 image_alt: Dos formas de isla amistosas unidas por una breve línea continua, con una pequeña marca de aviso encima.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 El acto 30 es donde Inkisle presenta las alianzas: cuando dos bandos son amigos, sus islas cuentan como uno solo, y una fase puede ganarse manteniendo la mitad del tablero. Llevar los nuevos actos a la línea principal significó enhebrar las alianzas por las partes del juego que ya existían, y una de esas partes se rompió. Inkisle está en desarrollo para iOS.

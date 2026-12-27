@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, alliance, bug, moteur, tests
 image_alt: Deux formes d’île amies reliées par une courte ligne pleine, avec un petit repère au-dessus.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 L’acte 30 est celui où Inkisle introduit les alliances : quand deux camps sont amis, leurs îles comptent comme un seul camp, et un niveau peut se gagner en tenant la moitié du plateau. Amener les nouveaux actes sur la ligne principale a voulu dire faire passer les alliances par les parties du jeu qui existaient déjà, et l’une de ces parties a cassé. Inkisle est en développement pour iOS.

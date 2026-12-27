@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Bündnis, Fehler, Engine, Tests
 image_alt: Zwei befreundete Inselformen, durch eine kurze durchgezogene Linie verbunden, mit einer kleinen Markierung darüber.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 Akt 30 ist der Akt, in dem Inkisle Bündnisse einführt: Wenn zwei Seiten befreundet sind, zählen ihre Inseln als eine Seite, und eine Stufe lässt sich gewinnen, indem du die Hälfte des Bretts hältst. Die neuen Akte auf die Hauptlinie zu bringen hieß, Bündnisse durch die schon vorhandenen Teile des Spiels zu verdrahten, und einer dieser Teile brach. Inkisle wird für iOS entwickelt.

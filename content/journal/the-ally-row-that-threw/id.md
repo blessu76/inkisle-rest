@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, persekutuan, bug, mesin, pengujian
 image_alt: Dua bentuk pulau bersahabat yang dihubungkan garis pendek, dengan tanda petunjuk kecil di atasnya.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 Babak 30 adalah babak ketika Inkisle memperkenalkan persekutuan: ketika dua pihak bersahabat, pulau-pulau mereka dihitung sebagai satu pihak, dan sebuah level bisa dimenangkan dengan mempertahankan separuh papan. Membawa babak-babak baru ke jalur utama berarti menyambungkan persekutuan ke bagian-bagian gim yang sudah ada, dan salah satu bagian itu rusak. Inkisle sedang dikembangkan untuk iOS.

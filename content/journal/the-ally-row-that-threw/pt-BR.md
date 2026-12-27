@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, aliança, erro, motor, testes
 image_alt: Duas formas de ilha amistosas ligadas por uma breve linha contínua, com uma pequena marca de aviso acima.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 O ato 30 é onde Inkisle apresenta as alianças: quando dois lados são amigos, suas ilhas contam como um só lado, e uma fase pode ser vencida mantendo metade do tabuleiro. Levar os novos atos para a linha principal significou passar as alianças pelas partes do jogo que já existiam, e uma dessas partes quebrou. Inkisle está em desenvolvimento para iOS.

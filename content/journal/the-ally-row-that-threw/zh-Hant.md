@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, 結盟, 錯誤, 引擎, 測試
 image_alt: 兩個友好的島嶼形狀以一條短實線相連，上方有個小小的提示標記。
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 第 30 幕是 Inkisle 引入結盟的幕次：當兩方友好時，彼此的島嶼算作同一方，有些關卡守住一半就能獲勝。把新幕帶上主線，意味著要讓結盟貫穿遊戲中既有的各部分，而其中一部分壞了。Inkisle 正在為 iOS 開發中。

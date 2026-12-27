@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, ittifak, hata, motor, test
 image_alt: Kısa düz bir çizgiyle bağlanmış iki dost ada biçimi ve üstlerinde küçük bir ipucu işareti.
 copy_review: iris 2026-12-20
+published: 2026-12-27T16:17+09:00
 ---
 
 30. bölüm, Inkisle'ın ittifakları tanıttığı bölümdür: iki taraf dost olunca adaları tek taraf sayılır ve bir aşama tahtanın yarısını tutarak kazanılabilir. Yeni bölümleri ana hatta taşımak, ittifakları oyunun var olan parçalarından geçirmek demekti ve o parçalardan biri kırıldı. Inkisle iOS için geliştirilmektedir.
