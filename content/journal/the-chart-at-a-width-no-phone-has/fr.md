@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, carte marine, mise en page, tests, écrans larges
 image_alt: Une carte large avec une seule rangée de formes d’île étalée, et une ligne de marge en pointillés de chaque côté.
 copy_review: iris 2026-12-20
+published: 2026-12-28T13:20+09:00
 ---
 
 La carte marine d’Inkisle est conçue pour un téléphone tenu à la verticale d’une main, et c’est la seule forme sous laquelle l’app sort : pas de version web, pas de mode paysage. Alors quand une question s’est posée sur l’allure de la carte sur un écran très large, les outils habituels n’étaient pas disponibles — il n’y avait aucune fenêtre où l’ouvrir. Nous y avons répondu en dessinant la carte dans un test à une largeur de 1 280 pixels et en lisant les chiffres. Inkisle est en développement pour iOS.

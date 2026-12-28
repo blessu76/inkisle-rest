@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, hải đồ, bố cục, kiểm thử, màn hình rộng
 image_alt: Một hải đồ rộng với một hàng hình đảo trải dài, và một đường lề nét đứt ở mỗi bên.
 copy_review: iris 2026-12-20
+published: 2026-12-28T13:20+09:00
 ---
 
 Hải đồ của Inkisle được làm cho chiếc điện thoại cầm dọc bằng một tay, và đó cũng là hình dạng duy nhất mà ứng dụng phát hành: không có bản web, không có chế độ nằm ngang. Nên khi có câu hỏi về việc hải đồ trông thế nào trên màn hình rất rộng, những công cụ quen thuộc đều không dùng được — không có cửa sổ nào để mở nó. Chúng tôi trả lời bằng cách vẽ hải đồ trong một bài kiểm thử ở chiều rộng 1280 pixel và đọc các con số. Inkisle đang được phát triển cho iOS.

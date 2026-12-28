@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, deniz haritası, yerleşim, testler, geniş ekranlar
 image_alt: Tek sıra hâlinde yayılmış ada biçimleri olan geniş bir harita ve iki yanında kesik çizgili bir kenar çizgisi.
 copy_review: iris 2026-12-20
+published: 2026-12-28T13:20+09:00
 ---
 
 Inkisle'ın deniz haritası, tek elle dik tutulan bir telefon için yapıldı ve uygulama da yalnızca bu biçimde çıkıyor: web sürümü yok, yatay mod yok. Bu yüzden haritanın çok geniş bir ekranda nasıl görüneceği sorusu geldiğinde her zamanki araçlar işe yaramadı — onu açacak bir pencere yoktu. Yanıtı, haritayı bir testte 1280 piksel genişlikte çizip sayıları okuyarak verdik. Inkisle iOS için geliştiriliyor.

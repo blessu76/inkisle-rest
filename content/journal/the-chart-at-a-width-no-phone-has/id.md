@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, peta laut, tata letak, pengujian, layar lebar
 image_alt: Peta lebar dengan satu baris bentuk pulau yang membentang, dan garis tepi putus-putus di kedua sisinya.
 copy_review: iris 2026-12-20
+published: 2026-12-28T13:20+09:00
 ---
 
 Peta laut Inkisle dibuat untuk ponsel yang dipegang tegak dengan satu tangan, dan hanya dalam bentuk itulah aplikasi ini dirilis: tidak ada versi web, tidak ada mode lanskap. Jadi ketika muncul pertanyaan tentang bagaimana peta itu tampak di layar sangat lebar, alat yang biasa tidak bisa dipakai — tidak ada jendela untuk membukanya. Kami menjawabnya dengan menggambar peta di dalam pengujian pada lebar 1280 piksel lalu membaca angkanya. Inkisle sedang dikembangkan untuk iOS.

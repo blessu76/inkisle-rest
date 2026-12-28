@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, carta náutica, layout, testes, telas largas
 image_alt: Uma carta larga com uma única fileira de formas de ilha espalhada, e uma linha de margem tracejada de cada lado.
 copy_review: iris 2026-12-20
+published: 2026-12-28T13:20+09:00
 ---
 
 A carta náutica de Inkisle é feita para um celular segurado na vertical com uma mão, e essa é a única forma em que o app sai: não há versão web nem modo paisagem. Então, quando surgiu uma pergunta sobre como a carta ficaria numa tela muito larga, as ferramentas de sempre não serviam — não havia janela para abri-la. Respondemos desenhando a carta dentro de um teste com largura de 1280 pixels e lendo os números. Inkisle está em desenvolvimento para iOS.

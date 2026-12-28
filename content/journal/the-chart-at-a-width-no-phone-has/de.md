@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Seekarte, Layout, Tests, breite Bildschirme
 image_alt: Eine breite Karte mit einer einzigen Reihe ausgebreiteter Inselformen und je einer gestrichelten Randlinie an beiden Seiten.
 copy_review: iris 2026-12-20
+published: 2026-12-28T13:20+09:00
 ---
 
 Inkisles Seekarte ist für ein einhändig hochkant gehaltenes Telefon gemacht, und in dieser Form kommt die App auch nur heraus: kein Web-Build, kein Querformatmodus. Als also die Frage aufkam, wie die Karte auf einem sehr breiten Bildschirm aussähe, waren die üblichen Werkzeuge nicht verfügbar — es gab kein Fenster, um sie zu öffnen. Wir beantworteten sie, indem wir die Karte in einem Test bei einer Breite von 1280 Pixeln zeichneten und die Zahlen lasen. Inkisle wird für iOS entwickelt.

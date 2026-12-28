@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, sea chart, layout, testing, wide screens
 image_alt: A wide chart with a single row of island shapes spread across it, and a dashed margin line down each side.
 copy_review: iris 2026-12-20
+published: 2026-12-28T13:20+09:00
 ---
 
 Inkisle's chart is built for a phone held upright with one hand, and that is the only shape the app ships in: there is no web build and no landscape mode. So when a question came up about how the chart would look on a very wide screen, the usual tools were not available — there was no window to open it in. We answered it by drawing the chart inside a test at a width of 1280 pixels and reading the numbers. We’re developing Inkisle for iOS.
