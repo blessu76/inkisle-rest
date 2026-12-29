@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, panels, mobile layout, interface
 image_alt: A paper sheet rising to just over half of a phone screen, pushing the island board behind it.
 copy_review: iris 2026-12-24
+published: 2026-12-29T14:53+09:00
 ---
 
 Over the course of development, Inkisle grew eleven different panels that open on top of the game: the settings, the language picker, the release notes, the store, the supporter card, the harbor, the stage card, the sea intro, the nickname prompt, the skip offer and the result sheet. Each had been built on its own, so their heights, corners and close buttons drifted apart. We rewrote them onto one shared panel and gave it a single rule: it never covers more than 60 percent of the screen. We’re developing Inkisle for iOS.

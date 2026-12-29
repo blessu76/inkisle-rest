@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, painéis, layout móvel, interface
 image_alt: Uma folha de papel que sobe um pouco acima da metade de uma tela de celular e empurra o tabuleiro de ilhas para trás.
 copy_review: iris 2026-12-24
+published: 2026-12-29T14:53+09:00
 ---
 
 Ao longo do desenvolvimento, Inkisle acumulou onze painéis diferentes que abrem sobre o jogo: os ajustes, a escolha de idioma, as notas de versão, a loja, o cartão de apoiador, o porto, o cartão de fase, a introdução de mar, o apelido, a oferta de pular e a folha de resultado. Cada um foi construído por conta própria, então suas alturas, cantos e botões de fechar foram divergindo. Reescrevemos todos sobre uma única folha compartilhada e demos a ela uma regra única: nunca cobre mais de 60 por cento da tela. Estamos desenvolvendo Inkisle para iOS.

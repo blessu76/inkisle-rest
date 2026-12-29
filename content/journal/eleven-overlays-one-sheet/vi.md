@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, bảng, bố cục di động, giao diện
 image_alt: Một tờ giấy nổi lên quá nửa màn hình điện thoại một chút và đẩy bàn đảo phía sau ra sau.
 copy_review: iris 2026-12-24
+published: 2026-12-29T14:53+09:00
 ---
 
 Qua quá trình phát triển, Inkisle dần có mười một bảng khác nhau mở đè lên trò chơi: cài đặt, chọn ngôn ngữ, ghi chú bản phát hành, cửa hàng, thẻ ủng hộ, bến cảng, thẻ màn chơi, mở đầu vùng biển, tên gọi, đề nghị bỏ qua và tờ kết quả. Mỗi bảng được dựng riêng nên chiều cao, góc và nút đóng dần lệch nhau. Chúng tôi viết lại tất cả trên một tờ giấy dùng chung và đặt một quy tắc duy nhất: nó không bao giờ che quá 60 phần trăm màn hình. Chúng tôi đang phát triển Inkisle cho iOS.

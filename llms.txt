@@ -22,6 +22,7 @@ Inkisle is a single-player, offline island-conquest strategy game by ipe() (http
 
 ## Journal posts (English)
 
+- [Eleven overlays, one sheet](https://inkisle.ipe.rest/journal/eleven-overlays-one-sheet/) — 2026-12-29 — Inkisle had eleven different panels drawn over the game. We replaced them with one sheet that never rises past 60 percent of the screen.
 - [The chart at a width no phone has](https://inkisle.ipe.rest/journal/the-chart-at-a-width-no-phone-has/) — 2026-12-28 — Inkisle has no web build and no landscape mode, so to check how its chart behaves on a very wide screen we rendered it inside a test at 1280 pixels and read the numbers. No code changed; a test was added.
 - [The ally row that threw on the last sea](https://inkisle.ipe.rest/journal/the-ally-row-that-threw/) — 2026-12-27 — Act 30 of Inkisle adds alliances. When the new acts joined the main line, a small row that lists your allies looked up the player's team the wrong way and threw on the first frame. Here is the one-line fix and why it survived a green test gate.
 - [Where the info button went](https://inkisle.ipe.rest/journal/where-the-info-button-went/) — 2026-12-26 — Inkisle's main screen had a small info button and a release notes link. Both left, and everything they showed — licenses, the operator, a contact address, an age note — moved into a settings sheet that never rises past 60 percent of the screen.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, paneles, diseño móvil, interfaz
 image_alt: Una hoja de papel que sube un poco más de la mitad de una pantalla de teléfono y empuja el tablero de islas hacia atrás.
 copy_review: iris 2026-12-24
+published: 2026-12-29T14:53+09:00
 ---
 
 Con el desarrollo, Inkisle llegó a tener once paneles distintos que se abren sobre el juego: los ajustes, el selector de idioma, las notas de versión, la tienda, la tarjeta de apoyo, el puerto, la tarjeta de nivel, la introducción de mar, el apodo, la oferta de saltar y la hoja de resultado. Cada uno se había construido por su cuenta, así que sus alturas, esquinas y botones de cierre se fueron separando. Los reescribimos sobre una sola hoja compartida y le dimos una regla única: nunca cubre más del 60 por ciento de la pantalla. Estamos desarrollando Inkisle para iOS.

@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, paneller, mobil yerleşim, arayüz
 image_alt: Bir telefon ekranının yarısını biraz aşacak kadar yükselen kâğıt yaprak, arkadaki ada tahtasını geriye itiyor.
 copy_review: iris 2026-12-24
+published: 2026-12-29T14:53+09:00
 ---
 
 Geliştirme boyunca Inkisle'da oyunun üzerine açılan on bir ayrı panel birikti: ayarlar, dil seçici, sürüm notları, mağaza, destekçi kartı, liman, bölüm kartı, deniz girişi, takma ad, atlama teklifi ve sonuç yaprağı. Her biri kendi başına yapıldığı için yükseklikleri, köşeleri ve kapatma düğmeleri zamanla ayrıştı. Hepsini tek bir ortak yaprağa yazdık ve ona tek bir kural verdik: ekranın yüzde 60'ından fazlasını asla kaplamaz. Inkisle'ı iOS için geliştiriyoruz.

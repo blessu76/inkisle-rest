@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, panel, tata letak seluler, antarmuka
 image_alt: Selembar kertas naik sedikit melewati separuh layar ponsel dan mendorong papan pulau ke belakang.
 copy_review: iris 2026-12-24
+published: 2026-12-29T14:53+09:00
 ---
 
 Sepanjang pengembangan, Inkisle menumbuhkan sebelas panel berbeda yang terbuka di atas permainan: pengaturan, pemilih bahasa, catatan rilis, toko, kartu pendukung, pelabuhan, kartu tahap, intro laut, nama panggilan, tawaran lewati, dan lembar hasil. Masing-masing dibangun sendiri-sendiri, sehingga tinggi, sudut, dan tombol tutupnya lama-lama berbeda. Kami menulis ulang semuanya ke satu lembar bersama dan memberinya satu aturan: tak pernah menutupi lebih dari 60 persen layar. Kami mengembangkan Inkisle untuk iOS.
