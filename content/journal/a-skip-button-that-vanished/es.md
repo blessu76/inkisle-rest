@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, intro, botón de saltar, contraste, interfaz
 image_alt: Un marco de teléfono con un cielo diurno claro, líneas de velocidad cruzándolo y un botón pequeño y nítido en la esquina inferior que sigue legible sobre ellas.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 La intro de Inkisle muestra un cielo breve al abrir, y un botón de saltar aparece en una esquina al poco tiempo. El botón tomaba su texto y su fondo de la misma paleta de cielo que usaba la intro — el color de título de la paleta para la etiqueta y ese mismo color con baja opacidad para el fondo. Estamos desarrollando Inkisle para iOS.

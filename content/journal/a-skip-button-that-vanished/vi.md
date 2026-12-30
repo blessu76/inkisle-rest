@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, mở đầu, nút bỏ qua, độ tương phản, giao diện
 image_alt: Khung điện thoại với bầu trời ban ngày sáng, các đường tốc độ chạy ngang và một nút nhỏ rõ nét ở góc dưới vẫn đọc được trên chúng.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 Phần mở đầu của Inkisle hiện một bầu trời ngắn khi khởi động, và một nút bỏ qua xuất hiện ở một góc chốc lát sau. Nút đó lấy chữ và nền từ cùng bảng màu bầu trời mà phần mở đầu dùng — màu tiêu đề của bảng cho nhãn, và chính màu đó với độ mờ thấp cho nền. Chúng tôi đang phát triển Inkisle cho iOS.

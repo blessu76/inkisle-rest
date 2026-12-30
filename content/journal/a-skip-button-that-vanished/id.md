@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, intro, tombol lewati, kontras, antarmuka
 image_alt: Rangka ponsel dengan langit siang terang, garis kecepatan melintasinya, dan tombol kecil yang tajam di sudut bawah yang tetap terbaca di atasnya.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 Intro Inkisle menampilkan langit singkat saat dibuka, dan tombol lewati muncul di salah satu sudut tak lama kemudian. Tombol itu mengambil teks dan latarnya dari palet langit yang sama yang dipakai intro — warna judul palet untuk label, dan warna yang sama dengan opasitas rendah untuk latar. Kami mengembangkan Inkisle untuk iOS.

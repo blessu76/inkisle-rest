@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, intro, bouton passer, contraste, interface
 image_alt: Un cadre de téléphone avec un ciel de jour clair, des lignes de vitesse qui le traversent et un petit bouton net dans le coin inférieur qui reste lisible par-dessus.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 L'intro d'Inkisle affiche un bref ciel au lancement, et un bouton passer apparaît dans un coin peu après. Le bouton tirait son texte et son fond de la même palette de ciel que celle utilisée par l'intro — la couleur de titre de la palette pour le libellé et cette même couleur à faible opacité pour le fond. Nous développons Inkisle pour iOS.

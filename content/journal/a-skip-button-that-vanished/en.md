@@ -7,6 +7,7 @@ category: making-of
 keywords: Inkisle, intro, skip button, contrast, interface
 image_alt: A phone frame with a bright daytime sky, speed lines crossing it and a small crisp button in the lower corner that stays readable over them.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 The Inkisle intro plays a short sky at launch, and a skip button appears in a corner a moment in. The button drew its text and its background from the same sky palette the intro was using — the palette's title color for the label, and the same color at a low opacity for the background. We’re developing Inkisle for iOS.

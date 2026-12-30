@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, Intro, Überspringen-Taste, Kontrast, Oberfläche
 image_alt: Ein Telefonrahmen mit hellem Taghimmel, über den Tempo-Linien laufen, und einer kleinen klaren Taste in der unteren Ecke, die darüber lesbar bleibt.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 Das Inkisle-Intro zeigt beim Start einen kurzen Himmel, und gleich darauf erscheint eine Überspringen-Taste in einer Ecke. Die Taste nahm ihre Schrift und ihren Grund aus derselben Himmelspalette, die das Intro nutzte — die Titelfarbe der Palette für die Beschriftung und dieselbe Farbe mit niedriger Deckkraft für den Grund. Wir entwickeln Inkisle für iOS.

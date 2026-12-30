@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, intro, botão de pular, contraste, interface
 image_alt: Uma moldura de celular com um céu diurno claro, linhas de velocidade cruzando e um botão pequeno e nítido no canto inferior que continua legível sobre elas.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 A intro do Inkisle mostra um céu curto ao abrir, e um botão de pular aparece num canto logo em seguida. O botão tirava seu texto e seu fundo da mesma paleta de céu que a intro usava — a cor de título da paleta para o rótulo e essa mesma cor com baixa opacidade para o fundo. Estamos desenvolvendo Inkisle para iOS.

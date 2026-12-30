@@ -8,6 +8,7 @@ category: making-of
 keywords: Inkisle, giriş, atla düğmesi, karşıtlık, arayüz
 image_alt: Parlak gündüz göğü olan bir telefon çerçevesi, üzerinden geçen hız çizgileri ve alt köşede üzerlerinde okunur kalan küçük net bir düğme.
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:41+09:00
 ---
 
 Inkisle girişi açılışta kısa bir gök gösterir ve az sonra bir köşede atla düğmesi belirir. Bu düğme yazısını ve zeminini girişin kullandığı aynı gök paletinden alıyordu — etiket için paletin başlık rengi, zemin için aynı rengin düşük opaklığı. Inkisle'ı iOS için geliştiriyoruz.
